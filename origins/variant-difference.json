@@ -1,0 +1,40 @@
+{
+  "report": "6282902",
+  "file_sha256": [
+    "2e38f3413f88b38ac5f958de12e6fec37dd53de3f8fb1644172e112346e5ede2",
+    "3c6c0ed1ff12b5489a6838b7a9d4ab84bb8e2b5f0b46fb093b39b0f030b5ef16"
+  ],
+  "bytes_each": 7766,
+  "different_bytes": 8,
+  "regions": [
+    {
+      "start": 3967,
+      "end": 3969,
+      "different": 2,
+      "line": 106
+    },
+    {
+      "start": 3971,
+      "end": 3972,
+      "different": 1,
+      "line": 106
+    },
+    {
+      "start": 3974,
+      "end": 3976,
+      "different": 2,
+      "line": 106
+    },
+    {
+      "start": 3977,
+      "end": 3980,
+      "different": 3,
+      "line": 106
+    }
+  ],
+  "equal_assignment": {
+    "start": 4448,
+    "end": 4472,
+    "sha256": "95e4e0eb49f5c7ba4cd09d04ec556a5c039d6c1a5d26e8635328a9ea3ee6b6f4"
+  }
+}

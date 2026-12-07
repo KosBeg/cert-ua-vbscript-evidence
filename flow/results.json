@@ -1,0 +1,152 @@
+{
+ "analysed_units": 6,
+ "assign_full_by_rhs_class": {
+  "dependent_expr": {
+   "refused:unsupported expression near <tok>": 3
+  },
+  "literal": {
+   "closed": 9
+  }
+ },
+ "assign_sites": 12,
+ "control": {
+  "guard_outputs": {}
+ },
+ "examples_merge_changes_answer": [],
+ "files": 17,
+ "files_with_sites": 6,
+ "flags_sites": {
+  "dependent": 3,
+  "float_literal": 3,
+  "in_guard": 9,
+  "in_loop": 4,
+  "known": 5,
+  "multi_def": 6
+ },
+ "known": [
+  {
+   "modes": {
+    "full": "refused",
+    "local": "refused",
+    "raw": "refused"
+   },
+   "reason": "unsupported expression near <tok>",
+   "report": "6318634",
+   "role": "dependent increment",
+   "sites": [
+    "087981426061:5823-5844",
+    "88af5d862489:5798-5819",
+    "0aa3fda55678:5798-5819"
+   ],
+   "standalone_full": [
+    "refused:unsupported expression near <tok>"
+   ],
+   "statement": "waited = waited + 0.5"
+  },
+  {
+   "modes": {
+    "full": "closed",
+    "local": "closed",
+    "raw": "closed"
+   },
+   "reason": "",
+   "report": "6282902",
+   "role": "literal assignment",
+   "sites": [
+    "687ec4159b78:4448-4472",
+    "aef0ff60a06a:4448-4472"
+   ],
+   "standalone_full": [
+    "closed:literal:1073741824"
+   ],
+   "statement": "maxFileSize = 1073741824"
+  }
+ ],
+ "merge": {
+  "classes_changed_by_merge": 0,
+  "classes_multi_site": 4,
+  "context_vs_standalone": {},
+  "sites_context_vs_standalone": 0,
+  "sites_of_such_variables": 6,
+  "variables_with_multiple_rhs": 3
+ },
+ "outcomes": {
+  "full": {
+   "assign": {
+    "instances_closed": 9,
+    "instances_refused": 3,
+    "unique_closed": 4,
+    "unique_refused": 1
+   },
+   "group": {
+    "instances_closed": 3,
+    "unique_closed": 1
+   }
+  },
+  "local": {
+   "assign": {
+    "instances_closed": 9,
+    "instances_refused": 3,
+    "unique_closed": 4,
+    "unique_refused": 1
+   },
+   "group": {
+    "instances_closed": 3,
+    "unique_closed": 1
+   }
+  },
+  "raw": {
+   "assign": {
+    "instances_closed": 9,
+    "instances_refused": 3,
+    "unique_closed": 4,
+    "unique_refused": 1
+   },
+   "group": {
+    "instances_closed": 3,
+    "unique_closed": 1
+   }
+  }
+ },
+ "refused_candidates": {
+  "non_safe_rhs": 3028,
+  "reads_nonnumeric_var": 44
+ },
+ "reports_with_sites": 3,
+ "rhs_class_reports": {
+  "dependent_expr": 1,
+  "literal": 3
+ },
+ "rhs_class_sites": {
+  "dependent_expr": 3,
+  "literal": 9
+ },
+ "sites_by_report": {
+  "37626": 1,
+  "6282902": 2,
+  "6318634": 9
+ },
+ "top_file_share": 0.25,
+ "unique_assign_text_per_report": 5,
+ "unique_units": 6,
+ "unit_types": {
+  "assign": {
+   "instances": 12,
+   "unique": 5
+  },
+  "group": {
+   "instances": 3,
+   "unique": 1
+  },
+  "guard": {
+   "instances": 0,
+   "unique": 0
+  },
+  "inline_if": {
+   "instances": 0,
+   "unique": 0
+  }
+ },
+ "units_instances": 15,
+ "verified": 17
+}

@@ -1,0 +1,3 @@
+E	VBScript 5.8.16384	X:\windows\system32\cscript.exe 5.812
+R	n001	0	1	1	2	Integer	0		0	0	Empty	False	False
+R	n002	0	37235	37235	3	Long	0		0	0	Empty	False	False

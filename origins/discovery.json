@@ -1,0 +1,53 @@
+{
+ "articles_scanned": 219,
+ "articles_with_a_Files_section": 131,
+ "articles_without_parsed_Files_section": 88,
+ "all_vbs_rows": {
+  "rows": 40,
+  "articles": 16,
+  "rows_with_md5": 40,
+  "unique_md5": 40,
+  "rows_with_sha256": 39,
+  "unique_sha256": 39,
+  "unique_md5_sha256_pairs": 40,
+  "duplicate_rows_by_pair": 0
+ },
+ "rows_matching_local_17": {
+  "rows": 15,
+  "articles": 8,
+  "rows_with_md5": 15,
+  "unique_md5": 15,
+  "rows_with_sha256": 14,
+  "unique_sha256": 14,
+  "unique_md5_sha256_pairs": 15,
+  "duplicate_rows_by_pair": 0
+ },
+ "additional_rows_beyond_local_17": {
+  "rows": 25,
+  "articles": 10,
+  "rows_with_md5": 25,
+  "unique_md5": 25,
+  "rows_with_sha256": 25,
+  "unique_sha256": 25,
+  "unique_md5_sha256_pairs": 25,
+  "duplicate_rows_by_pair": 0
+ },
+ "local_rows_expected": 17,
+ "local_unique_md5": 17,
+ "local_unique_sha256": 17,
+ "additional_unique_md5_not_in_local": 25,
+ "additional_unique_sha256_not_in_local": 25,
+ "additional_by_article": {
+  "4697016": 1,
+  "4818341": 4,
+  "5077168": 2,
+  "5158006": 2,
+  "5702579": 1,
+  "6276988": 1,
+  "6278521": 3,
+  "6279419": 1,
+  "6281009": 6,
+  "6281681": 4
+ },
+ "note": "Counts are hash-IoC entries named *.vbs in 'Файли' sections of the id-verified official API responses. They are not samples or files; duplicates are counted separately from unique hashes."
+}

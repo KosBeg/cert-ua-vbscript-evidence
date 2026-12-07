@@ -1,0 +1,5 @@
+report_id,shape,n_sites,n_files,n_context_units,n_distinct_context_answers,standalone,context_answers,merge_changes_answer,sites,text
+6282902,v1 = v2,2,2,0,0,closed:literal:1073741824,,0,687ec4159b78:4448-4472 aef0ff60a06a:4448-4472,maxFileSize = 1073741824
+6318634,v1 = 30,3,3,1,1,closed:literal:30,closed:literal:30,0,087981426061:5678-5690 88af5d862489:5653-5665 0aa3fda55678:5653-5665,maxWait = 30
+6318634,v1 = 0,3,3,1,1,closed:literal:0,closed:literal:0,0,087981426061:5697-5707 88af5d862489:5672-5682 0aa3fda55678:5672-5682,waited = 0
+6318634,v1 = v1 + 0.5,3,3,0,0,refused:unsupported expression near <tok>,,0,087981426061:5823-5844 88af5d862489:5798-5819 0aa3fda55678:5798-5819,waited = waited + 0.5

@@ -1,0 +1,15 @@
+report_id,kind,occurrences,unique_expr,files
+37626,assign_rhs,1,1,1
+37626,for_lower,1,1,1
+6278521,chr_arg,188,188,1
+6281632,chr_arg,2,1,1
+6282902,assign_rhs,2,1,2
+6282902,for_lower,2,1,2
+6282902,for_upper,2,1,2
+6318634,assign_rhs,6,2,3
+6318634,increment_known,3,1,3
+ALL,assign_rhs,9,3,6
+ALL,chr_arg,190,189,2
+ALL,for_lower,3,1,3
+ALL,for_upper,2,1,2
+ALL,increment_known,3,1,3

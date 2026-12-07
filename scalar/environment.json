@@ -1,0 +1,100 @@
+{
+ "generated_utc": "2026-12-07T22:04:16Z",
+ "python": "3.14.10",
+ "platform": "Linux pc 7.3.4-3-MANJARO #1 SMP PREEMPT_DYNAMIC Sun, 15 Nov 2026 15:48:27 +0000 x86_64 ",
+ "bwrap": "bubblewrap 0.13.1",
+ "sandboxed": true,
+ "sites_csv_sha256": "054aaee71ea5961ed06bb20b64d1d62892ff6c2c392e6ed280d36669c8baf6cf",
+ "precision_sig_digits": 15,
+ "runner_sha256": "a6bdf363bcc7f38cc21b6ff83d18a31bbcfe11267a8461e472b974f9a3c367ff",
+ "allowlist_sha256": "74d192c6d3be98352904d5967d5c8c4b6a66583cb46bb2c0c8213cab1d53c19c",
+ "adapter_cs_sha256": "a1ae36e3850666a1795ad83ac08f0dab312b0be2a7d1b3336724930123273254",
+ "envelopes": {
+  "assign": "PrettifyEncoded(\"x = \"+expr)  [+4 bytes]",
+  "visitor": "isolated valueStmt visitor  [+0 bytes]",
+  "assign_bound": "PrettifyEncoded(\"waited = 0\\r\\nx = \"+expr)  [conditional only; waited bound to 0]"
+ },
+ "args": {
+  "sites": "replay/census_ready.csv",
+  "out": "corpus-host/full-validated",
+  "wine": null,
+  "wine_root": "/home/user/.local/opt/wine-11.22",
+  "dotnet": "/var/tmp/phd-polish-w9UW13/compare/dotnet/dotnet",
+  "versions": "1.0.0,1.2.1.1",
+  "adapter_src": "/var/tmp/phd-reviz-Ow5xrwil/corpus-host/adapter/VbSparkleSites.cs",
+  "tfm": "net8.0",
+  "nuget_source": [
+   "/var/tmp/phd-polish-w9UW13/compare/nupkg_dl"
+  ],
+  "nuget_packages": "/var/tmp/phd-polish-w9UW13/compare/nuget_pkgs",
+  "work": "corpus-host/work-full",
+  "runs": 2,
+  "precision": 15,
+  "batch_size": 48,
+  "wine_batch_size": 1500,
+  "max_sites": 500,
+  "tool_timeout": 300,
+  "wine_timeout": 240,
+  "script_timeout": 60,
+  "build_timeout": 600,
+  "skip_tool": false,
+  "allow_unsandboxed": false
+ },
+ "dotnet": {
+  "path": "/var/tmp/phd-polish-w9UW13/compare/dotnet/dotnet",
+  "sha256": "c74333747814ad5fdf5fe643393922001ff2e9019b53e8c075115ee26c9afef2",
+  "sdk": "8.0.428"
+ },
+ "vbsparkle": {
+  "1.0.0": {
+   "adapter": "VbSparkleSites",
+   "runtime": ".NET 8.0.34",
+   "os": "Manjaro Linux",
+   "vbsparkle_assembly": "vbSparkle, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+   "vbsparkle_informational_version": "1.0.0",
+   "vbsparkle_dll_sha256": "c81c3ef2e019027ce7f8f4e1c16e4b2cea68a315a61b515e45d82b85391e8da0",
+   "adapter_dll_sha256": "7fffe3eeec02a0c2acfe5deb61e24da57e234c30fa5172ab37f9f482537ed77d",
+   "adapter_csproj_sha256": "b7e76b130777233092d311c7a3e6cfc225378fdd2d1e1bc63c0c96229cf90cdb",
+   "nupkg_sha256": "128f5887044d508fd5c2516fabcbd7897fa846e59539b753eb72a8d8754ebf61"
+  },
+  "1.2.1.1": {
+   "adapter": "VbSparkleSites",
+   "runtime": ".NET 8.0.34",
+   "os": "Manjaro Linux",
+   "vbsparkle_assembly": "vbSparkle, Version=1.2.1.1, Culture=neutral, PublicKeyToken=null",
+   "vbsparkle_informational_version": "1.2.1.1+d342d4cc136286c4c81c389ff78b1361833bd601",
+   "vbsparkle_dll_sha256": "9a31446670cb62649e9bc46c19a0d900a543edc74de6182cc9a6bbfe70ae602b",
+   "adapter_dll_sha256": "569a3ec08fe724c9372d14b474c61f6117f90ec4aa3f7b6393efa07fcd4cd3fa",
+   "adapter_csproj_sha256": "002e5f41bddd8791314302602354be04c3e23bbef9edef6b02564417ddcc374d",
+   "nupkg_sha256": "c38b3a7e5b2d15fe53d668a854ed7d24e0f2fe2c71291b36f25b60859478e39e"
+  }
+ },
+ "wine": {
+  "version": "wine-11.22",
+  "wine_binary": "/home/user/.local/opt/wine-11.22/usr/bin/wine",
+  "wine_binary_sha256": "3b7df4d350f340a22cfc572e0bc1c419d9ed5916fe30138464ab828f8679add4",
+  "cscript_exe_sha256": "0682faea50d56f79267bcab4eb3c7f50ee601f1df99548c43fda74f84a290290",
+  "vbscript_dll_sha256": "7deba4b9dda40d054ad0d1efb21b42d677b9a7274c99202c11485f215b7b4c7c",
+  "engine": {
+   "engine": "VBScript 5.8.16978",
+   "host": "C:\\windows\\system32\\cscript.exe 5.8"
+  },
+  "root_mapped": "/home/user/.local/opt/wine-11.22"
+ },
+ "wine_runs": [
+  {
+   "run": 1,
+   "engine": {
+    "engine": "VBScript 5.8.16978",
+    "host": "C:\\windows\\system32\\cscript.exe 5.8"
+   }
+  },
+  {
+   "run": 2,
+   "engine": {
+    "engine": "VBScript 5.8.16978",
+    "host": "C:\\windows\\system32\\cscript.exe 5.8"
+   }
+  }
+ ]
+}

@@ -1,0 +1,3 @@
+site_id,report_id,kind,expr,evidence,crop_sha256,character_start,character_end
+fig6284949-2-lower,6284949,for_lower,1,figure,af5cf738d9c7a249da36d6998279392d6766e2723518482ee02c994de6bcac1e,8,9
+fig6284949-2-upper,6284949,for_upper,37235,figure,af5cf738d9c7a249da36d6998279392d6766e2723518482ee02c994de6bcac1e,13,18

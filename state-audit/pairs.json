@@ -1,0 +1,95 @@
+[
+  {
+    "category": "same input, different computed value",
+    "left": "3118b82c47b9:source-step",
+    "right": "3118b82c47b9:transformed-step",
+    "native_pre_state_equal": true,
+    "native_input_output_compatible": false,
+    "verdict": "conflicting observed output",
+    "different_names": [
+      "waited"
+    ]
+  },
+  {
+    "category": "same numeric value, different subtype",
+    "left": "3118b82c47b9:source-init",
+    "right": "3118b82c47b9:tool-init",
+    "native_pre_state_equal": true,
+    "native_input_output_compatible": false,
+    "verdict": "conflicting observed output",
+    "different_names": [
+      "waited"
+    ]
+  },
+  {
+    "category": "complementary actual projections",
+    "left": "3118b82c47b9:maxWait",
+    "right": "3118b82c47b9:waited",
+    "native_pre_state_equal": true,
+    "native_input_output_compatible": true,
+    "verdict": "compatible",
+    "different_names": []
+  },
+  {
+    "category": "same input, different computed value",
+    "left": "9021d92a530b:source-step",
+    "right": "9021d92a530b:transformed-step",
+    "native_pre_state_equal": true,
+    "native_input_output_compatible": false,
+    "verdict": "conflicting observed output",
+    "different_names": [
+      "waited"
+    ]
+  },
+  {
+    "category": "same numeric value, different subtype",
+    "left": "9021d92a530b:source-init",
+    "right": "9021d92a530b:tool-init",
+    "native_pre_state_equal": true,
+    "native_input_output_compatible": false,
+    "verdict": "conflicting observed output",
+    "different_names": [
+      "waited"
+    ]
+  },
+  {
+    "category": "complementary actual projections",
+    "left": "9021d92a530b:maxWait",
+    "right": "9021d92a530b:waited",
+    "native_pre_state_equal": true,
+    "native_input_output_compatible": true,
+    "verdict": "compatible",
+    "different_names": []
+  },
+  {
+    "category": "same input, different computed value",
+    "left": "9ff73802dfbf:source-step",
+    "right": "9ff73802dfbf:transformed-step",
+    "native_pre_state_equal": true,
+    "native_input_output_compatible": false,
+    "verdict": "conflicting observed output",
+    "different_names": [
+      "waited"
+    ]
+  },
+  {
+    "category": "same numeric value, different subtype",
+    "left": "9ff73802dfbf:source-init",
+    "right": "9ff73802dfbf:tool-init",
+    "native_pre_state_equal": true,
+    "native_input_output_compatible": false,
+    "verdict": "conflicting observed output",
+    "different_names": [
+      "waited"
+    ]
+  },
+  {
+    "category": "complementary actual projections",
+    "left": "9ff73802dfbf:maxWait",
+    "right": "9ff73802dfbf:waited",
+    "native_pre_state_equal": true,
+    "native_input_output_compatible": true,
+    "verdict": "compatible",
+    "different_names": []
+  }
+]

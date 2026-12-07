@@ -1,0 +1,14 @@
+PROBE	ae18a8bedc753b39
+ENV	engine	VBScript 5.8.16384
+ENV	host	Windows Script Host 5.812
+OBS	C0	maxWait	2	Integer	30
+OBS	C0	waited	2	Integer	0
+OBS	S1.in	maxWait	2	Integer	30
+OBS	S1.in	waited	2	Integer	0
+OBS	S1.out	maxWait	2	Integer	30
+OBS	S1.out	waited	5	Double	0.5
+OBS	S2.in	maxWait	2	Integer	30
+OBS	S2.in	waited	5	Double	0.5
+OBS	S2.out	maxWait	2	Integer	30
+OBS	S2.out	waited	5	Double	1
+DONE

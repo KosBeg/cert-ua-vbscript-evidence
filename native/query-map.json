@@ -1,0 +1,2992 @@
+{
+  "q0001": {
+    "site_id": "087981426061:5688-5690",
+    "source": "30",
+    "tool_rhs": null
+  },
+  "q0002": {
+    "site_id": "087981426061:5688-5690",
+    "source": "30",
+    "tool_rhs": "30.0"
+  },
+  "q0003": {
+    "site_id": "087981426061:5706-5707",
+    "source": "0",
+    "tool_rhs": null
+  },
+  "q0004": {
+    "site_id": "087981426061:5706-5707",
+    "source": "0",
+    "tool_rhs": "0.0"
+  },
+  "q0005": {
+    "site_id": "087981426061:5832-5844",
+    "source": "waited + 0.5",
+    "tool_rhs": null
+  },
+  "q0006": {
+    "site_id": "087981426061:5832-5844",
+    "source": "waited + 0.5",
+    "tool_rhs": "0.5"
+  },
+  "q0007": {
+    "site_id": "087981426061:5832-5844",
+    "source": "waited + 0.5",
+    "tool_rhs": "5.0"
+  },
+  "q0008": {
+    "site_id": "0aa3fda55678:5663-5665",
+    "source": "30",
+    "tool_rhs": null
+  },
+  "q0009": {
+    "site_id": "0aa3fda55678:5663-5665",
+    "source": "30",
+    "tool_rhs": "30.0"
+  },
+  "q0010": {
+    "site_id": "0aa3fda55678:5681-5682",
+    "source": "0",
+    "tool_rhs": null
+  },
+  "q0011": {
+    "site_id": "0aa3fda55678:5681-5682",
+    "source": "0",
+    "tool_rhs": "0.0"
+  },
+  "q0012": {
+    "site_id": "0aa3fda55678:5807-5819",
+    "source": "waited + 0.5",
+    "tool_rhs": null
+  },
+  "q0013": {
+    "site_id": "0aa3fda55678:5807-5819",
+    "source": "waited + 0.5",
+    "tool_rhs": "0.5"
+  },
+  "q0014": {
+    "site_id": "0aa3fda55678:5807-5819",
+    "source": "waited + 0.5",
+    "tool_rhs": "5.0"
+  },
+  "q0015": {
+    "site_id": "687ec4159b78:4462-4472",
+    "source": "1073741824",
+    "tool_rhs": null
+  },
+  "q0016": {
+    "site_id": "687ec4159b78:4462-4472",
+    "source": "1073741824",
+    "tool_rhs": "1073741824.0"
+  },
+  "q0017": {
+    "site_id": "88af5d862489:5663-5665",
+    "source": "30",
+    "tool_rhs": null
+  },
+  "q0018": {
+    "site_id": "88af5d862489:5663-5665",
+    "source": "30",
+    "tool_rhs": "30.0"
+  },
+  "q0019": {
+    "site_id": "88af5d862489:5681-5682",
+    "source": "0",
+    "tool_rhs": null
+  },
+  "q0020": {
+    "site_id": "88af5d862489:5681-5682",
+    "source": "0",
+    "tool_rhs": "0.0"
+  },
+  "q0021": {
+    "site_id": "88af5d862489:5807-5819",
+    "source": "waited + 0.5",
+    "tool_rhs": null
+  },
+  "q0022": {
+    "site_id": "88af5d862489:5807-5819",
+    "source": "waited + 0.5",
+    "tool_rhs": "0.5"
+  },
+  "q0023": {
+    "site_id": "88af5d862489:5807-5819",
+    "source": "waited + 0.5",
+    "tool_rhs": "5.0"
+  },
+  "q0024": {
+    "site_id": "aef0ff60a06a:4462-4472",
+    "source": "1073741824",
+    "tool_rhs": null
+  },
+  "q0025": {
+    "site_id": "aef0ff60a06a:4462-4472",
+    "source": "1073741824",
+    "tool_rhs": "1073741824.0"
+  },
+  "q0026": {
+    "site_id": "bc6932a04790:712-713",
+    "source": "0",
+    "tool_rhs": null
+  },
+  "q0027": {
+    "site_id": "bc6932a04790:712-713",
+    "source": "0",
+    "tool_rhs": "0.0"
+  },
+  "q0028": {
+    "site_id": "s-0187e53c405f7915944d46c84f17d88c",
+    "source": "1695992/CLng(\"&H4198\")",
+    "tool_rhs": null
+  },
+  "q0029": {
+    "site_id": "s-0187e53c405f7915944d46c84f17d88c",
+    "source": "1695992/CLng(\"&H4198\")",
+    "tool_rhs": "101"
+  },
+  "q0030": {
+    "site_id": "s-0187e53c405f7915944d46c84f17d88c",
+    "source": "1695992/CLng(\"&H4198\")",
+    "tool_rhs": "101.0"
+  },
+  "q0031": {
+    "site_id": "s-040ec763fc0808ddc5472a8faea90fa0",
+    "source": "CLng(\"&H938d\")-37739",
+    "tool_rhs": null
+  },
+  "q0032": {
+    "site_id": "s-040ec763fc0808ddc5472a8faea90fa0",
+    "source": "CLng(\"&H938d\")-37739",
+    "tool_rhs": "34"
+  },
+  "q0033": {
+    "site_id": "s-040ec763fc0808ddc5472a8faea90fa0",
+    "source": "CLng(\"&H938d\")-37739",
+    "tool_rhs": "34.0"
+  },
+  "q0034": {
+    "site_id": "s-0410fe1687d482b6b0cb70fd174d9716",
+    "source": "2284384/CLng(\"&H116db\")",
+    "tool_rhs": null
+  },
+  "q0035": {
+    "site_id": "s-0410fe1687d482b6b0cb70fd174d9716",
+    "source": "2284384/CLng(\"&H116db\")",
+    "tool_rhs": "32"
+  },
+  "q0036": {
+    "site_id": "s-0410fe1687d482b6b0cb70fd174d9716",
+    "source": "2284384/CLng(\"&H116db\")",
+    "tool_rhs": "32.0"
+  },
+  "q0037": {
+    "site_id": "s-0486ebe3e5da15e1d91f1e22cdd60dfa",
+    "source": "CLng(\"&H78fb\")-30934",
+    "tool_rhs": null
+  },
+  "q0038": {
+    "site_id": "s-0486ebe3e5da15e1d91f1e22cdd60dfa",
+    "source": "CLng(\"&H78fb\")-30934",
+    "tool_rhs": "37"
+  },
+  "q0039": {
+    "site_id": "s-0486ebe3e5da15e1d91f1e22cdd60dfa",
+    "source": "CLng(\"&H78fb\")-30934",
+    "tool_rhs": "37.0"
+  },
+  "q0040": {
+    "site_id": "s-04ac8dee3fcce5a1e58214a25f290754",
+    "source": "-34496+CLng(\"&H8734\")",
+    "tool_rhs": null
+  },
+  "q0041": {
+    "site_id": "s-04ac8dee3fcce5a1e58214a25f290754",
+    "source": "-34496+CLng(\"&H8734\")",
+    "tool_rhs": "116"
+  },
+  "q0042": {
+    "site_id": "s-04ac8dee3fcce5a1e58214a25f290754",
+    "source": "-34496+CLng(\"&H8734\")",
+    "tool_rhs": "116.0"
+  },
+  "q0043": {
+    "site_id": "s-04aeaba249930facb51c8eb7e992fe82",
+    "source": "1",
+    "tool_rhs": null
+  },
+  "q0044": {
+    "site_id": "s-04aeaba249930facb51c8eb7e992fe82",
+    "source": "1",
+    "tool_rhs": "1.0"
+  },
+  "q0045": {
+    "site_id": "s-05007a8c92d7030eb0f3390097656f98",
+    "source": "1181945/CLng(\"&H2f99\")",
+    "tool_rhs": null
+  },
+  "q0046": {
+    "site_id": "s-05007a8c92d7030eb0f3390097656f98",
+    "source": "1181945/CLng(\"&H2f99\")",
+    "tool_rhs": "97"
+  },
+  "q0047": {
+    "site_id": "s-05007a8c92d7030eb0f3390097656f98",
+    "source": "1181945/CLng(\"&H2f99\")",
+    "tool_rhs": "97.0"
+  },
+  "q0048": {
+    "site_id": "s-052b09f804b968bd9b983b9900154292",
+    "source": "-76798+CLng(\"&H12c70\")",
+    "tool_rhs": null
+  },
+  "q0049": {
+    "site_id": "s-052b09f804b968bd9b983b9900154292",
+    "source": "-76798+CLng(\"&H12c70\")",
+    "tool_rhs": "114"
+  },
+  "q0050": {
+    "site_id": "s-052b09f804b968bd9b983b9900154292",
+    "source": "-76798+CLng(\"&H12c70\")",
+    "tool_rhs": "114.0"
+  },
+  "q0051": {
+    "site_id": "s-08915f6250c53e708bdc507be63f497c",
+    "source": "CLng(\"&Haa4f\")-43547",
+    "tool_rhs": null
+  },
+  "q0052": {
+    "site_id": "s-08915f6250c53e708bdc507be63f497c",
+    "source": "CLng(\"&Haa4f\")-43547",
+    "tool_rhs": "52"
+  },
+  "q0053": {
+    "site_id": "s-08915f6250c53e708bdc507be63f497c",
+    "source": "CLng(\"&Haa4f\")-43547",
+    "tool_rhs": "52.0"
+  },
+  "q0054": {
+    "site_id": "s-0c592425e675941f1f2b706917698761",
+    "source": "1409958/CLng(\"&H37a2\")",
+    "tool_rhs": null
+  },
+  "q0055": {
+    "site_id": "s-0c592425e675941f1f2b706917698761",
+    "source": "1409958/CLng(\"&H37a2\")",
+    "tool_rhs": "99.00000000000001"
+  },
+  "q0056": {
+    "site_id": "s-0e6bd10f0dd569d2c66efc9c0ea7015a",
+    "source": "-47420+CLng(\"&Hb96a\")",
+    "tool_rhs": null
+  },
+  "q0057": {
+    "site_id": "s-0e6bd10f0dd569d2c66efc9c0ea7015a",
+    "source": "-47420+CLng(\"&Hb96a\")",
+    "tool_rhs": "46"
+  },
+  "q0058": {
+    "site_id": "s-0e6bd10f0dd569d2c66efc9c0ea7015a",
+    "source": "-47420+CLng(\"&Hb96a\")",
+    "tool_rhs": "46.0"
+  },
+  "q0059": {
+    "site_id": "s-0ea89a3929bcf360969e47b6aeb6a75c",
+    "source": "427360/CLng(\"&H342b\")",
+    "tool_rhs": null
+  },
+  "q0060": {
+    "site_id": "s-0ea89a3929bcf360969e47b6aeb6a75c",
+    "source": "427360/CLng(\"&H342b\")",
+    "tool_rhs": "31.999999999999996"
+  },
+  "q0061": {
+    "site_id": "s-10ed91e1245ec5a9f754ca70a15d14c2",
+    "source": "4980576/CLng(\"&Ha7b8\")",
+    "tool_rhs": null
+  },
+  "q0062": {
+    "site_id": "s-10ed91e1245ec5a9f754ca70a15d14c2",
+    "source": "4980576/CLng(\"&Ha7b8\")",
+    "tool_rhs": "116"
+  },
+  "q0063": {
+    "site_id": "s-10ed91e1245ec5a9f754ca70a15d14c2",
+    "source": "4980576/CLng(\"&Ha7b8\")",
+    "tool_rhs": "116.0"
+  },
+  "q0064": {
+    "site_id": "s-118a580381bd3dc94ed7aaf8d3c83ec7",
+    "source": "CLng(\"&H16581\")-91420",
+    "tool_rhs": null
+  },
+  "q0065": {
+    "site_id": "s-118a580381bd3dc94ed7aaf8d3c83ec7",
+    "source": "CLng(\"&H16581\")-91420",
+    "tool_rhs": "101"
+  },
+  "q0066": {
+    "site_id": "s-118a580381bd3dc94ed7aaf8d3c83ec7",
+    "source": "CLng(\"&H16581\")-91420",
+    "tool_rhs": "101.0"
+  },
+  "q0067": {
+    "site_id": "s-12450bafece76705c9b875b412bd37d0",
+    "source": "1332096/CLng(\"&Ha29c\")",
+    "tool_rhs": null
+  },
+  "q0068": {
+    "site_id": "s-12450bafece76705c9b875b412bd37d0",
+    "source": "1332096/CLng(\"&Ha29c\")",
+    "tool_rhs": "32"
+  },
+  "q0069": {
+    "site_id": "s-12450bafece76705c9b875b412bd37d0",
+    "source": "1332096/CLng(\"&Ha29c\")",
+    "tool_rhs": "32.0"
+  },
+  "q0070": {
+    "site_id": "s-12d3d2caebe3d1be0dfc7b0f429e4b4f",
+    "source": "CLng(\"&H122f3\")-74442",
+    "tool_rhs": null
+  },
+  "q0071": {
+    "site_id": "s-12d3d2caebe3d1be0dfc7b0f429e4b4f",
+    "source": "CLng(\"&H122f3\")-74442",
+    "tool_rhs": "41"
+  },
+  "q0072": {
+    "site_id": "s-12d3d2caebe3d1be0dfc7b0f429e4b4f",
+    "source": "CLng(\"&H122f3\")-74442",
+    "tool_rhs": "41.0"
+  },
+  "q0073": {
+    "site_id": "s-141bcc1efae008c5d36e3f7c40833624",
+    "source": "-84598+CLng(\"&H14aea\")",
+    "tool_rhs": null
+  },
+  "q0074": {
+    "site_id": "s-141bcc1efae008c5d36e3f7c40833624",
+    "source": "-84598+CLng(\"&H14aea\")",
+    "tool_rhs": "116"
+  },
+  "q0075": {
+    "site_id": "s-141bcc1efae008c5d36e3f7c40833624",
+    "source": "-84598+CLng(\"&H14aea\")",
+    "tool_rhs": "116.0"
+  },
+  "q0076": {
+    "site_id": "s-16ca6400e2abf70ddbb1118c8eaaf476",
+    "source": "-55402+CLng(\"&Hd8b7\")",
+    "tool_rhs": null
+  },
+  "q0077": {
+    "site_id": "s-16ca6400e2abf70ddbb1118c8eaaf476",
+    "source": "-55402+CLng(\"&Hd8b7\")",
+    "tool_rhs": "77"
+  },
+  "q0078": {
+    "site_id": "s-16ca6400e2abf70ddbb1118c8eaaf476",
+    "source": "-55402+CLng(\"&Hd8b7\")",
+    "tool_rhs": "77.0"
+  },
+  "q0079": {
+    "site_id": "s-186d4d30af65ff7753a0732e2055bedf",
+    "source": "-14813+CLng(\"&H39fd\")",
+    "tool_rhs": null
+  },
+  "q0080": {
+    "site_id": "s-186d4d30af65ff7753a0732e2055bedf",
+    "source": "-14813+CLng(\"&H39fd\")",
+    "tool_rhs": "32"
+  },
+  "q0081": {
+    "site_id": "s-186d4d30af65ff7753a0732e2055bedf",
+    "source": "-14813+CLng(\"&H39fd\")",
+    "tool_rhs": "32.0"
+  },
+  "q0082": {
+    "site_id": "s-187dc5abc2808fcfb68997e26fcb5880",
+    "source": "6648325/CLng(\"&H10121\")",
+    "tool_rhs": null
+  },
+  "q0083": {
+    "site_id": "s-187dc5abc2808fcfb68997e26fcb5880",
+    "source": "6648325/CLng(\"&H10121\")",
+    "tool_rhs": "101"
+  },
+  "q0084": {
+    "site_id": "s-187dc5abc2808fcfb68997e26fcb5880",
+    "source": "6648325/CLng(\"&H10121\")",
+    "tool_rhs": "101.0"
+  },
+  "q0085": {
+    "site_id": "s-1a97086d1a2c43004c310f5ea7ceb181",
+    "source": "-50442+CLng(\"&Hc57a\")",
+    "tool_rhs": null
+  },
+  "q0086": {
+    "site_id": "s-1a97086d1a2c43004c310f5ea7ceb181",
+    "source": "-50442+CLng(\"&Hc57a\")",
+    "tool_rhs": "112"
+  },
+  "q0087": {
+    "site_id": "s-1a97086d1a2c43004c310f5ea7ceb181",
+    "source": "-50442+CLng(\"&Hc57a\")",
+    "tool_rhs": "112.0"
+  },
+  "q0088": {
+    "site_id": "s-1bedfd0eb4229eb3c426a5e70e2f58e8",
+    "source": "CLng(\"&H53e8\")-21430",
+    "tool_rhs": null
+  },
+  "q0089": {
+    "site_id": "s-1bedfd0eb4229eb3c426a5e70e2f58e8",
+    "source": "CLng(\"&H53e8\")-21430",
+    "tool_rhs": "50"
+  },
+  "q0090": {
+    "site_id": "s-1bedfd0eb4229eb3c426a5e70e2f58e8",
+    "source": "CLng(\"&H53e8\")-21430",
+    "tool_rhs": "50.0"
+  },
+  "q0091": {
+    "site_id": "s-1d18e3f007fae4b506592889e2b531a3",
+    "source": "CLng(\"&H99c0\")-39252",
+    "tool_rhs": null
+  },
+  "q0092": {
+    "site_id": "s-1d18e3f007fae4b506592889e2b531a3",
+    "source": "CLng(\"&H99c0\")-39252",
+    "tool_rhs": "108"
+  },
+  "q0093": {
+    "site_id": "s-1d18e3f007fae4b506592889e2b531a3",
+    "source": "CLng(\"&H99c0\")-39252",
+    "tool_rhs": "108.0"
+  },
+  "q0094": {
+    "site_id": "s-1e025ff7593256dcf24cc1127a44e680",
+    "source": "5719230/CLng(\"&Hccf6\")",
+    "tool_rhs": null
+  },
+  "q0095": {
+    "site_id": "s-1e025ff7593256dcf24cc1127a44e680",
+    "source": "5719230/CLng(\"&Hccf6\")",
+    "tool_rhs": "109.00000000000001"
+  },
+  "q0096": {
+    "site_id": "s-1f96746f91930c51c44b44c773584d4c",
+    "source": "-14518+CLng(\"&H391a\")",
+    "tool_rhs": null
+  },
+  "q0097": {
+    "site_id": "s-1f96746f91930c51c44b44c773584d4c",
+    "source": "-14518+CLng(\"&H391a\")",
+    "tool_rhs": "100"
+  },
+  "q0098": {
+    "site_id": "s-1f96746f91930c51c44b44c773584d4c",
+    "source": "-14518+CLng(\"&H391a\")",
+    "tool_rhs": "100.0"
+  },
+  "q0099": {
+    "site_id": "s-2363115f618637779ad40508b4cf3d90",
+    "source": "-81502+CLng(\"&H13ec9\")",
+    "tool_rhs": null
+  },
+  "q0100": {
+    "site_id": "s-2363115f618637779ad40508b4cf3d90",
+    "source": "-81502+CLng(\"&H13ec9\")",
+    "tool_rhs": "107"
+  },
+  "q0101": {
+    "site_id": "s-2363115f618637779ad40508b4cf3d90",
+    "source": "-81502+CLng(\"&H13ec9\")",
+    "tool_rhs": "107.0"
+  },
+  "q0102": {
+    "site_id": "s-24fa9d7d28e998d611d9aa048942c7a4",
+    "source": "-82421+CLng(\"&H14223\")",
+    "tool_rhs": null
+  },
+  "q0103": {
+    "site_id": "s-24fa9d7d28e998d611d9aa048942c7a4",
+    "source": "-82421+CLng(\"&H14223\")",
+    "tool_rhs": "46"
+  },
+  "q0104": {
+    "site_id": "s-24fa9d7d28e998d611d9aa048942c7a4",
+    "source": "-82421+CLng(\"&H14223\")",
+    "tool_rhs": "46.0"
+  },
+  "q0105": {
+    "site_id": "s-2536e5bb6fd327f0758a71293b997168",
+    "source": "CLng(\"&Hc184\")-49440",
+    "tool_rhs": null
+  },
+  "q0106": {
+    "site_id": "s-2536e5bb6fd327f0758a71293b997168",
+    "source": "CLng(\"&Hc184\")-49440",
+    "tool_rhs": "100"
+  },
+  "q0107": {
+    "site_id": "s-2536e5bb6fd327f0758a71293b997168",
+    "source": "CLng(\"&Hc184\")-49440",
+    "tool_rhs": "100.0"
+  },
+  "q0108": {
+    "site_id": "s-26c1b7e476a0c7435a1509c0de0af83b",
+    "source": "914528/CLng(\"&H6fa3\")",
+    "tool_rhs": null
+  },
+  "q0109": {
+    "site_id": "s-26c1b7e476a0c7435a1509c0de0af83b",
+    "source": "914528/CLng(\"&H6fa3\")",
+    "tool_rhs": "32"
+  },
+  "q0110": {
+    "site_id": "s-26c1b7e476a0c7435a1509c0de0af83b",
+    "source": "914528/CLng(\"&H6fa3\")",
+    "tool_rhs": "32.0"
+  },
+  "q0111": {
+    "site_id": "s-2a66817eea3eb348a5030bf4c6a75bb3",
+    "source": "1218232/CLng(\"&H2906\")",
+    "tool_rhs": null
+  },
+  "q0112": {
+    "site_id": "s-2a66817eea3eb348a5030bf4c6a75bb3",
+    "source": "1218232/CLng(\"&H2906\")",
+    "tool_rhs": "116"
+  },
+  "q0113": {
+    "site_id": "s-2a66817eea3eb348a5030bf4c6a75bb3",
+    "source": "1218232/CLng(\"&H2906\")",
+    "tool_rhs": "116.0"
+  },
+  "q0114": {
+    "site_id": "s-2aa0d32cf94797e577845ee6b6ddc373",
+    "source": "-69602+CLng(\"&H11043\")",
+    "tool_rhs": null
+  },
+  "q0115": {
+    "site_id": "s-2aa0d32cf94797e577845ee6b6ddc373",
+    "source": "-69602+CLng(\"&H11043\")",
+    "tool_rhs": "97"
+  },
+  "q0116": {
+    "site_id": "s-2aa0d32cf94797e577845ee6b6ddc373",
+    "source": "-69602+CLng(\"&H11043\")",
+    "tool_rhs": "97.0"
+  },
+  "q0117": {
+    "site_id": "s-2b2eaa7bcc333d0262db1a68db7d500d",
+    "source": "5728141/CLng(\"&He6ad\")",
+    "tool_rhs": null
+  },
+  "q0118": {
+    "site_id": "s-2b2eaa7bcc333d0262db1a68db7d500d",
+    "source": "5728141/CLng(\"&He6ad\")",
+    "tool_rhs": "97"
+  },
+  "q0119": {
+    "site_id": "s-2b2eaa7bcc333d0262db1a68db7d500d",
+    "source": "5728141/CLng(\"&He6ad\")",
+    "tool_rhs": "97.0"
+  },
+  "q0120": {
+    "site_id": "s-2c0e0b85e55f3ad27f2347751548d9f8",
+    "source": "6221952/CLng(\"&Hf580\")",
+    "tool_rhs": null
+  },
+  "q0121": {
+    "site_id": "s-2c0e0b85e55f3ad27f2347751548d9f8",
+    "source": "6221952/CLng(\"&Hf580\")",
+    "tool_rhs": "98.99999999999999"
+  },
+  "q0122": {
+    "site_id": "s-2d9e7e95963440aae0dcae71345ebc6e",
+    "source": "CLng(\"&H4a96\")-18973",
+    "tool_rhs": null
+  },
+  "q0123": {
+    "site_id": "s-2d9e7e95963440aae0dcae71345ebc6e",
+    "source": "CLng(\"&H4a96\")-18973",
+    "tool_rhs": "121"
+  },
+  "q0124": {
+    "site_id": "s-2d9e7e95963440aae0dcae71345ebc6e",
+    "source": "CLng(\"&H4a96\")-18973",
+    "tool_rhs": "121.0"
+  },
+  "q0125": {
+    "site_id": "s-2e9bad3006d7e667140f910b8b44fafb",
+    "source": "7525035/CLng(\"&H117f3\")",
+    "tool_rhs": null
+  },
+  "q0126": {
+    "site_id": "s-2e9bad3006d7e667140f910b8b44fafb",
+    "source": "7525035/CLng(\"&H117f3\")",
+    "tool_rhs": "105"
+  },
+  "q0127": {
+    "site_id": "s-2e9bad3006d7e667140f910b8b44fafb",
+    "source": "7525035/CLng(\"&H117f3\")",
+    "tool_rhs": "105.0"
+  },
+  "q0128": {
+    "site_id": "s-30da04dcf81bb3b89a23c74304e9139e",
+    "source": "-45293+CLng(\"&Hb10d\")",
+    "tool_rhs": null
+  },
+  "q0129": {
+    "site_id": "s-30da04dcf81bb3b89a23c74304e9139e",
+    "source": "-45293+CLng(\"&Hb10d\")",
+    "tool_rhs": "32"
+  },
+  "q0130": {
+    "site_id": "s-30da04dcf81bb3b89a23c74304e9139e",
+    "source": "-45293+CLng(\"&Hb10d\")",
+    "tool_rhs": "32.0"
+  },
+  "q0131": {
+    "site_id": "s-329957d5a2aeafc7e30d9a10074e500a",
+    "source": "-34204+CLng(\"&H85d9\")",
+    "tool_rhs": null
+  },
+  "q0132": {
+    "site_id": "s-329957d5a2aeafc7e30d9a10074e500a",
+    "source": "-34204+CLng(\"&H85d9\")",
+    "tool_rhs": "61"
+  },
+  "q0133": {
+    "site_id": "s-329957d5a2aeafc7e30d9a10074e500a",
+    "source": "-34204+CLng(\"&H85d9\")",
+    "tool_rhs": "61.0"
+  },
+  "q0134": {
+    "site_id": "s-3614ed0eb4bde81d5aff8d02b9c89cff",
+    "source": "CLng(\"&Hd884\")-55376",
+    "tool_rhs": null
+  },
+  "q0135": {
+    "site_id": "s-3614ed0eb4bde81d5aff8d02b9c89cff",
+    "source": "CLng(\"&Hd884\")-55376",
+    "tool_rhs": "52"
+  },
+  "q0136": {
+    "site_id": "s-3614ed0eb4bde81d5aff8d02b9c89cff",
+    "source": "CLng(\"&Hd884\")-55376",
+    "tool_rhs": "52.0"
+  },
+  "q0137": {
+    "site_id": "s-362cce01fdb10a5b99f254df61d85d74",
+    "source": "781551/CLng(\"&H5283\")",
+    "tool_rhs": null
+  },
+  "q0138": {
+    "site_id": "s-362cce01fdb10a5b99f254df61d85d74",
+    "source": "781551/CLng(\"&H5283\")",
+    "tool_rhs": "37"
+  },
+  "q0139": {
+    "site_id": "s-362cce01fdb10a5b99f254df61d85d74",
+    "source": "781551/CLng(\"&H5283\")",
+    "tool_rhs": "37.0"
+  },
+  "q0140": {
+    "site_id": "s-3a0816c3e4ab8c18086e23ac352c5bcf",
+    "source": "1",
+    "tool_rhs": null
+  },
+  "q0141": {
+    "site_id": "s-3a0816c3e4ab8c18086e23ac352c5bcf",
+    "source": "1",
+    "tool_rhs": "1.0"
+  },
+  "q0142": {
+    "site_id": "s-3a14939ac63fe451e97c63f05662e3c4",
+    "source": "CLng(\"&H15e28\")-89531",
+    "tool_rhs": null
+  },
+  "q0143": {
+    "site_id": "s-3a14939ac63fe451e97c63f05662e3c4",
+    "source": "CLng(\"&H15e28\")-89531",
+    "tool_rhs": "109"
+  },
+  "q0144": {
+    "site_id": "s-3a14939ac63fe451e97c63f05662e3c4",
+    "source": "CLng(\"&H15e28\")-89531",
+    "tool_rhs": "109.0"
+  },
+  "q0145": {
+    "site_id": "s-3bfe9642bbc1660f31e4c6454f344168",
+    "source": "177086/CLng(\"&H70f\")",
+    "tool_rhs": null
+  },
+  "q0146": {
+    "site_id": "s-3bfe9642bbc1660f31e4c6454f344168",
+    "source": "177086/CLng(\"&H70f\")",
+    "tool_rhs": "98"
+  },
+  "q0147": {
+    "site_id": "s-3bfe9642bbc1660f31e4c6454f344168",
+    "source": "177086/CLng(\"&H70f\")",
+    "tool_rhs": "98.0"
+  },
+  "q0148": {
+    "site_id": "s-3c3e465048b3e812488aad5a910a6e2e",
+    "source": "-83857+CLng(\"&H147c4\")",
+    "tool_rhs": null
+  },
+  "q0149": {
+    "site_id": "s-3c3e465048b3e812488aad5a910a6e2e",
+    "source": "-83857+CLng(\"&H147c4\")",
+    "tool_rhs": "51"
+  },
+  "q0150": {
+    "site_id": "s-3c3e465048b3e812488aad5a910a6e2e",
+    "source": "-83857+CLng(\"&H147c4\")",
+    "tool_rhs": "51.0"
+  },
+  "q0151": {
+    "site_id": "s-3c729f6d40a28649cb4887b4a598a1fc",
+    "source": "-19271+CLng(\"&H4bb7\")",
+    "tool_rhs": null
+  },
+  "q0152": {
+    "site_id": "s-3c729f6d40a28649cb4887b4a598a1fc",
+    "source": "-19271+CLng(\"&H4bb7\")",
+    "tool_rhs": "112"
+  },
+  "q0153": {
+    "site_id": "s-3c729f6d40a28649cb4887b4a598a1fc",
+    "source": "-19271+CLng(\"&H4bb7\")",
+    "tool_rhs": "112.0"
+  },
+  "q0154": {
+    "site_id": "s-3df2f1f79f90d3529b5c33467c42c545",
+    "source": "6317600/CLng(\"&Hf6c8\")",
+    "tool_rhs": null
+  },
+  "q0155": {
+    "site_id": "s-3df2f1f79f90d3529b5c33467c42c545",
+    "source": "6317600/CLng(\"&Hf6c8\")",
+    "tool_rhs": "100.00000000000001"
+  },
+  "q0156": {
+    "site_id": "s-3efac3ecfbb081aedeb0e40c1c72fead",
+    "source": "CLng(\"&H94ca\")-38058",
+    "tool_rhs": null
+  },
+  "q0157": {
+    "site_id": "s-3efac3ecfbb081aedeb0e40c1c72fead",
+    "source": "CLng(\"&H94ca\")-38058",
+    "tool_rhs": "32"
+  },
+  "q0158": {
+    "site_id": "s-3efac3ecfbb081aedeb0e40c1c72fead",
+    "source": "CLng(\"&H94ca\")-38058",
+    "tool_rhs": "32.0"
+  },
+  "q0159": {
+    "site_id": "s-3f0643992a3333eb43c72007f586f6fc",
+    "source": "2326176/CLng(\"&H11bf5\")",
+    "tool_rhs": null
+  },
+  "q0160": {
+    "site_id": "s-3f0643992a3333eb43c72007f586f6fc",
+    "source": "2326176/CLng(\"&H11bf5\")",
+    "tool_rhs": "32"
+  },
+  "q0161": {
+    "site_id": "s-3f0643992a3333eb43c72007f586f6fc",
+    "source": "2326176/CLng(\"&H11bf5\")",
+    "tool_rhs": "32.0"
+  },
+  "q0162": {
+    "site_id": "s-420c757a40d2b26db7d92c9e82688496",
+    "source": "34",
+    "tool_rhs": null
+  },
+  "q0163": {
+    "site_id": "s-420c757a40d2b26db7d92c9e82688496",
+    "source": "34",
+    "tool_rhs": "34.0"
+  },
+  "q0164": {
+    "site_id": "s-447073c2929ab30783f02049754b3be8",
+    "source": "CLng(\"&H5cf5\")-23745",
+    "tool_rhs": null
+  },
+  "q0165": {
+    "site_id": "s-447073c2929ab30783f02049754b3be8",
+    "source": "CLng(\"&H5cf5\")-23745",
+    "tool_rhs": "52"
+  },
+  "q0166": {
+    "site_id": "s-447073c2929ab30783f02049754b3be8",
+    "source": "CLng(\"&H5cf5\")-23745",
+    "tool_rhs": "52.0"
+  },
+  "q0167": {
+    "site_id": "s-455f1e2c90842292540981a1424e6a1c",
+    "source": "9961244/CLng(\"&H16f16\")",
+    "tool_rhs": null
+  },
+  "q0168": {
+    "site_id": "s-455f1e2c90842292540981a1424e6a1c",
+    "source": "9961244/CLng(\"&H16f16\")",
+    "tool_rhs": "106"
+  },
+  "q0169": {
+    "site_id": "s-455f1e2c90842292540981a1424e6a1c",
+    "source": "9961244/CLng(\"&H16f16\")",
+    "tool_rhs": "106.0"
+  },
+  "q0170": {
+    "site_id": "s-472fc4549ac07e0f352451af974c85c4",
+    "source": "-34496+CLng(\"&H871c\")",
+    "tool_rhs": null
+  },
+  "q0171": {
+    "site_id": "s-472fc4549ac07e0f352451af974c85c4",
+    "source": "-34496+CLng(\"&H871c\")",
+    "tool_rhs": "92"
+  },
+  "q0172": {
+    "site_id": "s-472fc4549ac07e0f352451af974c85c4",
+    "source": "-34496+CLng(\"&H871c\")",
+    "tool_rhs": "92.0"
+  },
+  "q0173": {
+    "site_id": "s-4739cdd582dedf6d5bd1301d28600a1b",
+    "source": "2378164/CLng(\"&H1113a\")",
+    "tool_rhs": null
+  },
+  "q0174": {
+    "site_id": "s-4739cdd582dedf6d5bd1301d28600a1b",
+    "source": "2378164/CLng(\"&H1113a\")",
+    "tool_rhs": "34"
+  },
+  "q0175": {
+    "site_id": "s-4739cdd582dedf6d5bd1301d28600a1b",
+    "source": "2378164/CLng(\"&H1113a\")",
+    "tool_rhs": "34.0"
+  },
+  "q0176": {
+    "site_id": "s-478b7f4e2dddc4f8a5313d6157336544",
+    "source": "CLng(\"&H1f93\")-7984",
+    "tool_rhs": null
+  },
+  "q0177": {
+    "site_id": "s-478b7f4e2dddc4f8a5313d6157336544",
+    "source": "CLng(\"&H1f93\")-7984",
+    "tool_rhs": "99"
+  },
+  "q0178": {
+    "site_id": "s-478b7f4e2dddc4f8a5313d6157336544",
+    "source": "CLng(\"&H1f93\")-7984",
+    "tool_rhs": "99.0"
+  },
+  "q0179": {
+    "site_id": "s-491511c14107567e3ddd44adc763580b",
+    "source": "CLng(\"&H13068\")-77891",
+    "tool_rhs": null
+  },
+  "q0180": {
+    "site_id": "s-491511c14107567e3ddd44adc763580b",
+    "source": "CLng(\"&H13068\")-77891",
+    "tool_rhs": "37"
+  },
+  "q0181": {
+    "site_id": "s-491511c14107567e3ddd44adc763580b",
+    "source": "CLng(\"&H13068\")-77891",
+    "tool_rhs": "37.0"
+  },
+  "q0182": {
+    "site_id": "s-4a454588982731afbe2b95d6a83deb7c",
+    "source": "-87093+CLng(\"&H1545a\")",
+    "tool_rhs": null
+  },
+  "q0183": {
+    "site_id": "s-4a454588982731afbe2b95d6a83deb7c",
+    "source": "-87093+CLng(\"&H1545a\")",
+    "tool_rhs": "37"
+  },
+  "q0184": {
+    "site_id": "s-4a454588982731afbe2b95d6a83deb7c",
+    "source": "-87093+CLng(\"&H1545a\")",
+    "tool_rhs": "37.0"
+  },
+  "q0185": {
+    "site_id": "s-4a5bfda086df1b0dea31e29d93d6a58c",
+    "source": "CLng(\"&Hd266\")-53830",
+    "tool_rhs": null
+  },
+  "q0186": {
+    "site_id": "s-4a5bfda086df1b0dea31e29d93d6a58c",
+    "source": "CLng(\"&Hd266\")-53830",
+    "tool_rhs": "32"
+  },
+  "q0187": {
+    "site_id": "s-4a5bfda086df1b0dea31e29d93d6a58c",
+    "source": "CLng(\"&Hd266\")-53830",
+    "tool_rhs": "32.0"
+  },
+  "q0188": {
+    "site_id": "s-4af23f2b0810daca318ec97131182b7a",
+    "source": "CLng(\"&H15ee4\")-89736",
+    "tool_rhs": null
+  },
+  "q0189": {
+    "site_id": "s-4af23f2b0810daca318ec97131182b7a",
+    "source": "CLng(\"&H15ee4\")-89736",
+    "tool_rhs": "92"
+  },
+  "q0190": {
+    "site_id": "s-4af23f2b0810daca318ec97131182b7a",
+    "source": "CLng(\"&H15ee4\")-89736",
+    "tool_rhs": "92.0"
+  },
+  "q0191": {
+    "site_id": "s-4d9c3c1e62e455e34f5fb353d6597bf6",
+    "source": "-1232+CLng(\"&H540\")",
+    "tool_rhs": null
+  },
+  "q0192": {
+    "site_id": "s-4d9c3c1e62e455e34f5fb353d6597bf6",
+    "source": "-1232+CLng(\"&H540\")",
+    "tool_rhs": "112"
+  },
+  "q0193": {
+    "site_id": "s-4d9c3c1e62e455e34f5fb353d6597bf6",
+    "source": "-1232+CLng(\"&H540\")",
+    "tool_rhs": "112.0"
+  },
+  "q0194": {
+    "site_id": "s-4e573235cfcf03a24bd232403fdff282",
+    "source": "CLng(\"&H5175\")-20748",
+    "tool_rhs": null
+  },
+  "q0195": {
+    "site_id": "s-4e573235cfcf03a24bd232403fdff282",
+    "source": "CLng(\"&H5175\")-20748",
+    "tool_rhs": "105"
+  },
+  "q0196": {
+    "site_id": "s-4e573235cfcf03a24bd232403fdff282",
+    "source": "CLng(\"&H5175\")-20748",
+    "tool_rhs": "105.0"
+  },
+  "q0197": {
+    "site_id": "s-52e3f61bc3678da7c009c84aeeef712f",
+    "source": "-39041+CLng(\"&H98f5\")",
+    "tool_rhs": null
+  },
+  "q0198": {
+    "site_id": "s-52e3f61bc3678da7c009c84aeeef712f",
+    "source": "-39041+CLng(\"&H98f5\")",
+    "tool_rhs": "116"
+  },
+  "q0199": {
+    "site_id": "s-52e3f61bc3678da7c009c84aeeef712f",
+    "source": "-39041+CLng(\"&H98f5\")",
+    "tool_rhs": "116.0"
+  },
+  "q0200": {
+    "site_id": "s-535dbaf7c26c38ee09c172f181c2577d",
+    "source": "CLng(\"&H134f4\")-79060",
+    "tool_rhs": null
+  },
+  "q0201": {
+    "site_id": "s-535dbaf7c26c38ee09c172f181c2577d",
+    "source": "CLng(\"&H134f4\")-79060",
+    "tool_rhs": "32"
+  },
+  "q0202": {
+    "site_id": "s-535dbaf7c26c38ee09c172f181c2577d",
+    "source": "CLng(\"&H134f4\")-79060",
+    "tool_rhs": "32.0"
+  },
+  "q0203": {
+    "site_id": "s-54dd6209cf42f97a4d64768e6203c458",
+    "source": "CLng(\"&He356\")-58166",
+    "tool_rhs": null
+  },
+  "q0204": {
+    "site_id": "s-54dd6209cf42f97a4d64768e6203c458",
+    "source": "CLng(\"&He356\")-58166",
+    "tool_rhs": "32"
+  },
+  "q0205": {
+    "site_id": "s-54dd6209cf42f97a4d64768e6203c458",
+    "source": "CLng(\"&He356\")-58166",
+    "tool_rhs": "32.0"
+  },
+  "q0206": {
+    "site_id": "s-59286606da6fc5db46cc651df63a1eb5",
+    "source": "3261140/CLng(\"&H8354\")",
+    "tool_rhs": null
+  },
+  "q0207": {
+    "site_id": "s-59286606da6fc5db46cc651df63a1eb5",
+    "source": "3261140/CLng(\"&H8354\")",
+    "tool_rhs": "97"
+  },
+  "q0208": {
+    "site_id": "s-59286606da6fc5db46cc651df63a1eb5",
+    "source": "3261140/CLng(\"&H8354\")",
+    "tool_rhs": "97.0"
+  },
+  "q0209": {
+    "site_id": "s-59eb2019fc5e7bf172c085fcc94eeba3",
+    "source": "-29745+CLng(\"&H74aa\")",
+    "tool_rhs": null
+  },
+  "q0210": {
+    "site_id": "s-59eb2019fc5e7bf172c085fcc94eeba3",
+    "source": "-29745+CLng(\"&H74aa\")",
+    "tool_rhs": "121"
+  },
+  "q0211": {
+    "site_id": "s-59eb2019fc5e7bf172c085fcc94eeba3",
+    "source": "-29745+CLng(\"&H74aa\")",
+    "tool_rhs": "121.0"
+  },
+  "q0212": {
+    "site_id": "s-5a51fa559c8e11ef3eb6d2275fb695ea",
+    "source": "3622644/CLng(\"&H8307\")",
+    "tool_rhs": null
+  },
+  "q0213": {
+    "site_id": "s-5a51fa559c8e11ef3eb6d2275fb695ea",
+    "source": "3622644/CLng(\"&H8307\")",
+    "tool_rhs": "108"
+  },
+  "q0214": {
+    "site_id": "s-5a51fa559c8e11ef3eb6d2275fb695ea",
+    "source": "3622644/CLng(\"&H8307\")",
+    "tool_rhs": "108.0"
+  },
+  "q0215": {
+    "site_id": "s-5d1ca764921ef4d08f561694efa54492",
+    "source": "-8620+CLng(\"&H2218\")",
+    "tool_rhs": null
+  },
+  "q0216": {
+    "site_id": "s-5d1ca764921ef4d08f561694efa54492",
+    "source": "-8620+CLng(\"&H2218\")",
+    "tool_rhs": "108"
+  },
+  "q0217": {
+    "site_id": "s-5d1ca764921ef4d08f561694efa54492",
+    "source": "-8620+CLng(\"&H2218\")",
+    "tool_rhs": "108.0"
+  },
+  "q0218": {
+    "site_id": "s-5d8a1b49acccb79fbd5970b8faff4c29",
+    "source": "CLng(\"&Hde47\")-56866",
+    "tool_rhs": null
+  },
+  "q0219": {
+    "site_id": "s-5d8a1b49acccb79fbd5970b8faff4c29",
+    "source": "CLng(\"&Hde47\")-56866",
+    "tool_rhs": "37"
+  },
+  "q0220": {
+    "site_id": "s-5d8a1b49acccb79fbd5970b8faff4c29",
+    "source": "CLng(\"&Hde47\")-56866",
+    "tool_rhs": "37.0"
+  },
+  "q0221": {
+    "site_id": "s-5ec02b9fa16241ef6f4b42a7fecf94eb",
+    "source": "315146/CLng(\"&H1ac3\")",
+    "tool_rhs": null
+  },
+  "q0222": {
+    "site_id": "s-5ec02b9fa16241ef6f4b42a7fecf94eb",
+    "source": "315146/CLng(\"&H1ac3\")",
+    "tool_rhs": "46"
+  },
+  "q0223": {
+    "site_id": "s-5ec02b9fa16241ef6f4b42a7fecf94eb",
+    "source": "315146/CLng(\"&H1ac3\")",
+    "tool_rhs": "46.0"
+  },
+  "q0224": {
+    "site_id": "s-60df7e19e299d2dba08af09808e347e1",
+    "source": "-74663+CLng(\"&H12417\")",
+    "tool_rhs": null
+  },
+  "q0225": {
+    "site_id": "s-60df7e19e299d2dba08af09808e347e1",
+    "source": "-74663+CLng(\"&H12417\")",
+    "tool_rhs": "112"
+  },
+  "q0226": {
+    "site_id": "s-60df7e19e299d2dba08af09808e347e1",
+    "source": "-74663+CLng(\"&H12417\")",
+    "tool_rhs": "112.0"
+  },
+  "q0227": {
+    "site_id": "s-60e1b2c9dbec4cb2ea22590b3ef76aae",
+    "source": "CLng(\"&H60b5\")-24725",
+    "tool_rhs": null
+  },
+  "q0228": {
+    "site_id": "s-60e1b2c9dbec4cb2ea22590b3ef76aae",
+    "source": "CLng(\"&H60b5\")-24725",
+    "tool_rhs": "32"
+  },
+  "q0229": {
+    "site_id": "s-60e1b2c9dbec4cb2ea22590b3ef76aae",
+    "source": "CLng(\"&H60b5\")-24725",
+    "tool_rhs": "32.0"
+  },
+  "q0230": {
+    "site_id": "s-62647acc0317762e02741f9d8831c897",
+    "source": "-81512+CLng(\"&H13ecd\")",
+    "tool_rhs": null
+  },
+  "q0231": {
+    "site_id": "s-62647acc0317762e02741f9d8831c897",
+    "source": "-81512+CLng(\"&H13ecd\")",
+    "tool_rhs": "101"
+  },
+  "q0232": {
+    "site_id": "s-62647acc0317762e02741f9d8831c897",
+    "source": "-81512+CLng(\"&H13ecd\")",
+    "tool_rhs": "101.0"
+  },
+  "q0233": {
+    "site_id": "s-63035930714ae5c57d97c64ad54e69e9",
+    "source": "CLng(\"&H13159\")-78090",
+    "tool_rhs": null
+  },
+  "q0234": {
+    "site_id": "s-63035930714ae5c57d97c64ad54e69e9",
+    "source": "CLng(\"&H13159\")-78090",
+    "tool_rhs": "79"
+  },
+  "q0235": {
+    "site_id": "s-63035930714ae5c57d97c64ad54e69e9",
+    "source": "CLng(\"&H13159\")-78090",
+    "tool_rhs": "79.0"
+  },
+  "q0236": {
+    "site_id": "s-63c74a7fbab53e17bac483cc937efc95",
+    "source": "-18056+CLng(\"&H46ea\")",
+    "tool_rhs": null
+  },
+  "q0237": {
+    "site_id": "s-63c74a7fbab53e17bac483cc937efc95",
+    "source": "-18056+CLng(\"&H46ea\")",
+    "tool_rhs": "98"
+  },
+  "q0238": {
+    "site_id": "s-63c74a7fbab53e17bac483cc937efc95",
+    "source": "-18056+CLng(\"&H46ea\")",
+    "tool_rhs": "98.0"
+  },
+  "q0239": {
+    "site_id": "s-65faa919ef5c95fc939e3d70f796d7d0",
+    "source": "1078365/CLng(\"&H71d9\")",
+    "tool_rhs": null
+  },
+  "q0240": {
+    "site_id": "s-65faa919ef5c95fc939e3d70f796d7d0",
+    "source": "1078365/CLng(\"&H71d9\")",
+    "tool_rhs": "37"
+  },
+  "q0241": {
+    "site_id": "s-65faa919ef5c95fc939e3d70f796d7d0",
+    "source": "1078365/CLng(\"&H71d9\")",
+    "tool_rhs": "37.0"
+  },
+  "q0242": {
+    "site_id": "s-69e448297b0642ec8e62e7ce11a62326",
+    "source": "-29389+CLng(\"&H72fb\")",
+    "tool_rhs": null
+  },
+  "q0243": {
+    "site_id": "s-69e448297b0642ec8e62e7ce11a62326",
+    "source": "-29389+CLng(\"&H72fb\")",
+    "tool_rhs": "46"
+  },
+  "q0244": {
+    "site_id": "s-69e448297b0642ec8e62e7ce11a62326",
+    "source": "-29389+CLng(\"&H72fb\")",
+    "tool_rhs": "46.0"
+  },
+  "q0245": {
+    "site_id": "s-6a4228e12238bc0ba4d9d0d7e2fe35c4",
+    "source": "CLng(\"&H1845a\")-99314",
+    "tool_rhs": null
+  },
+  "q0246": {
+    "site_id": "s-6a4228e12238bc0ba4d9d0d7e2fe35c4",
+    "source": "CLng(\"&H1845a\")-99314",
+    "tool_rhs": "104"
+  },
+  "q0247": {
+    "site_id": "s-6a4228e12238bc0ba4d9d0d7e2fe35c4",
+    "source": "CLng(\"&H1845a\")-99314",
+    "tool_rhs": "104.0"
+  },
+  "q0248": {
+    "site_id": "s-6a5d85fddb44cb9c2a9e4d851439cda0",
+    "source": "5234022/CLng(\"&Hca6e\")",
+    "tool_rhs": null
+  },
+  "q0249": {
+    "site_id": "s-6a5d85fddb44cb9c2a9e4d851439cda0",
+    "source": "5234022/CLng(\"&Hca6e\")",
+    "tool_rhs": "101"
+  },
+  "q0250": {
+    "site_id": "s-6a5d85fddb44cb9c2a9e4d851439cda0",
+    "source": "5234022/CLng(\"&Hca6e\")",
+    "tool_rhs": "101.0"
+  },
+  "q0251": {
+    "site_id": "s-6b1986eeef7fd14a7c1f56816f245788",
+    "source": "CLng(\"&H148ad\")-84033",
+    "tool_rhs": null
+  },
+  "q0252": {
+    "site_id": "s-6b1986eeef7fd14a7c1f56816f245788",
+    "source": "CLng(\"&H148ad\")-84033",
+    "tool_rhs": "108"
+  },
+  "q0253": {
+    "site_id": "s-6b1986eeef7fd14a7c1f56816f245788",
+    "source": "CLng(\"&H148ad\")-84033",
+    "tool_rhs": "108.0"
+  },
+  "q0254": {
+    "site_id": "s-6b40de19458a7fa6717060d29fb0b931",
+    "source": "2833712/CLng(\"&H62d5\")",
+    "tool_rhs": null
+  },
+  "q0255": {
+    "site_id": "s-6b40de19458a7fa6717060d29fb0b931",
+    "source": "2833712/CLng(\"&H62d5\")",
+    "tool_rhs": "112"
+  },
+  "q0256": {
+    "site_id": "s-6b40de19458a7fa6717060d29fb0b931",
+    "source": "2833712/CLng(\"&H62d5\")",
+    "tool_rhs": "112.0"
+  },
+  "q0257": {
+    "site_id": "s-6b643cbd8f7b72f11b4a03cbd6770f78",
+    "source": "-4461+CLng(\"&H11cf\")",
+    "tool_rhs": null
+  },
+  "q0258": {
+    "site_id": "s-6b643cbd8f7b72f11b4a03cbd6770f78",
+    "source": "-4461+CLng(\"&H11cf\")",
+    "tool_rhs": "98"
+  },
+  "q0259": {
+    "site_id": "s-6b643cbd8f7b72f11b4a03cbd6770f78",
+    "source": "-4461+CLng(\"&H11cf\")",
+    "tool_rhs": "98.0"
+  },
+  "q0260": {
+    "site_id": "s-6c7f8ea2187bf9c830b03349105c3206",
+    "source": "51+CLng(\"&H2e\")",
+    "tool_rhs": null
+  },
+  "q0261": {
+    "site_id": "s-6c7f8ea2187bf9c830b03349105c3206",
+    "source": "51+CLng(\"&H2e\")",
+    "tool_rhs": "97"
+  },
+  "q0262": {
+    "site_id": "s-6c7f8ea2187bf9c830b03349105c3206",
+    "source": "51+CLng(\"&H2e\")",
+    "tool_rhs": "97.0"
+  },
+  "q0263": {
+    "site_id": "s-6d5582d933652e1d4e135ff7192d526f",
+    "source": "CLng(\"&H3d2d\")-15624",
+    "tool_rhs": null
+  },
+  "q0264": {
+    "site_id": "s-6d5582d933652e1d4e135ff7192d526f",
+    "source": "CLng(\"&H3d2d\")-15624",
+    "tool_rhs": "37"
+  },
+  "q0265": {
+    "site_id": "s-6d5582d933652e1d4e135ff7192d526f",
+    "source": "CLng(\"&H3d2d\")-15624",
+    "tool_rhs": "37.0"
+  },
+  "q0266": {
+    "site_id": "s-71de22f268e3eaa619f29f6bd8867602",
+    "source": "-46840+CLng(\"&Hb759\")",
+    "tool_rhs": null
+  },
+  "q0267": {
+    "site_id": "s-71de22f268e3eaa619f29f6bd8867602",
+    "source": "-46840+CLng(\"&Hb759\")",
+    "tool_rhs": "97"
+  },
+  "q0268": {
+    "site_id": "s-71de22f268e3eaa619f29f6bd8867602",
+    "source": "-46840+CLng(\"&Hb759\")",
+    "tool_rhs": "97.0"
+  },
+  "q0269": {
+    "site_id": "s-7459a065ff1cab80f154f310e9ed4645",
+    "source": "-9035+CLng(\"&H239e\")",
+    "tool_rhs": null
+  },
+  "q0270": {
+    "site_id": "s-7459a065ff1cab80f154f310e9ed4645",
+    "source": "-9035+CLng(\"&H239e\")",
+    "tool_rhs": "83"
+  },
+  "q0271": {
+    "site_id": "s-7459a065ff1cab80f154f310e9ed4645",
+    "source": "-9035+CLng(\"&H239e\")",
+    "tool_rhs": "83.0"
+  },
+  "q0272": {
+    "site_id": "s-75029fc7f62816cfc6a62ce2819acfc0",
+    "source": "CLng(\"&H33f7\")-13232",
+    "tool_rhs": null
+  },
+  "q0273": {
+    "site_id": "s-75029fc7f62816cfc6a62ce2819acfc0",
+    "source": "CLng(\"&H33f7\")-13232",
+    "tool_rhs": "71"
+  },
+  "q0274": {
+    "site_id": "s-75029fc7f62816cfc6a62ce2819acfc0",
+    "source": "CLng(\"&H33f7\")-13232",
+    "tool_rhs": "71.0"
+  },
+  "q0275": {
+    "site_id": "s-75ced74e28eb47bf21f92320d8769657",
+    "source": "5",
+    "tool_rhs": null
+  },
+  "q0276": {
+    "site_id": "s-75ced74e28eb47bf21f92320d8769657",
+    "source": "5",
+    "tool_rhs": "5.0"
+  },
+  "q0277": {
+    "site_id": "s-76169c7a40f0b7ccf9d3ac6f3ee0b26c",
+    "source": "-37383+CLng(\"&H9279\")",
+    "tool_rhs": null
+  },
+  "q0278": {
+    "site_id": "s-76169c7a40f0b7ccf9d3ac6f3ee0b26c",
+    "source": "-37383+CLng(\"&H9279\")",
+    "tool_rhs": "114"
+  },
+  "q0279": {
+    "site_id": "s-76169c7a40f0b7ccf9d3ac6f3ee0b26c",
+    "source": "-37383+CLng(\"&H9279\")",
+    "tool_rhs": "114.0"
+  },
+  "q0280": {
+    "site_id": "s-762d13b7300098776f397c779959bead",
+    "source": "CLng(\"&H6463\")-25598",
+    "tool_rhs": null
+  },
+  "q0281": {
+    "site_id": "s-762d13b7300098776f397c779959bead",
+    "source": "CLng(\"&H6463\")-25598",
+    "tool_rhs": "101"
+  },
+  "q0282": {
+    "site_id": "s-762d13b7300098776f397c779959bead",
+    "source": "CLng(\"&H6463\")-25598",
+    "tool_rhs": "101.0"
+  },
+  "q0283": {
+    "site_id": "s-78915bd2c66ac2b5da5d93ee5fd0b2ff",
+    "source": "-7378+CLng(\"&H1d19\")",
+    "tool_rhs": null
+  },
+  "q0284": {
+    "site_id": "s-78915bd2c66ac2b5da5d93ee5fd0b2ff",
+    "source": "-7378+CLng(\"&H1d19\")",
+    "tool_rhs": "71"
+  },
+  "q0285": {
+    "site_id": "s-78915bd2c66ac2b5da5d93ee5fd0b2ff",
+    "source": "-7378+CLng(\"&H1d19\")",
+    "tool_rhs": "71.0"
+  },
+  "q0286": {
+    "site_id": "s-78e76ff7366e61d087f846dddaa5c24b",
+    "source": "-94074+CLng(\"&H16fde\")",
+    "tool_rhs": null
+  },
+  "q0287": {
+    "site_id": "s-78e76ff7366e61d087f846dddaa5c24b",
+    "source": "-94074+CLng(\"&H16fde\")",
+    "tool_rhs": "100"
+  },
+  "q0288": {
+    "site_id": "s-78e76ff7366e61d087f846dddaa5c24b",
+    "source": "-94074+CLng(\"&H16fde\")",
+    "tool_rhs": "100.0"
+  },
+  "q0289": {
+    "site_id": "s-7904113258a45edf58550b56ed0df87e",
+    "source": "3773518/CLng(\"&H14071\")",
+    "tool_rhs": null
+  },
+  "q0290": {
+    "site_id": "s-7904113258a45edf58550b56ed0df87e",
+    "source": "3773518/CLng(\"&H14071\")",
+    "tool_rhs": "46"
+  },
+  "q0291": {
+    "site_id": "s-7904113258a45edf58550b56ed0df87e",
+    "source": "3773518/CLng(\"&H14071\")",
+    "tool_rhs": "46.0"
+  },
+  "q0292": {
+    "site_id": "s-7bddd71d3c4d4a1867e6770168ec6fcc",
+    "source": "-50839+CLng(\"&Hc6c8\")",
+    "tool_rhs": null
+  },
+  "q0293": {
+    "site_id": "s-7bddd71d3c4d4a1867e6770168ec6fcc",
+    "source": "-50839+CLng(\"&Hc6c8\")",
+    "tool_rhs": "49"
+  },
+  "q0294": {
+    "site_id": "s-7bddd71d3c4d4a1867e6770168ec6fcc",
+    "source": "-50839+CLng(\"&Hc6c8\")",
+    "tool_rhs": "49.0"
+  },
+  "q0295": {
+    "site_id": "s-7c580436977245dd62b54d9f14535a69",
+    "source": "6019216/CLng(\"&Hd1ef\")",
+    "tool_rhs": null
+  },
+  "q0296": {
+    "site_id": "s-7c580436977245dd62b54d9f14535a69",
+    "source": "6019216/CLng(\"&Hd1ef\")",
+    "tool_rhs": "112"
+  },
+  "q0297": {
+    "site_id": "s-7c580436977245dd62b54d9f14535a69",
+    "source": "6019216/CLng(\"&Hd1ef\")",
+    "tool_rhs": "112.0"
+  },
+  "q0298": {
+    "site_id": "s-7f85c727e38564b29e0db5e00fede7b2",
+    "source": "CLng(\"&H8c5a\")-35890",
+    "tool_rhs": null
+  },
+  "q0299": {
+    "site_id": "s-7f85c727e38564b29e0db5e00fede7b2",
+    "source": "CLng(\"&H8c5a\")-35890",
+    "tool_rhs": "40"
+  },
+  "q0300": {
+    "site_id": "s-7f85c727e38564b29e0db5e00fede7b2",
+    "source": "CLng(\"&H8c5a\")-35890",
+    "tool_rhs": "40.0"
+  },
+  "q0301": {
+    "site_id": "s-82001f9854d9cd68153371682c4d6c79",
+    "source": "334544/CLng(\"&Hb44\")",
+    "tool_rhs": null
+  },
+  "q0302": {
+    "site_id": "s-82001f9854d9cd68153371682c4d6c79",
+    "source": "334544/CLng(\"&Hb44\")",
+    "tool_rhs": "116"
+  },
+  "q0303": {
+    "site_id": "s-82001f9854d9cd68153371682c4d6c79",
+    "source": "334544/CLng(\"&Hb44\")",
+    "tool_rhs": "116.0"
+  },
+  "q0304": {
+    "site_id": "s-8260ee04434f2d49746b93c0ee69f1a7",
+    "source": "CLng(\"&H3249\")-12761",
+    "tool_rhs": null
+  },
+  "q0305": {
+    "site_id": "s-8260ee04434f2d49746b93c0ee69f1a7",
+    "source": "CLng(\"&H3249\")-12761",
+    "tool_rhs": "112"
+  },
+  "q0306": {
+    "site_id": "s-8260ee04434f2d49746b93c0ee69f1a7",
+    "source": "CLng(\"&H3249\")-12761",
+    "tool_rhs": "112.0"
+  },
+  "q0307": {
+    "site_id": "s-8315de168b8f85e141b4ebfedd27c714",
+    "source": "CLng(\"&H93b0\")-37731",
+    "tool_rhs": null
+  },
+  "q0308": {
+    "site_id": "s-8315de168b8f85e141b4ebfedd27c714",
+    "source": "CLng(\"&H93b0\")-37731",
+    "tool_rhs": "77"
+  },
+  "q0309": {
+    "site_id": "s-8315de168b8f85e141b4ebfedd27c714",
+    "source": "CLng(\"&H93b0\")-37731",
+    "tool_rhs": "77.0"
+  },
+  "q0310": {
+    "site_id": "s-8350a0c716e572081acd667e185ec7b9",
+    "source": "7657884/CLng(\"&Hffac\")",
+    "tool_rhs": null
+  },
+  "q0311": {
+    "site_id": "s-8350a0c716e572081acd667e185ec7b9",
+    "source": "7657884/CLng(\"&Hffac\")",
+    "tool_rhs": "117.00000000000001"
+  },
+  "q0312": {
+    "site_id": "s-8377e92818c3177606911e2b4f4b7980",
+    "source": "CLng(\"&H1799e\")-96549",
+    "tool_rhs": null
+  },
+  "q0313": {
+    "site_id": "s-8377e92818c3177606911e2b4f4b7980",
+    "source": "CLng(\"&H1799e\")-96549",
+    "tool_rhs": "121"
+  },
+  "q0314": {
+    "site_id": "s-8377e92818c3177606911e2b4f4b7980",
+    "source": "CLng(\"&H1799e\")-96549",
+    "tool_rhs": "121.0"
+  },
+  "q0315": {
+    "site_id": "s-84a53907b6d5044f224ea3777b23ca2f",
+    "source": "CLng(\"&H153ff\")-86925",
+    "tool_rhs": null
+  },
+  "q0316": {
+    "site_id": "s-84a53907b6d5044f224ea3777b23ca2f",
+    "source": "CLng(\"&H153ff\")-86925",
+    "tool_rhs": "114"
+  },
+  "q0317": {
+    "site_id": "s-84a53907b6d5044f224ea3777b23ca2f",
+    "source": "CLng(\"&H153ff\")-86925",
+    "tool_rhs": "114.0"
+  },
+  "q0318": {
+    "site_id": "s-8505cfe1a7e6a213b0feb4cd3bce1716",
+    "source": "-13751+CLng(\"&H360e\")",
+    "tool_rhs": null
+  },
+  "q0319": {
+    "site_id": "s-8505cfe1a7e6a213b0feb4cd3bce1716",
+    "source": "-13751+CLng(\"&H360e\")",
+    "tool_rhs": "87"
+  },
+  "q0320": {
+    "site_id": "s-8505cfe1a7e6a213b0feb4cd3bce1716",
+    "source": "-13751+CLng(\"&H360e\")",
+    "tool_rhs": "87.0"
+  },
+  "q0321": {
+    "site_id": "s-857ae0aa80134396d1435ba3c16f67b6",
+    "source": "-94957+CLng(\"&H17357\")",
+    "tool_rhs": null
+  },
+  "q0322": {
+    "site_id": "s-857ae0aa80134396d1435ba3c16f67b6",
+    "source": "-94957+CLng(\"&H17357\")",
+    "tool_rhs": "106"
+  },
+  "q0323": {
+    "site_id": "s-857ae0aa80134396d1435ba3c16f67b6",
+    "source": "-94957+CLng(\"&H17357\")",
+    "tool_rhs": "106.0"
+  },
+  "q0324": {
+    "site_id": "s-872ee26874330bc5d82b35eb06dad98e",
+    "source": "7192248/CLng(\"&H14e76\")",
+    "tool_rhs": null
+  },
+  "q0325": {
+    "site_id": "s-872ee26874330bc5d82b35eb06dad98e",
+    "source": "7192248/CLng(\"&H14e76\")",
+    "tool_rhs": "84"
+  },
+  "q0326": {
+    "site_id": "s-872ee26874330bc5d82b35eb06dad98e",
+    "source": "7192248/CLng(\"&H14e76\")",
+    "tool_rhs": "84.0"
+  },
+  "q0327": {
+    "site_id": "s-881e89560e6df93b1c3ddd9aaf2fc3fd",
+    "source": "-91279+CLng(\"&H164af\")",
+    "tool_rhs": null
+  },
+  "q0328": {
+    "site_id": "s-881e89560e6df93b1c3ddd9aaf2fc3fd",
+    "source": "-91279+CLng(\"&H164af\")",
+    "tool_rhs": "32"
+  },
+  "q0329": {
+    "site_id": "s-881e89560e6df93b1c3ddd9aaf2fc3fd",
+    "source": "-91279+CLng(\"&H164af\")",
+    "tool_rhs": "32.0"
+  },
+  "q0330": {
+    "site_id": "s-8a953659ac0be39034e4d225916d2e33",
+    "source": "CLng(\"&H2c73\")-11268",
+    "tool_rhs": null
+  },
+  "q0331": {
+    "site_id": "s-8a953659ac0be39034e4d225916d2e33",
+    "source": "CLng(\"&H2c73\")-11268",
+    "tool_rhs": "111"
+  },
+  "q0332": {
+    "site_id": "s-8a953659ac0be39034e4d225916d2e33",
+    "source": "CLng(\"&H2c73\")-11268",
+    "tool_rhs": "111.0"
+  },
+  "q0333": {
+    "site_id": "s-8b0204eab40ad53f069078c7f149e0ce",
+    "source": "CLng(\"&H13d85\")-81188",
+    "tool_rhs": null
+  },
+  "q0334": {
+    "site_id": "s-8b0204eab40ad53f069078c7f149e0ce",
+    "source": "CLng(\"&H13d85\")-81188",
+    "tool_rhs": "97"
+  },
+  "q0335": {
+    "site_id": "s-8b0204eab40ad53f069078c7f149e0ce",
+    "source": "CLng(\"&H13d85\")-81188",
+    "tool_rhs": "97.0"
+  },
+  "q0336": {
+    "site_id": "s-8b57fbd02d8380c5de2356be8c6b6e7a",
+    "source": "CLng(\"&H8864\")-34829",
+    "tool_rhs": null
+  },
+  "q0337": {
+    "site_id": "s-8b57fbd02d8380c5de2356be8c6b6e7a",
+    "source": "CLng(\"&H8864\")-34829",
+    "tool_rhs": "87"
+  },
+  "q0338": {
+    "site_id": "s-8b57fbd02d8380c5de2356be8c6b6e7a",
+    "source": "CLng(\"&H8864\")-34829",
+    "tool_rhs": "87.0"
+  },
+  "q0339": {
+    "site_id": "s-8b7e62df495c447e9024207e55bf4216",
+    "source": "CLng(\"&H17799\")-96056",
+    "tool_rhs": null
+  },
+  "q0340": {
+    "site_id": "s-8b7e62df495c447e9024207e55bf4216",
+    "source": "CLng(\"&H17799\")-96056",
+    "tool_rhs": "97"
+  },
+  "q0341": {
+    "site_id": "s-8b7e62df495c447e9024207e55bf4216",
+    "source": "CLng(\"&H17799\")-96056",
+    "tool_rhs": "97.0"
+  },
+  "q0342": {
+    "site_id": "s-8ecbc6fe872117747760aa35efc9e4d1",
+    "source": "-10076+CLng(\"&H27bd\")",
+    "tool_rhs": null
+  },
+  "q0343": {
+    "site_id": "s-8ecbc6fe872117747760aa35efc9e4d1",
+    "source": "-10076+CLng(\"&H27bd\")",
+    "tool_rhs": "97"
+  },
+  "q0344": {
+    "site_id": "s-8ecbc6fe872117747760aa35efc9e4d1",
+    "source": "-10076+CLng(\"&H27bd\")",
+    "tool_rhs": "97.0"
+  },
+  "q0345": {
+    "site_id": "s-8f162e480eab16bca2e914176d0dc20f",
+    "source": "-46414+CLng(\"&Hb5b6\")",
+    "tool_rhs": null
+  },
+  "q0346": {
+    "site_id": "s-8f162e480eab16bca2e914176d0dc20f",
+    "source": "-46414+CLng(\"&Hb5b6\")",
+    "tool_rhs": "104"
+  },
+  "q0347": {
+    "site_id": "s-8f162e480eab16bca2e914176d0dc20f",
+    "source": "-46414+CLng(\"&Hb5b6\")",
+    "tool_rhs": "104.0"
+  },
+  "q0348": {
+    "site_id": "s-8f283846b623bd0c8f1eae8426d4f1d7",
+    "source": "CLng(\"&H127a2\")-75570",
+    "tool_rhs": null
+  },
+  "q0349": {
+    "site_id": "s-8f283846b623bd0c8f1eae8426d4f1d7",
+    "source": "CLng(\"&H127a2\")-75570",
+    "tool_rhs": "112"
+  },
+  "q0350": {
+    "site_id": "s-8f283846b623bd0c8f1eae8426d4f1d7",
+    "source": "CLng(\"&H127a2\")-75570",
+    "tool_rhs": "112.0"
+  },
+  "q0351": {
+    "site_id": "s-8fd9dced5a0519ad8f0cc3a9120ea5cb",
+    "source": "CLng(\"&Hc81c\")-51120",
+    "tool_rhs": null
+  },
+  "q0352": {
+    "site_id": "s-8fd9dced5a0519ad8f0cc3a9120ea5cb",
+    "source": "CLng(\"&Hc81c\")-51120",
+    "tool_rhs": "108"
+  },
+  "q0353": {
+    "site_id": "s-8fd9dced5a0519ad8f0cc3a9120ea5cb",
+    "source": "CLng(\"&Hc81c\")-51120",
+    "tool_rhs": "108.0"
+  },
+  "q0354": {
+    "site_id": "s-902e113d5a14262aca5c691aeca8ab33",
+    "source": "CLng(\"&H12d57\")-77029",
+    "tool_rhs": null
+  },
+  "q0355": {
+    "site_id": "s-902e113d5a14262aca5c691aeca8ab33",
+    "source": "CLng(\"&H12d57\")-77029",
+    "tool_rhs": "114"
+  },
+  "q0356": {
+    "site_id": "s-902e113d5a14262aca5c691aeca8ab33",
+    "source": "CLng(\"&H12d57\")-77029",
+    "tool_rhs": "114.0"
+  },
+  "q0357": {
+    "site_id": "s-90717f1fdbdcd9447ab477c7ddb73d0f",
+    "source": "CLng(\"&H9586\")-38205",
+    "tool_rhs": null
+  },
+  "q0358": {
+    "site_id": "s-90717f1fdbdcd9447ab477c7ddb73d0f",
+    "source": "CLng(\"&H9586\")-38205",
+    "tool_rhs": "73"
+  },
+  "q0359": {
+    "site_id": "s-90717f1fdbdcd9447ab477c7ddb73d0f",
+    "source": "CLng(\"&H9586\")-38205",
+    "tool_rhs": "73.0"
+  },
+  "q0360": {
+    "site_id": "s-91f46b205cddd9a22326162f42eb1a38",
+    "source": "8847552/CLng(\"&H13494\")",
+    "tool_rhs": null
+  },
+  "q0361": {
+    "site_id": "s-91f46b205cddd9a22326162f42eb1a38",
+    "source": "8847552/CLng(\"&H13494\")",
+    "tool_rhs": "112.00000000000001"
+  },
+  "q0362": {
+    "site_id": "s-925275e5d371358cf7efd91fe1507a9b",
+    "source": "CLng(\"&H13cd6\")-81001",
+    "tool_rhs": null
+  },
+  "q0363": {
+    "site_id": "s-925275e5d371358cf7efd91fe1507a9b",
+    "source": "CLng(\"&H13cd6\")-81001",
+    "tool_rhs": "109"
+  },
+  "q0364": {
+    "site_id": "s-925275e5d371358cf7efd91fe1507a9b",
+    "source": "CLng(\"&H13cd6\")-81001",
+    "tool_rhs": "109.0"
+  },
+  "q0365": {
+    "site_id": "s-92e1fe180acdd99d01c5736799c9f353",
+    "source": "CLng(\"&H11953\")-71927",
+    "tool_rhs": null
+  },
+  "q0366": {
+    "site_id": "s-92e1fe180acdd99d01c5736799c9f353",
+    "source": "CLng(\"&H11953\")-71927",
+    "tool_rhs": "92"
+  },
+  "q0367": {
+    "site_id": "s-92e1fe180acdd99d01c5736799c9f353",
+    "source": "CLng(\"&H11953\")-71927",
+    "tool_rhs": "92.0"
+  },
+  "q0368": {
+    "site_id": "s-93934a3d76096d9181fcf0fee2f33513",
+    "source": "-97398+CLng(\"&H17caa\")",
+    "tool_rhs": null
+  },
+  "q0369": {
+    "site_id": "s-93934a3d76096d9181fcf0fee2f33513",
+    "source": "-97398+CLng(\"&H17caa\")",
+    "tool_rhs": "52"
+  },
+  "q0370": {
+    "site_id": "s-93934a3d76096d9181fcf0fee2f33513",
+    "source": "-97398+CLng(\"&H17caa\")",
+    "tool_rhs": "52.0"
+  },
+  "q0371": {
+    "site_id": "s-93e91817bf52fd9ed5a07b7a1eb21b70",
+    "source": "707958/CLng(\"&H18ea\")",
+    "tool_rhs": null
+  },
+  "q0372": {
+    "site_id": "s-93e91817bf52fd9ed5a07b7a1eb21b70",
+    "source": "707958/CLng(\"&H18ea\")",
+    "tool_rhs": "111"
+  },
+  "q0373": {
+    "site_id": "s-93e91817bf52fd9ed5a07b7a1eb21b70",
+    "source": "707958/CLng(\"&H18ea\")",
+    "tool_rhs": "111.0"
+  },
+  "q0374": {
+    "site_id": "s-942d5a8c840acc187fff13dda0e457d2",
+    "source": "46860/CLng(\"&H1aa\")",
+    "tool_rhs": null
+  },
+  "q0375": {
+    "site_id": "s-942d5a8c840acc187fff13dda0e457d2",
+    "source": "46860/CLng(\"&H1aa\")",
+    "tool_rhs": "110"
+  },
+  "q0376": {
+    "site_id": "s-942d5a8c840acc187fff13dda0e457d2",
+    "source": "46860/CLng(\"&H1aa\")",
+    "tool_rhs": "110.0"
+  },
+  "q0377": {
+    "site_id": "s-94c5c29237549cb4c955ab33b3de46ca",
+    "source": "-34216+CLng(\"&H85db\")",
+    "tool_rhs": null
+  },
+  "q0378": {
+    "site_id": "s-94c5c29237549cb4c955ab33b3de46ca",
+    "source": "-34216+CLng(\"&H85db\")",
+    "tool_rhs": "51"
+  },
+  "q0379": {
+    "site_id": "s-94c5c29237549cb4c955ab33b3de46ca",
+    "source": "-34216+CLng(\"&H85db\")",
+    "tool_rhs": "51.0"
+  },
+  "q0380": {
+    "site_id": "s-95db3d5a0a617bf6b54b2d04c7ce1e4c",
+    "source": "4544396/CLng(\"&Hf32c\")",
+    "tool_rhs": null
+  },
+  "q0381": {
+    "site_id": "s-95db3d5a0a617bf6b54b2d04c7ce1e4c",
+    "source": "4544396/CLng(\"&Hf32c\")",
+    "tool_rhs": "73"
+  },
+  "q0382": {
+    "site_id": "s-95db3d5a0a617bf6b54b2d04c7ce1e4c",
+    "source": "4544396/CLng(\"&Hf32c\")",
+    "tool_rhs": "73.0"
+  },
+  "q0383": {
+    "site_id": "s-96798379efceab0299b41b31d2b9542a",
+    "source": "5",
+    "tool_rhs": null
+  },
+  "q0384": {
+    "site_id": "s-96798379efceab0299b41b31d2b9542a",
+    "source": "5",
+    "tool_rhs": "5.0"
+  },
+  "q0385": {
+    "site_id": "s-96bdb6b142c280bce6cd7fadbf9da22f",
+    "source": "2184736/CLng(\"&H10ab1\")",
+    "tool_rhs": null
+  },
+  "q0386": {
+    "site_id": "s-96bdb6b142c280bce6cd7fadbf9da22f",
+    "source": "2184736/CLng(\"&H10ab1\")",
+    "tool_rhs": "32"
+  },
+  "q0387": {
+    "site_id": "s-96bdb6b142c280bce6cd7fadbf9da22f",
+    "source": "2184736/CLng(\"&H10ab1\")",
+    "tool_rhs": "32.0"
+  },
+  "q0388": {
+    "site_id": "s-975f537a5ea26ea3df9714010bb96100",
+    "source": "CLng(\"&H6839\")-26580",
+    "tool_rhs": null
+  },
+  "q0389": {
+    "site_id": "s-975f537a5ea26ea3df9714010bb96100",
+    "source": "CLng(\"&H6839\")-26580",
+    "tool_rhs": "101"
+  },
+  "q0390": {
+    "site_id": "s-975f537a5ea26ea3df9714010bb96100",
+    "source": "CLng(\"&H6839\")-26580",
+    "tool_rhs": "101.0"
+  },
+  "q0391": {
+    "site_id": "s-9a08670572160aa7a421129e5b17ebc9",
+    "source": "4053886/CLng(\"&Hbeca\")",
+    "tool_rhs": null
+  },
+  "q0392": {
+    "site_id": "s-9a08670572160aa7a421129e5b17ebc9",
+    "source": "4053886/CLng(\"&Hbeca\")",
+    "tool_rhs": "83"
+  },
+  "q0393": {
+    "site_id": "s-9a08670572160aa7a421129e5b17ebc9",
+    "source": "4053886/CLng(\"&Hbeca\")",
+    "tool_rhs": "83.0"
+  },
+  "q0394": {
+    "site_id": "s-9b21cfbafff2dda9acbced712b5b5314",
+    "source": "3659519/CLng(\"&H935f\")",
+    "tool_rhs": null
+  },
+  "q0395": {
+    "site_id": "s-9b21cfbafff2dda9acbced712b5b5314",
+    "source": "3659519/CLng(\"&H935f\")",
+    "tool_rhs": "97"
+  },
+  "q0396": {
+    "site_id": "s-9b21cfbafff2dda9acbced712b5b5314",
+    "source": "3659519/CLng(\"&H935f\")",
+    "tool_rhs": "97.0"
+  },
+  "q0397": {
+    "site_id": "s-9b4dd0c31841ca3739b480b7b5172d4d",
+    "source": "CLng(\"&H7543\")-29919",
+    "tool_rhs": null
+  },
+  "q0398": {
+    "site_id": "s-9b4dd0c31841ca3739b480b7b5172d4d",
+    "source": "CLng(\"&H7543\")-29919",
+    "tool_rhs": "100"
+  },
+  "q0399": {
+    "site_id": "s-9b4dd0c31841ca3739b480b7b5172d4d",
+    "source": "CLng(\"&H7543\")-29919",
+    "tool_rhs": "100.0"
+  },
+  "q0400": {
+    "site_id": "s-9b96cc55ea9d93ee946e9637d9fd2cfa",
+    "source": "CLng(\"&H9a19\")-39411",
+    "tool_rhs": null
+  },
+  "q0401": {
+    "site_id": "s-9b96cc55ea9d93ee946e9637d9fd2cfa",
+    "source": "CLng(\"&H9a19\")-39411",
+    "tool_rhs": "38"
+  },
+  "q0402": {
+    "site_id": "s-9b96cc55ea9d93ee946e9637d9fd2cfa",
+    "source": "CLng(\"&H9a19\")-39411",
+    "tool_rhs": "38.0"
+  },
+  "q0403": {
+    "site_id": "s-9c8d7c34aa863e12b8c7149191918b37",
+    "source": "-68079+CLng(\"&H10a1d\")",
+    "tool_rhs": null
+  },
+  "q0404": {
+    "site_id": "s-9c8d7c34aa863e12b8c7149191918b37",
+    "source": "-68079+CLng(\"&H10a1d\")",
+    "tool_rhs": "46"
+  },
+  "q0405": {
+    "site_id": "s-9c8d7c34aa863e12b8c7149191918b37",
+    "source": "-68079+CLng(\"&H10a1d\")",
+    "tool_rhs": "46.0"
+  },
+  "q0406": {
+    "site_id": "s-9eeee60c3563092210dded11cb552ebf",
+    "source": "-71196+CLng(\"&H1163c\")",
+    "tool_rhs": null
+  },
+  "q0407": {
+    "site_id": "s-9eeee60c3563092210dded11cb552ebf",
+    "source": "-71196+CLng(\"&H1163c\")",
+    "tool_rhs": "32"
+  },
+  "q0408": {
+    "site_id": "s-9eeee60c3563092210dded11cb552ebf",
+    "source": "-71196+CLng(\"&H1163c\")",
+    "tool_rhs": "32.0"
+  },
+  "q0409": {
+    "site_id": "s-9f7f45bf851662897613b2deae14868f",
+    "source": "3297464/CLng(\"&H8c02\")",
+    "tool_rhs": null
+  },
+  "q0410": {
+    "site_id": "s-9f7f45bf851662897613b2deae14868f",
+    "source": "3297464/CLng(\"&H8c02\")",
+    "tool_rhs": "92"
+  },
+  "q0411": {
+    "site_id": "s-9f7f45bf851662897613b2deae14868f",
+    "source": "3297464/CLng(\"&H8c02\")",
+    "tool_rhs": "92.0"
+  },
+  "q0412": {
+    "site_id": "s-a0b201b885ebe8015cee89ab5ad5e22a",
+    "source": "2020212/CLng(\"&H9abc\")",
+    "tool_rhs": null
+  },
+  "q0413": {
+    "site_id": "s-a0b201b885ebe8015cee89ab5ad5e22a",
+    "source": "2020212/CLng(\"&H9abc\")",
+    "tool_rhs": "51"
+  },
+  "q0414": {
+    "site_id": "s-a0b201b885ebe8015cee89ab5ad5e22a",
+    "source": "2020212/CLng(\"&H9abc\")",
+    "tool_rhs": "51.0"
+  },
+  "q0415": {
+    "site_id": "s-a249fd49107855ab80c4fcd3bf0ee3ae",
+    "source": "CLng(\"&H668\")-1590",
+    "tool_rhs": null
+  },
+  "q0416": {
+    "site_id": "s-a249fd49107855ab80c4fcd3bf0ee3ae",
+    "source": "CLng(\"&H668\")-1590",
+    "tool_rhs": "50"
+  },
+  "q0417": {
+    "site_id": "s-a249fd49107855ab80c4fcd3bf0ee3ae",
+    "source": "CLng(\"&H668\")-1590",
+    "tool_rhs": "50.0"
+  },
+  "q0418": {
+    "site_id": "s-a27fc42757d047a0c775665ca7b416f2",
+    "source": "-45147+CLng(\"&Hb0c0\")",
+    "tool_rhs": null
+  },
+  "q0419": {
+    "site_id": "s-a27fc42757d047a0c775665ca7b416f2",
+    "source": "-45147+CLng(\"&Hb0c0\")",
+    "tool_rhs": "101"
+  },
+  "q0420": {
+    "site_id": "s-a27fc42757d047a0c775665ca7b416f2",
+    "source": "-45147+CLng(\"&Hb0c0\")",
+    "tool_rhs": "101.0"
+  },
+  "q0421": {
+    "site_id": "s-a47bd54487f5de7abbf28e43e2d9ce68",
+    "source": "5940480/CLng(\"&Hcf30\")",
+    "tool_rhs": null
+  },
+  "q0422": {
+    "site_id": "s-a47bd54487f5de7abbf28e43e2d9ce68",
+    "source": "5940480/CLng(\"&Hcf30\")",
+    "tool_rhs": "112"
+  },
+  "q0423": {
+    "site_id": "s-a47bd54487f5de7abbf28e43e2d9ce68",
+    "source": "5940480/CLng(\"&Hcf30\")",
+    "tool_rhs": "112.0"
+  },
+  "q0424": {
+    "site_id": "s-a801726dd853fe1ee9a2ac144e6b15ab",
+    "source": "CLng(\"&H6824\")-26614",
+    "tool_rhs": null
+  },
+  "q0425": {
+    "site_id": "s-a801726dd853fe1ee9a2ac144e6b15ab",
+    "source": "CLng(\"&H6824\")-26614",
+    "tool_rhs": "46"
+  },
+  "q0426": {
+    "site_id": "s-a801726dd853fe1ee9a2ac144e6b15ab",
+    "source": "CLng(\"&H6824\")-26614",
+    "tool_rhs": "46.0"
+  },
+  "q0427": {
+    "site_id": "s-a8f6ae6297abbba70a5adb8bbe8cddeb",
+    "source": "1",
+    "tool_rhs": null
+  },
+  "q0428": {
+    "site_id": "s-a8f6ae6297abbba70a5adb8bbe8cddeb",
+    "source": "1",
+    "tool_rhs": "1.0"
+  },
+  "q0429": {
+    "site_id": "s-aaefbf0f047710973b34eca6ce0849b4",
+    "source": "-1278+CLng(\"&H576\")",
+    "tool_rhs": null
+  },
+  "q0430": {
+    "site_id": "s-aaefbf0f047710973b34eca6ce0849b4",
+    "source": "-1278+CLng(\"&H576\")",
+    "tool_rhs": "120"
+  },
+  "q0431": {
+    "site_id": "s-aaefbf0f047710973b34eca6ce0849b4",
+    "source": "-1278+CLng(\"&H576\")",
+    "tool_rhs": "120.0"
+  },
+  "q0432": {
+    "site_id": "s-ab1694878c1fa3ddeea449435c358971",
+    "source": "CLng(\"&H2b2\")-640",
+    "tool_rhs": null
+  },
+  "q0433": {
+    "site_id": "s-ab1694878c1fa3ddeea449435c358971",
+    "source": "CLng(\"&H2b2\")-640",
+    "tool_rhs": "50"
+  },
+  "q0434": {
+    "site_id": "s-ab1694878c1fa3ddeea449435c358971",
+    "source": "CLng(\"&H2b2\")-640",
+    "tool_rhs": "50.0"
+  },
+  "q0435": {
+    "site_id": "s-ab3fc900482c19ff3e75c6f5a0843b4a",
+    "source": "CLng(\"&H36d\")-765",
+    "tool_rhs": null
+  },
+  "q0436": {
+    "site_id": "s-ab3fc900482c19ff3e75c6f5a0843b4a",
+    "source": "CLng(\"&H36d\")-765",
+    "tool_rhs": "112"
+  },
+  "q0437": {
+    "site_id": "s-ab3fc900482c19ff3e75c6f5a0843b4a",
+    "source": "CLng(\"&H36d\")-765",
+    "tool_rhs": "112.0"
+  },
+  "q0438": {
+    "site_id": "s-acdc42990538840254dec801e2417811",
+    "source": "-75335+CLng(\"&H126b6\")",
+    "tool_rhs": null
+  },
+  "q0439": {
+    "site_id": "s-acdc42990538840254dec801e2417811",
+    "source": "-75335+CLng(\"&H126b6\")",
+    "tool_rhs": "111"
+  },
+  "q0440": {
+    "site_id": "s-acdc42990538840254dec801e2417811",
+    "source": "-75335+CLng(\"&H126b6\")",
+    "tool_rhs": "111.0"
+  },
+  "q0441": {
+    "site_id": "s-ad2ac9905c01fc562d6422f6663176bb",
+    "source": "-69445+CLng(\"&H10fa6\")",
+    "tool_rhs": null
+  },
+  "q0442": {
+    "site_id": "s-ad2ac9905c01fc562d6422f6663176bb",
+    "source": "-69445+CLng(\"&H10fa6\")",
+    "tool_rhs": "97"
+  },
+  "q0443": {
+    "site_id": "s-ad2ac9905c01fc562d6422f6663176bb",
+    "source": "-69445+CLng(\"&H10fa6\")",
+    "tool_rhs": "97.0"
+  },
+  "q0444": {
+    "site_id": "s-afb414265cdf8021266f96bec53f0b45",
+    "source": "-94361+CLng(\"&H170b9\")",
+    "tool_rhs": null
+  },
+  "q0445": {
+    "site_id": "s-afb414265cdf8021266f96bec53f0b45",
+    "source": "-94361+CLng(\"&H170b9\")",
+    "tool_rhs": "32"
+  },
+  "q0446": {
+    "site_id": "s-afb414265cdf8021266f96bec53f0b45",
+    "source": "-94361+CLng(\"&H170b9\")",
+    "tool_rhs": "32.0"
+  },
+  "q0447": {
+    "site_id": "s-afb5a3b3412ecf412934c3c2d61b72ab",
+    "source": "CLng(\"&He499\")-58401",
+    "tool_rhs": null
+  },
+  "q0448": {
+    "site_id": "s-afb5a3b3412ecf412934c3c2d61b72ab",
+    "source": "CLng(\"&He499\")-58401",
+    "tool_rhs": "120"
+  },
+  "q0449": {
+    "site_id": "s-afb5a3b3412ecf412934c3c2d61b72ab",
+    "source": "CLng(\"&He499\")-58401",
+    "tool_rhs": "120.0"
+  },
+  "q0450": {
+    "site_id": "s-afe320d88a13958dc90e6b8794a0ad80",
+    "source": "1419148/CLng(\"&H91e2\")",
+    "tool_rhs": null
+  },
+  "q0451": {
+    "site_id": "s-afe320d88a13958dc90e6b8794a0ad80",
+    "source": "1419148/CLng(\"&H91e2\")",
+    "tool_rhs": "38"
+  },
+  "q0452": {
+    "site_id": "s-afe320d88a13958dc90e6b8794a0ad80",
+    "source": "1419148/CLng(\"&H91e2\")",
+    "tool_rhs": "38.0"
+  },
+  "q0453": {
+    "site_id": "s-b182338fbcf9c01d6bc62d933fc067b8",
+    "source": "CLng(\"&Ha4c1\")-42078",
+    "tool_rhs": null
+  },
+  "q0454": {
+    "site_id": "s-b182338fbcf9c01d6bc62d933fc067b8",
+    "source": "CLng(\"&Ha4c1\")-42078",
+    "tool_rhs": "99"
+  },
+  "q0455": {
+    "site_id": "s-b182338fbcf9c01d6bc62d933fc067b8",
+    "source": "CLng(\"&Ha4c1\")-42078",
+    "tool_rhs": "99.0"
+  },
+  "q0456": {
+    "site_id": "s-b29ef0e3807daafef2bfbf42b63c84ae",
+    "source": "CLng(\"&H5003\")-20371",
+    "tool_rhs": null
+  },
+  "q0457": {
+    "site_id": "s-b29ef0e3807daafef2bfbf42b63c84ae",
+    "source": "CLng(\"&H5003\")-20371",
+    "tool_rhs": "112"
+  },
+  "q0458": {
+    "site_id": "s-b29ef0e3807daafef2bfbf42b63c84ae",
+    "source": "CLng(\"&H5003\")-20371",
+    "tool_rhs": "112.0"
+  },
+  "q0459": {
+    "site_id": "s-b2ea1b3a9665060cc78ff69c299bfe34",
+    "source": "CLng(\"&Hd5f3\")-54689",
+    "tool_rhs": null
+  },
+  "q0460": {
+    "site_id": "s-b2ea1b3a9665060cc78ff69c299bfe34",
+    "source": "CLng(\"&Hd5f3\")-54689",
+    "tool_rhs": "82"
+  },
+  "q0461": {
+    "site_id": "s-b2ea1b3a9665060cc78ff69c299bfe34",
+    "source": "CLng(\"&Hd5f3\")-54689",
+    "tool_rhs": "82.0"
+  },
+  "q0462": {
+    "site_id": "s-b35d0a47b146350ff8953807e141313e",
+    "source": "-796+CLng(\"&H363\")",
+    "tool_rhs": null
+  },
+  "q0463": {
+    "site_id": "s-b35d0a47b146350ff8953807e141313e",
+    "source": "-796+CLng(\"&H363\")",
+    "tool_rhs": "71"
+  },
+  "q0464": {
+    "site_id": "s-b35d0a47b146350ff8953807e141313e",
+    "source": "-796+CLng(\"&H363\")",
+    "tool_rhs": "71.0"
+  },
+  "q0465": {
+    "site_id": "s-b3ae0ac17f74daec627091f187c0903f",
+    "source": "CLng(\"&H17392\")-95073",
+    "tool_rhs": null
+  },
+  "q0466": {
+    "site_id": "s-b3ae0ac17f74daec627091f187c0903f",
+    "source": "CLng(\"&H17392\")-95073",
+    "tool_rhs": "49"
+  },
+  "q0467": {
+    "site_id": "s-b3ae0ac17f74daec627091f187c0903f",
+    "source": "CLng(\"&H17392\")-95073",
+    "tool_rhs": "49.0"
+  },
+  "q0468": {
+    "site_id": "s-b5ccb6cf3c9c02f1c8cbb597d9dfef4e",
+    "source": "2457301/CLng(\"&Hc3e5\")",
+    "tool_rhs": null
+  },
+  "q0469": {
+    "site_id": "s-b5ccb6cf3c9c02f1c8cbb597d9dfef4e",
+    "source": "2457301/CLng(\"&Hc3e5\")",
+    "tool_rhs": "49"
+  },
+  "q0470": {
+    "site_id": "s-b5ccb6cf3c9c02f1c8cbb597d9dfef4e",
+    "source": "2457301/CLng(\"&Hc3e5\")",
+    "tool_rhs": "49.0"
+  },
+  "q0471": {
+    "site_id": "s-b88ace5b65fc6b97f204cf1de43e0cff",
+    "source": "-9613+CLng(\"&H25ee\")",
+    "tool_rhs": null
+  },
+  "q0472": {
+    "site_id": "s-b88ace5b65fc6b97f204cf1de43e0cff",
+    "source": "-9613+CLng(\"&H25ee\")",
+    "tool_rhs": "97"
+  },
+  "q0473": {
+    "site_id": "s-b88ace5b65fc6b97f204cf1de43e0cff",
+    "source": "-9613+CLng(\"&H25ee\")",
+    "tool_rhs": "97.0"
+  },
+  "q0474": {
+    "site_id": "s-bb866469b7a136348dbe03aeac8f42de",
+    "source": "-10992+CLng(\"&H2b3d\")",
+    "tool_rhs": null
+  },
+  "q0475": {
+    "site_id": "s-bb866469b7a136348dbe03aeac8f42de",
+    "source": "-10992+CLng(\"&H2b3d\")",
+    "tool_rhs": "77"
+  },
+  "q0476": {
+    "site_id": "s-bb866469b7a136348dbe03aeac8f42de",
+    "source": "-10992+CLng(\"&H2b3d\")",
+    "tool_rhs": "77.0"
+  },
+  "q0477": {
+    "site_id": "s-bbf12c5946c9e1dd6782bfe007c706eb",
+    "source": "2032524/CLng(\"&H4e9c\")",
+    "tool_rhs": null
+  },
+  "q0478": {
+    "site_id": "s-bbf12c5946c9e1dd6782bfe007c706eb",
+    "source": "2032524/CLng(\"&H4e9c\")",
+    "tool_rhs": "101"
+  },
+  "q0479": {
+    "site_id": "s-bbf12c5946c9e1dd6782bfe007c706eb",
+    "source": "2032524/CLng(\"&H4e9c\")",
+    "tool_rhs": "101.0"
+  },
+  "q0480": {
+    "site_id": "s-bceaf782165d192a7cde46c133add229",
+    "source": "CLng(\"&H12e9e\")-77373",
+    "tool_rhs": null
+  },
+  "q0481": {
+    "site_id": "s-bceaf782165d192a7cde46c133add229",
+    "source": "CLng(\"&H12e9e\")-77373",
+    "tool_rhs": "97"
+  },
+  "q0482": {
+    "site_id": "s-bceaf782165d192a7cde46c133add229",
+    "source": "CLng(\"&H12e9e\")-77373",
+    "tool_rhs": "97.0"
+  },
+  "q0483": {
+    "site_id": "s-be56eb37d0770f1d8e2f8fac503dcaec",
+    "source": "-61833+CLng(\"&Hf1ee\")",
+    "tool_rhs": null
+  },
+  "q0484": {
+    "site_id": "s-be56eb37d0770f1d8e2f8fac503dcaec",
+    "source": "-61833+CLng(\"&Hf1ee\")",
+    "tool_rhs": "101"
+  },
+  "q0485": {
+    "site_id": "s-be56eb37d0770f1d8e2f8fac503dcaec",
+    "source": "-61833+CLng(\"&Hf1ee\")",
+    "tool_rhs": "101.0"
+  },
+  "q0486": {
+    "site_id": "s-be5f53c505a0ad588262364bbb1226cd",
+    "source": "CLng(\"&H11331\")-70333",
+    "tool_rhs": null
+  },
+  "q0487": {
+    "site_id": "s-be5f53c505a0ad588262364bbb1226cd",
+    "source": "CLng(\"&H11331\")-70333",
+    "tool_rhs": "116"
+  },
+  "q0488": {
+    "site_id": "s-be5f53c505a0ad588262364bbb1226cd",
+    "source": "CLng(\"&H11331\")-70333",
+    "tool_rhs": "116.0"
+  },
+  "q0489": {
+    "site_id": "s-c03ab70155f370da2402d1712752558b",
+    "source": "CLng(\"&H14e1a\")-85481",
+    "tool_rhs": null
+  },
+  "q0490": {
+    "site_id": "s-c03ab70155f370da2402d1712752558b",
+    "source": "CLng(\"&H14e1a\")-85481",
+    "tool_rhs": "49"
+  },
+  "q0491": {
+    "site_id": "s-c03ab70155f370da2402d1712752558b",
+    "source": "CLng(\"&H14e1a\")-85481",
+    "tool_rhs": "49.0"
+  },
+  "q0492": {
+    "site_id": "s-c10916102b459e312053555f83e51115",
+    "source": "-9707+CLng(\"&H265b\")",
+    "tool_rhs": null
+  },
+  "q0493": {
+    "site_id": "s-c10916102b459e312053555f83e51115",
+    "source": "-9707+CLng(\"&H265b\")",
+    "tool_rhs": "112"
+  },
+  "q0494": {
+    "site_id": "s-c10916102b459e312053555f83e51115",
+    "source": "-9707+CLng(\"&H265b\")",
+    "tool_rhs": "112.0"
+  },
+  "q0495": {
+    "site_id": "s-c270a150b24d57a0db668972057aab9a",
+    "source": "710528/CLng(\"&H3560\")",
+    "tool_rhs": null
+  },
+  "q0496": {
+    "site_id": "s-c270a150b24d57a0db668972057aab9a",
+    "source": "710528/CLng(\"&H3560\")",
+    "tool_rhs": "52"
+  },
+  "q0497": {
+    "site_id": "s-c270a150b24d57a0db668972057aab9a",
+    "source": "710528/CLng(\"&H3560\")",
+    "tool_rhs": "52.0"
+  },
+  "q0498": {
+    "site_id": "s-c457377c36a272ea30c7a33d57d932cf",
+    "source": "CLng(\"&H2027\")-8194",
+    "tool_rhs": null
+  },
+  "q0499": {
+    "site_id": "s-c457377c36a272ea30c7a33d57d932cf",
+    "source": "CLng(\"&H2027\")-8194",
+    "tool_rhs": "37"
+  },
+  "q0500": {
+    "site_id": "s-c457377c36a272ea30c7a33d57d932cf",
+    "source": "CLng(\"&H2027\")-8194",
+    "tool_rhs": "37.0"
+  },
+  "q0501": {
+    "site_id": "s-c4cb595b797f4331f26aa2c783c0aa5c",
+    "source": "-52758+CLng(\"&Hce8a\")",
+    "tool_rhs": null
+  },
+  "q0502": {
+    "site_id": "s-c4cb595b797f4331f26aa2c783c0aa5c",
+    "source": "-52758+CLng(\"&Hce8a\")",
+    "tool_rhs": "116"
+  },
+  "q0503": {
+    "site_id": "s-c4cb595b797f4331f26aa2c783c0aa5c",
+    "source": "-52758+CLng(\"&Hce8a\")",
+    "tool_rhs": "116.0"
+  },
+  "q0504": {
+    "site_id": "s-c591d2dc44efd4a5e2657a5d54d089ae",
+    "source": "-44446+CLng(\"&Hae0e\")",
+    "tool_rhs": null
+  },
+  "q0505": {
+    "site_id": "s-c591d2dc44efd4a5e2657a5d54d089ae",
+    "source": "-44446+CLng(\"&Hae0e\")",
+    "tool_rhs": "112"
+  },
+  "q0506": {
+    "site_id": "s-c591d2dc44efd4a5e2657a5d54d089ae",
+    "source": "-44446+CLng(\"&Hae0e\")",
+    "tool_rhs": "112.0"
+  },
+  "q0507": {
+    "site_id": "s-c6e8cc28832d5147d75d75aa43ddebb1",
+    "source": "CLng(\"&Hc0c2\")-49240",
+    "tool_rhs": null
+  },
+  "q0508": {
+    "site_id": "s-c6e8cc28832d5147d75d75aa43ddebb1",
+    "source": "CLng(\"&Hc0c2\")-49240",
+    "tool_rhs": "106"
+  },
+  "q0509": {
+    "site_id": "s-c6e8cc28832d5147d75d75aa43ddebb1",
+    "source": "CLng(\"&Hc0c2\")-49240",
+    "tool_rhs": "106.0"
+  },
+  "q0510": {
+    "site_id": "s-c7252e5849d94b038f13e41a3efcceb2",
+    "source": "3743388/CLng(\"&H8765\")",
+    "tool_rhs": null
+  },
+  "q0511": {
+    "site_id": "s-c7252e5849d94b038f13e41a3efcceb2",
+    "source": "3743388/CLng(\"&H8765\")",
+    "tool_rhs": "108"
+  },
+  "q0512": {
+    "site_id": "s-c7252e5849d94b038f13e41a3efcceb2",
+    "source": "3743388/CLng(\"&H8765\")",
+    "tool_rhs": "108.0"
+  },
+  "q0513": {
+    "site_id": "s-c7c8ec896f466f4e785c05743efd71a4",
+    "source": "-60467+CLng(\"&Hec98\")",
+    "tool_rhs": null
+  },
+  "q0514": {
+    "site_id": "s-c7c8ec896f466f4e785c05743efd71a4",
+    "source": "-60467+CLng(\"&Hec98\")",
+    "tool_rhs": "101"
+  },
+  "q0515": {
+    "site_id": "s-c7c8ec896f466f4e785c05743efd71a4",
+    "source": "-60467+CLng(\"&Hec98\")",
+    "tool_rhs": "101.0"
+  },
+  "q0516": {
+    "site_id": "s-ca99a66af680c29fc5389d87f16aadb1",
+    "source": "CLng(\"&Hb45f\")-46165",
+    "tool_rhs": null
+  },
+  "q0517": {
+    "site_id": "s-ca99a66af680c29fc5389d87f16aadb1",
+    "source": "CLng(\"&Hb45f\")-46165",
+    "tool_rhs": "10"
+  },
+  "q0518": {
+    "site_id": "s-ca99a66af680c29fc5389d87f16aadb1",
+    "source": "CLng(\"&Hb45f\")-46165",
+    "tool_rhs": "10.0"
+  },
+  "q0519": {
+    "site_id": "s-cbd387e6d3db0be26ec4847b9ca30818",
+    "source": "CLng(\"&H1634a\")-90871",
+    "tool_rhs": null
+  },
+  "q0520": {
+    "site_id": "s-cbd387e6d3db0be26ec4847b9ca30818",
+    "source": "CLng(\"&H1634a\")-90871",
+    "tool_rhs": "83"
+  },
+  "q0521": {
+    "site_id": "s-cbd387e6d3db0be26ec4847b9ca30818",
+    "source": "CLng(\"&H1634a\")-90871",
+    "tool_rhs": "83.0"
+  },
+  "q0522": {
+    "site_id": "s-ccb5523a8773fcdbcf0778627456a400",
+    "source": "-83664+CLng(\"&H146fe\")",
+    "tool_rhs": null
+  },
+  "q0523": {
+    "site_id": "s-ccb5523a8773fcdbcf0778627456a400",
+    "source": "-83664+CLng(\"&H146fe\")",
+    "tool_rhs": "46"
+  },
+  "q0524": {
+    "site_id": "s-ccb5523a8773fcdbcf0778627456a400",
+    "source": "-83664+CLng(\"&H146fe\")",
+    "tool_rhs": "46.0"
+  },
+  "q0525": {
+    "site_id": "s-cd091df6d7111384e489812d85ea8f58",
+    "source": "CLng(\"&H15961\")-88318",
+    "tool_rhs": null
+  },
+  "q0526": {
+    "site_id": "s-cd091df6d7111384e489812d85ea8f58",
+    "source": "CLng(\"&H15961\")-88318",
+    "tool_rhs": "99"
+  },
+  "q0527": {
+    "site_id": "s-cd091df6d7111384e489812d85ea8f58",
+    "source": "CLng(\"&H15961\")-88318",
+    "tool_rhs": "99.0"
+  },
+  "q0528": {
+    "site_id": "s-cf1494b3ddb7d29834afcafd745384d6",
+    "source": "2542998/CLng(\"&H10569\")",
+    "tool_rhs": null
+  },
+  "q0529": {
+    "site_id": "s-cf1494b3ddb7d29834afcafd745384d6",
+    "source": "2542998/CLng(\"&H10569\")",
+    "tool_rhs": "38"
+  },
+  "q0530": {
+    "site_id": "s-cf1494b3ddb7d29834afcafd745384d6",
+    "source": "2542998/CLng(\"&H10569\")",
+    "tool_rhs": "38.0"
+  },
+  "q0531": {
+    "site_id": "s-d04ead7571a4ce25b37405655a450884",
+    "source": "-35810+CLng(\"&H8c04\")",
+    "tool_rhs": null
+  },
+  "q0532": {
+    "site_id": "s-d04ead7571a4ce25b37405655a450884",
+    "source": "-35810+CLng(\"&H8c04\")",
+    "tool_rhs": "34"
+  },
+  "q0533": {
+    "site_id": "s-d04ead7571a4ce25b37405655a450884",
+    "source": "-35810+CLng(\"&H8c04\")",
+    "tool_rhs": "34.0"
+  },
+  "q0534": {
+    "site_id": "s-d0aa2078261357eb52dfdceb75873ccf",
+    "source": "CLng(\"&H106e3\")-67267",
+    "tool_rhs": null
+  },
+  "q0535": {
+    "site_id": "s-d0aa2078261357eb52dfdceb75873ccf",
+    "source": "CLng(\"&H106e3\")-67267",
+    "tool_rhs": "32"
+  },
+  "q0536": {
+    "site_id": "s-d0aa2078261357eb52dfdceb75873ccf",
+    "source": "CLng(\"&H106e3\")-67267",
+    "tool_rhs": "32.0"
+  },
+  "q0537": {
+    "site_id": "s-d2388b8d85d66d2ee93db43e7b0e8bb7",
+    "source": "-29220+CLng(\"&H7289\")",
+    "tool_rhs": null
+  },
+  "q0538": {
+    "site_id": "s-d2388b8d85d66d2ee93db43e7b0e8bb7",
+    "source": "-29220+CLng(\"&H7289\")",
+    "tool_rhs": "101"
+  },
+  "q0539": {
+    "site_id": "s-d2388b8d85d66d2ee93db43e7b0e8bb7",
+    "source": "-29220+CLng(\"&H7289\")",
+    "tool_rhs": "101.0"
+  },
+  "q0540": {
+    "site_id": "s-d56bcc4a618d9a9de559662a192c50d9",
+    "source": "CLng(\"&H42c0\")-17005",
+    "tool_rhs": null
+  },
+  "q0541": {
+    "site_id": "s-d56bcc4a618d9a9de559662a192c50d9",
+    "source": "CLng(\"&H42c0\")-17005",
+    "tool_rhs": "83"
+  },
+  "q0542": {
+    "site_id": "s-d56bcc4a618d9a9de559662a192c50d9",
+    "source": "CLng(\"&H42c0\")-17005",
+    "tool_rhs": "83.0"
+  },
+  "q0543": {
+    "site_id": "s-d80e34a2232209b419b320edaf5a8b77",
+    "source": "CLng(\"&H18329\")-99014",
+    "tool_rhs": null
+  },
+  "q0544": {
+    "site_id": "s-d80e34a2232209b419b320edaf5a8b77",
+    "source": "CLng(\"&H18329\")-99014",
+    "tool_rhs": "99"
+  },
+  "q0545": {
+    "site_id": "s-d80e34a2232209b419b320edaf5a8b77",
+    "source": "CLng(\"&H18329\")-99014",
+    "tool_rhs": "99.0"
+  },
+  "q0546": {
+    "site_id": "s-da00657777384d53269a2d1ee414592d",
+    "source": "CLng(\"&H11bd2\")-72606",
+    "tool_rhs": null
+  },
+  "q0547": {
+    "site_id": "s-da00657777384d53269a2d1ee414592d",
+    "source": "CLng(\"&H11bd2\")-72606",
+    "tool_rhs": "52"
+  },
+  "q0548": {
+    "site_id": "s-da00657777384d53269a2d1ee414592d",
+    "source": "CLng(\"&H11bd2\")-72606",
+    "tool_rhs": "52.0"
+  },
+  "q0549": {
+    "site_id": "s-dd369cff3ab55ea9f4c70d88aa091113",
+    "source": "4851069/CLng(\"&H10395\")",
+    "tool_rhs": null
+  },
+  "q0550": {
+    "site_id": "s-dd369cff3ab55ea9f4c70d88aa091113",
+    "source": "4851069/CLng(\"&H10395\")",
+    "tool_rhs": "73"
+  },
+  "q0551": {
+    "site_id": "s-dd369cff3ab55ea9f4c70d88aa091113",
+    "source": "4851069/CLng(\"&H10395\")",
+    "tool_rhs": "73.0"
+  },
+  "q0552": {
+    "site_id": "s-df206b0078fba272eec3eda738290eda",
+    "source": "-50249+CLng(\"&Hc4b8\")",
+    "tool_rhs": null
+  },
+  "q0553": {
+    "site_id": "s-df206b0078fba272eec3eda738290eda",
+    "source": "-50249+CLng(\"&Hc4b8\")",
+    "tool_rhs": "111"
+  },
+  "q0554": {
+    "site_id": "s-df206b0078fba272eec3eda738290eda",
+    "source": "-50249+CLng(\"&Hc4b8\")",
+    "tool_rhs": "111.0"
+  },
+  "q0555": {
+    "site_id": "s-e5bc28de83e6568ff15bd3828cbc569f",
+    "source": "3113748/CLng(\"&H7adc\")",
+    "tool_rhs": null
+  },
+  "q0556": {
+    "site_id": "s-e5bc28de83e6568ff15bd3828cbc569f",
+    "source": "3113748/CLng(\"&H7adc\")",
+    "tool_rhs": "99"
+  },
+  "q0557": {
+    "site_id": "s-e5bc28de83e6568ff15bd3828cbc569f",
+    "source": "3113748/CLng(\"&H7adc\")",
+    "tool_rhs": "99.0"
+  },
+  "q0558": {
+    "site_id": "s-e5f8b22f62c6522e14a3f57e32a362f2",
+    "source": "3326048/CLng(\"&H12748\")",
+    "tool_rhs": null
+  },
+  "q0559": {
+    "site_id": "s-e5f8b22f62c6522e14a3f57e32a362f2",
+    "source": "3326048/CLng(\"&H12748\")",
+    "tool_rhs": "44"
+  },
+  "q0560": {
+    "site_id": "s-e5f8b22f62c6522e14a3f57e32a362f2",
+    "source": "3326048/CLng(\"&H12748\")",
+    "tool_rhs": "44.0"
+  },
+  "q0561": {
+    "site_id": "s-e62daa406068345b3f7545ad50261ec8",
+    "source": "-41736+CLng(\"&Ha337\")",
+    "tool_rhs": null
+  },
+  "q0562": {
+    "site_id": "s-e62daa406068345b3f7545ad50261ec8",
+    "source": "-41736+CLng(\"&Ha337\")",
+    "tool_rhs": "47"
+  },
+  "q0563": {
+    "site_id": "s-e62daa406068345b3f7545ad50261ec8",
+    "source": "-41736+CLng(\"&Ha337\")",
+    "tool_rhs": "47.0"
+  },
+  "q0564": {
+    "site_id": "s-ec9ddecf25fb9f2100999407d2b44aab",
+    "source": "-8354+CLng(\"&H20c4\")",
+    "tool_rhs": null
+  },
+  "q0565": {
+    "site_id": "s-ec9ddecf25fb9f2100999407d2b44aab",
+    "source": "-8354+CLng(\"&H20c4\")",
+    "tool_rhs": "34"
+  },
+  "q0566": {
+    "site_id": "s-ec9ddecf25fb9f2100999407d2b44aab",
+    "source": "-8354+CLng(\"&H20c4\")",
+    "tool_rhs": "34.0"
+  },
+  "q0567": {
+    "site_id": "s-ee34d5277a162ee974ac86251c5cb361",
+    "source": "-71702+CLng(\"&H1188a\")",
+    "tool_rhs": null
+  },
+  "q0568": {
+    "site_id": "s-ee34d5277a162ee974ac86251c5cb361",
+    "source": "-71702+CLng(\"&H1188a\")",
+    "tool_rhs": "116"
+  },
+  "q0569": {
+    "site_id": "s-ee34d5277a162ee974ac86251c5cb361",
+    "source": "-71702+CLng(\"&H1188a\")",
+    "tool_rhs": "116.0"
+  },
+  "q0570": {
+    "site_id": "s-efd6300565acf352dd6127255a9678aa",
+    "source": "1119664/CLng(\"&H2a0e\")",
+    "tool_rhs": null
+  },
+  "q0571": {
+    "site_id": "s-efd6300565acf352dd6127255a9678aa",
+    "source": "1119664/CLng(\"&H2a0e\")",
+    "tool_rhs": "104"
+  },
+  "q0572": {
+    "site_id": "s-efd6300565acf352dd6127255a9678aa",
+    "source": "1119664/CLng(\"&H2a0e\")",
+    "tool_rhs": "104.0"
+  },
+  "q0573": {
+    "site_id": "s-f2b7149ddbd89bf0005c59c16a695d7c",
+    "source": "-79717+CLng(\"&H137d8\")",
+    "tool_rhs": null
+  },
+  "q0574": {
+    "site_id": "s-f2b7149ddbd89bf0005c59c16a695d7c",
+    "source": "-79717+CLng(\"&H137d8\")",
+    "tool_rhs": "115"
+  },
+  "q0575": {
+    "site_id": "s-f2b7149ddbd89bf0005c59c16a695d7c",
+    "source": "-79717+CLng(\"&H137d8\")",
+    "tool_rhs": "115.0"
+  },
+  "q0576": {
+    "site_id": "s-f5535e7f6f82801e0c6b6fb63e2ecd07",
+    "source": "CLng(\"&H8180\")-33051",
+    "tool_rhs": null
+  },
+  "q0577": {
+    "site_id": "s-f5535e7f6f82801e0c6b6fb63e2ecd07",
+    "source": "CLng(\"&H8180\")-33051",
+    "tool_rhs": "101"
+  },
+  "q0578": {
+    "site_id": "s-f5535e7f6f82801e0c6b6fb63e2ecd07",
+    "source": "CLng(\"&H8180\")-33051",
+    "tool_rhs": "101.0"
+  },
+  "q0579": {
+    "site_id": "s-f6d9f9c59dc9163726e8553b962858b6",
+    "source": "34",
+    "tool_rhs": null
+  },
+  "q0580": {
+    "site_id": "s-f6d9f9c59dc9163726e8553b962858b6",
+    "source": "34",
+    "tool_rhs": "34.0"
+  },
+  "q0581": {
+    "site_id": "s-f6e21fcc61fafa165eab8377b0fb5696",
+    "source": "792899/CLng(\"&H2551\")",
+    "tool_rhs": null
+  },
+  "q0582": {
+    "site_id": "s-f6e21fcc61fafa165eab8377b0fb5696",
+    "source": "792899/CLng(\"&H2551\")",
+    "tool_rhs": "83"
+  },
+  "q0583": {
+    "site_id": "s-f6e21fcc61fafa165eab8377b0fb5696",
+    "source": "792899/CLng(\"&H2551\")",
+    "tool_rhs": "83.0"
+  },
+  "q0584": {
+    "site_id": "s-f9234d23434bb9bb89f31d10865fca3f",
+    "source": "CLng(\"&H58e9\")-22644",
+    "tool_rhs": null
+  },
+  "q0585": {
+    "site_id": "s-f9234d23434bb9bb89f31d10865fca3f",
+    "source": "CLng(\"&H58e9\")-22644",
+    "tool_rhs": "117"
+  },
+  "q0586": {
+    "site_id": "s-f9234d23434bb9bb89f31d10865fca3f",
+    "source": "CLng(\"&H58e9\")-22644",
+    "tool_rhs": "117.0"
+  },
+  "q0587": {
+    "site_id": "s-f98d6b4fd35b5fe6b7654aa2b7c9df33",
+    "source": "-52161+CLng(\"&Hcbf2\")",
+    "tool_rhs": null
+  },
+  "q0588": {
+    "site_id": "s-f98d6b4fd35b5fe6b7654aa2b7c9df33",
+    "source": "-52161+CLng(\"&Hcbf2\")",
+    "tool_rhs": "49"
+  },
+  "q0589": {
+    "site_id": "s-f98d6b4fd35b5fe6b7654aa2b7c9df33",
+    "source": "-52161+CLng(\"&Hcbf2\")",
+    "tool_rhs": "49.0"
+  },
+  "q0590": {
+    "site_id": "s-f9b1af54caa4dd3ce0927c889283bac4",
+    "source": "2558931/CLng(\"&H9531\")",
+    "tool_rhs": null
+  },
+  "q0591": {
+    "site_id": "s-f9b1af54caa4dd3ce0927c889283bac4",
+    "source": "2558931/CLng(\"&H9531\")",
+    "tool_rhs": "67"
+  },
+  "q0592": {
+    "site_id": "s-f9b1af54caa4dd3ce0927c889283bac4",
+    "source": "2558931/CLng(\"&H9531\")",
+    "tool_rhs": "67.0"
+  },
+  "q0593": {
+    "site_id": "s-fb30bf96f9a953bf208b12e439d59049",
+    "source": "4176144/CLng(\"&H91a7\")",
+    "tool_rhs": null
+  },
+  "q0594": {
+    "site_id": "s-fb30bf96f9a953bf208b12e439d59049",
+    "source": "4176144/CLng(\"&H91a7\")",
+    "tool_rhs": "112"
+  },
+  "q0595": {
+    "site_id": "s-fb30bf96f9a953bf208b12e439d59049",
+    "source": "4176144/CLng(\"&H91a7\")",
+    "tool_rhs": "112.0"
+  },
+  "q0596": {
+    "site_id": "s-fead37a5c050c26b1b597d1075c1ecab",
+    "source": "-24246+CLng(\"&H5f23\")",
+    "tool_rhs": null
+  },
+  "q0597": {
+    "site_id": "s-fead37a5c050c26b1b597d1075c1ecab",
+    "source": "-24246+CLng(\"&H5f23\")",
+    "tool_rhs": "109"
+  },
+  "q0598": {
+    "site_id": "s-fead37a5c050c26b1b597d1075c1ecab",
+    "source": "-24246+CLng(\"&H5f23\")",
+    "tool_rhs": "109.0"
+  }
+}

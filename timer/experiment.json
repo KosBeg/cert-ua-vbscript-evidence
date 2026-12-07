@@ -1,0 +1,57 @@
+{
+  "cases": [
+    "waited = waited + 0.5",
+    "waited = waited + 5.0"
+  ],
+  "original_case": 0,
+  "transformations": [
+    {
+      "version": "1.0.0",
+      "setting": "invariant",
+      "reported_output": "waited = waited + 0.5",
+      "exception": null,
+      "syntax_errors": 0,
+      "probe_case": 0
+    },
+    {
+      "version": "1.0.0",
+      "setting": "english",
+      "reported_output": "waited = waited + 0.5",
+      "exception": null,
+      "syntax_errors": 0,
+      "probe_case": 0
+    },
+    {
+      "version": "1.0.0",
+      "setting": "ukrainian",
+      "reported_output": null,
+      "exception": "System.FormatException",
+      "syntax_errors": 0,
+      "probe_case": null
+    },
+    {
+      "version": "1.2.1.1",
+      "setting": "invariant",
+      "reported_output": "waited = waited + 5.0",
+      "exception": null,
+      "syntax_errors": 0,
+      "probe_case": 1
+    },
+    {
+      "version": "1.2.1.1",
+      "setting": "english",
+      "reported_output": "waited = waited + 5.0",
+      "exception": null,
+      "syntax_errors": 0,
+      "probe_case": 1
+    },
+    {
+      "version": "1.2.1.1",
+      "setting": "ukrainian",
+      "reported_output": "waited = waited + 0.5",
+      "exception": null,
+      "syntax_errors": 0,
+      "probe_case": 0
+    }
+  ]
+}

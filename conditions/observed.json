@@ -1,0 +1,38 @@
+{
+  "source_positions": 37,
+  "matching_hosts": 37,
+  "wine": {
+    "engine": "VBScript 5.8.16978",
+    "host": "C:\\windows\\system32\\cscript.exe 5.8"
+  },
+  "native": {
+    "engine": "VBScript 5.8.16384",
+    "host": "X:\\windows\\system32\\cscript.exe 5.812"
+  },
+  "by_report_literal": [
+    {
+      "report": "6282902",
+      "literal": "200",
+      "subtype": "Integer",
+      "positions": 2
+    },
+    {
+      "report": "6282902",
+      "literal": "5",
+      "subtype": "Integer",
+      "positions": 2
+    },
+    {
+      "report": "6318634",
+      "literal": "0",
+      "subtype": "Integer",
+      "positions": 30
+    },
+    {
+      "report": "6318634",
+      "literal": "200",
+      "subtype": "Integer",
+      "positions": 3
+    }
+  ]
+}

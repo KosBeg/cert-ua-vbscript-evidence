@@ -1,0 +1,44 @@
+{
+  "positions": 207,
+  "typed_ast_ir_agreement": 207,
+  "hosts": {
+    "wine": {
+      "engine": "VBScript 5.8.16978",
+      "host": "C:\\windows\\system32\\cscript.exe 5.8"
+    },
+    "native": {
+      "engine": "VBScript 5.8.16384",
+      "host": "X:\\windows\\system32\\cscript.exe 5.812"
+    }
+  },
+  "outcomes": {
+    "wine/ast/numeric-literal": {
+      "same_value_and_type": 73,
+      "same_value_different_type": 134
+    },
+    "native/ast/numeric-literal": {
+      "same_value_and_type": 73,
+      "same_value_different_type": 134
+    },
+    "wine/ir/numeric-literal": {
+      "same_value_and_type": 73,
+      "same_value_different_type": 134
+    },
+    "native/ir/numeric-literal": {
+      "same_value_and_type": 73,
+      "same_value_different_type": 134
+    },
+    "wine/ast/explicit-type": {
+      "same_value_and_type": 207
+    },
+    "native/ast/explicit-type": {
+      "same_value_and_type": 207
+    },
+    "wine/ir/explicit-type": {
+      "same_value_and_type": 207
+    },
+    "native/ir/explicit-type": {
+      "same_value_and_type": 207
+    }
+  }
+}

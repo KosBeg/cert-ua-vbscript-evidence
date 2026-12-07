@@ -1,0 +1,240 @@
+{
+  "array_name_observations": {
+    "equal_casefold": 4,
+    "equal_spelling": 1,
+    "files": 2,
+    "reports": 2,
+    "rows": 4
+  },
+  "by_report": {
+    "37626": 2,
+    "6278521": 188,
+    "6281632": 2,
+    "6282902": 6,
+    "6318634": 9
+  },
+  "clause_observations": 6,
+  "comparison": {
+    "1.0.0/assign": {
+      "VALUE_DIFFERS": 7,
+      "VALUE_EQUAL_SUBTYPE_CHANGED": 181,
+      "unchanged": 19
+    },
+    "1.0.0/assign_bound": {
+      "VALUE_AND_SUBTYPE_PRESERVED": 3
+    },
+    "1.0.0/visitor": {
+      "VALUE_DIFFERS": 7,
+      "VALUE_EQUAL_SUBTYPE_CHANGED": 181,
+      "unchanged": 19
+    },
+    "1.2.1.1/assign": {
+      "VALUE_AND_SUBTYPE_PRESERVED": 47,
+      "VALUE_DIFFERS": 7,
+      "VALUE_EQUAL_SUBTYPE_CHANGED": 150,
+      "refused": 3
+    },
+    "1.2.1.1/assign_bound": {
+      "VALUE_DIFFERS": 3
+    },
+    "1.2.1.1/visitor": {
+      "VALUE_AND_SUBTYPE_PRESERVED": 47,
+      "VALUE_DIFFERS": 7,
+      "VALUE_EQUAL_SUBTYPE_CHANGED": 150,
+      "refused": 3
+    }
+  },
+  "conditional_assignment_states": [
+    {
+      "step": "1",
+      "typename": "Integer",
+      "value": "0",
+      "vartype": "2",
+      "version_setting": "source"
+    },
+    {
+      "step": "2",
+      "typename": "Double",
+      "value": "0.5",
+      "vartype": "5",
+      "version_setting": "source"
+    },
+    {
+      "step": "1",
+      "typename": "Integer",
+      "value": "0",
+      "vartype": "2",
+      "version_setting": "1.0.0/invariant"
+    },
+    {
+      "step": "2",
+      "typename": "Double",
+      "value": "0.5",
+      "vartype": "5",
+      "version_setting": "1.0.0/invariant"
+    },
+    {
+      "step": "1",
+      "typename": "Integer",
+      "value": "0",
+      "vartype": "2",
+      "version_setting": "1.0.0/english"
+    },
+    {
+      "step": "2",
+      "typename": "Double",
+      "value": "0.5",
+      "vartype": "5",
+      "version_setting": "1.0.0/english"
+    },
+    {
+      "step": "1",
+      "typename": "Double",
+      "value": "0",
+      "vartype": "5",
+      "version_setting": "1.2.1.1/invariant"
+    },
+    {
+      "step": "2",
+      "typename": "Double",
+      "value": "5",
+      "vartype": "5",
+      "version_setting": "1.2.1.1/invariant"
+    },
+    {
+      "step": "1",
+      "typename": "Double",
+      "value": "0",
+      "vartype": "5",
+      "version_setting": "1.2.1.1/english"
+    },
+    {
+      "step": "2",
+      "typename": "Double",
+      "value": "5",
+      "vartype": "5",
+      "version_setting": "1.2.1.1/english"
+    },
+    {
+      "step": "1",
+      "typename": "Double",
+      "value": "0",
+      "vartype": "5",
+      "version_setting": "1.2.1.1/ukrainian"
+    },
+    {
+      "step": "2",
+      "typename": "Double",
+      "value": "0.5",
+      "vartype": "5",
+      "version_setting": "1.2.1.1/ukrainian"
+    }
+  ],
+  "files_checked": 17,
+  "immediate_consumers": {
+    "1.0.0": {
+      "equal": 188,
+      "tested": 188
+    },
+    "1.2.1.1": {
+      "equal": 190,
+      "tested": 190
+    }
+  },
+  "ir": {
+    "ok": 107,
+    "refused": 100
+  },
+  "kinds": {
+    "assign_rhs": 9,
+    "chr_arg": 190,
+    "for_lower": 3,
+    "for_upper": 2,
+    "increment_known": 3
+  },
+  "nested_calls": {
+    "0..32767": {
+      "matched_value_long": 63,
+      "n": 63
+    },
+    "32768..65535": {
+      "matched_value_long": 65,
+      "n": 65
+    },
+    "65536+": {
+      "matched_value_long": 60,
+      "n": 60
+    }
+  },
+  "official_md5": 17,
+  "official_sha256": 15,
+  "original_consumer_count": 7,
+  "original_consumer_equal_both": 7,
+  "phase_audit": {
+    "join_stratum": {
+      "locator_only": 3,
+      "pairs": 3,
+      "projections": 6,
+      "semantic": 3,
+      "state_rich_native": 3
+    },
+    "step_stratum": {
+      "locator_only": 3,
+      "observations": 6,
+      "pairs": 15,
+      "semantic": 0,
+      "semantic_cross_file": 0,
+      "semantic_same_file": 0,
+      "state_rich_native": 0
+    }
+  },
+  "positive_files": 8,
+  "reports_checked": 9,
+  "sites": 207,
+  "sites_audit": {
+    "claims": 12,
+    "counts": {
+      "all": {
+        "compatible": 0,
+        "named_typed_value": 10,
+        "number": 13,
+        "pairs": 66,
+        "report_and_published_filename": 10,
+        "sarif_artifact_and_region": 0
+      },
+      "other_file_same_report": {
+        "compatible": 0,
+        "named_typed_value": 10,
+        "number": 10,
+        "pairs": 28,
+        "report_and_published_filename": 1,
+        "sarif_artifact_and_region": 0
+      },
+      "other_report": {
+        "compatible": 0,
+        "named_typed_value": 0,
+        "number": 3,
+        "pairs": 29,
+        "report_and_published_filename": 0,
+        "sarif_artifact_and_region": 0
+      },
+      "same_file": {
+        "compatible": 0,
+        "named_typed_value": 0,
+        "number": 0,
+        "pairs": 9,
+        "report_and_published_filename": 9,
+        "sarif_artifact_and_region": 0
+      }
+    },
+    "files": 6,
+    "reports": 3
+  },
+  "source_subtypes": {
+    "Double(5)": 57,
+    "Integer(2)": 14,
+    "Long(3)": 136
+  },
+  "typed_ast_matches": 207,
+  "unique_texts": 195
+}

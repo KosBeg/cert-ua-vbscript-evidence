@@ -1,0 +1,3 @@
+site_id,scope,reference_status,reference_value,reference_type,legacy_status,legacy_value,legacy_type,reason
+fig6284949-2-lower,closed,ok,1,Integer,ok,1,Integer,
+fig6284949-2-upper,closed,ok,37235,Long,ok,37235,Long,

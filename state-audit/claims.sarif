@@ -1,0 +1,1421 @@
+{
+  "version": "2.1.0",
+  "$schema": "https://docs.oasis-open.org/sarif/sarif/v2.1.0/errata01/os/schemas/sarif-schema-2.1.0.json",
+  "runs": [
+    {
+      "tool": {
+        "driver": {
+          "name": "Typed observation audit"
+        }
+      },
+      "artifacts": [
+        {
+          "location": {
+            "uri": "urn:sha256:3118b82c47b96140c7d6d51394a202ac0ad889f53431e2b7d11062260e691cc3"
+          },
+          "hashes": {
+            "sha-256": "3118b82c47b96140c7d6d51394a202ac0ad889f53431e2b7d11062260e691cc3"
+          }
+        },
+        {
+          "location": {
+            "uri": "urn:sha256:9021d92a530bbb7b865d4842cc1b933e5b397d7a95c3f6a02db1c2512684222d"
+          },
+          "hashes": {
+            "sha-256": "9021d92a530bbb7b865d4842cc1b933e5b397d7a95c3f6a02db1c2512684222d"
+          }
+        },
+        {
+          "location": {
+            "uri": "urn:sha256:9ff73802dfbfd20b78ab62ecc1a56bf739ecaf1475806a14ac6ccf02150adaa8"
+          },
+          "hashes": {
+            "sha-256": "9ff73802dfbfd20b78ab62ecc1a56bf739ecaf1475806a14ac6ccf02150adaa8"
+          }
+        }
+      ],
+      "results": [
+        {
+          "level": "note",
+          "kind": "informational",
+          "message": {
+            "text": "original RHS"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 0
+                },
+                "region": {
+                  "byteOffset": 5798,
+                  "byteLength": 21
+                }
+              }
+            }
+          ],
+          "codeFlows": [
+            {
+              "threadFlows": [
+                {
+                  "locations": [
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "index": 0
+                          },
+                          "region": {
+                            "byteOffset": 5798,
+                            "byteLength": 21
+                          }
+                        }
+                      },
+                      "state": {
+                        "waited": {
+                          "text": "Integer 0"
+                        }
+                      },
+                      "executionOrder": 2
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "index": 0
+                          },
+                          "region": {
+                            "byteOffset": 5798,
+                            "byteLength": 21
+                          }
+                        }
+                      },
+                      "state": {
+                        "waited": {
+                          "text": "Double 0.5"
+                        }
+                      },
+                      "executionOrder": 3
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "properties": {
+            "entry": "3118b82c47b9:source-step",
+            "bulletin": "6318634",
+            "mode": "isolated scalar re-evaluation",
+            "pointSide": "after",
+            "profile": "typed observations under recorded VBScript host",
+            "assumptions": [
+              "external loop predicate permits the evaluated first step"
+            ],
+            "producerLogSha256": "e358a4fb18cb126a399ee89b5e0fc5d07ed32d1680f3c6810a695c6a8bcc4551",
+            "cutSha256": "4a80410f5c4cb469efb5c3c5fc59bb6cd52d54277f3f32af9930a6c042b22300"
+          }
+        },
+        {
+          "level": "note",
+          "kind": "informational",
+          "message": {
+            "text": "vbSparkle 1.2.1.1"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 0
+                },
+                "region": {
+                  "byteOffset": 5798,
+                  "byteLength": 21
+                }
+              }
+            }
+          ],
+          "codeFlows": [
+            {
+              "threadFlows": [
+                {
+                  "locations": [
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "index": 0
+                          },
+                          "region": {
+                            "byteOffset": 5798,
+                            "byteLength": 21
+                          }
+                        }
+                      },
+                      "state": {
+                        "waited": {
+                          "text": "Integer 0"
+                        }
+                      },
+                      "executionOrder": 2
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "index": 0
+                          },
+                          "region": {
+                            "byteOffset": 5798,
+                            "byteLength": 21
+                          }
+                        }
+                      },
+                      "state": {
+                        "waited": {
+                          "text": "Double 5"
+                        }
+                      },
+                      "executionOrder": 3
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "properties": {
+            "entry": "3118b82c47b9:transformed-step",
+            "bulletin": "6318634",
+            "mode": "isolated scalar re-evaluation",
+            "pointSide": "after",
+            "profile": "typed observations under recorded VBScript host",
+            "assumptions": [
+              "external loop predicate permits the evaluated first step"
+            ],
+            "producerLogSha256": "e358a4fb18cb126a399ee89b5e0fc5d07ed32d1680f3c6810a695c6a8bcc4551",
+            "cutSha256": "4a80410f5c4cb469efb5c3c5fc59bb6cd52d54277f3f32af9930a6c042b22300"
+          }
+        },
+        {
+          "level": "note",
+          "kind": "informational",
+          "message": {
+            "text": "original initializer"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 0
+                },
+                "region": {
+                  "byteOffset": 5672,
+                  "byteLength": 10
+                }
+              }
+            }
+          ],
+          "codeFlows": [
+            {
+              "threadFlows": [
+                {
+                  "locations": [
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "index": 0
+                          },
+                          "region": {
+                            "byteOffset": 5672,
+                            "byteLength": 10
+                          }
+                        }
+                      },
+                      "state": {},
+                      "executionOrder": 0
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "index": 0
+                          },
+                          "region": {
+                            "byteOffset": 5672,
+                            "byteLength": 10
+                          }
+                        }
+                      },
+                      "state": {
+                        "waited": {
+                          "text": "Integer 0"
+                        }
+                      },
+                      "executionOrder": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "properties": {
+            "entry": "3118b82c47b9:source-init",
+            "bulletin": "6318634",
+            "mode": "isolated scalar re-evaluation",
+            "pointSide": "after",
+            "profile": "typed observations under recorded VBScript host",
+            "assumptions": [],
+            "producerLogSha256": "f19d604f3eecff69beb3c6210ab87d1ac78f0b4a94bdb63a1a07de0c1aed64c1",
+            "cutSha256": "d7c24ca271e0dfc61c11eb1ca612dcab03fdd62e18e0bb9df730421bf0346360"
+          }
+        },
+        {
+          "level": "note",
+          "kind": "informational",
+          "message": {
+            "text": "vbSparkle 1.2.1.1 uk_UA"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 0
+                },
+                "region": {
+                  "byteOffset": 5672,
+                  "byteLength": 10
+                }
+              }
+            }
+          ],
+          "codeFlows": [
+            {
+              "threadFlows": [
+                {
+                  "locations": [
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "index": 0
+                          },
+                          "region": {
+                            "byteOffset": 5672,
+                            "byteLength": 10
+                          }
+                        }
+                      },
+                      "state": {},
+                      "executionOrder": 0
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "index": 0
+                          },
+                          "region": {
+                            "byteOffset": 5672,
+                            "byteLength": 10
+                          }
+                        }
+                      },
+                      "state": {
+                        "waited": {
+                          "text": "Double 0"
+                        }
+                      },
+                      "executionOrder": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "properties": {
+            "entry": "3118b82c47b9:tool-init",
+            "bulletin": "6318634",
+            "mode": "isolated scalar re-evaluation",
+            "pointSide": "after",
+            "profile": "typed observations under recorded VBScript host",
+            "assumptions": [],
+            "producerLogSha256": "f19d604f3eecff69beb3c6210ab87d1ac78f0b4a94bdb63a1a07de0c1aed64c1",
+            "cutSha256": "d7c24ca271e0dfc61c11eb1ca612dcab03fdd62e18e0bb9df730421bf0346360"
+          }
+        },
+        {
+          "level": "note",
+          "kind": "informational",
+          "message": {
+            "text": "initial-state projection"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 0
+                },
+                "region": {
+                  "byteOffset": 5672,
+                  "byteLength": 10
+                }
+              }
+            }
+          ],
+          "codeFlows": [
+            {
+              "threadFlows": [
+                {
+                  "locations": [
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "index": 0
+                          },
+                          "region": {
+                            "byteOffset": 5672,
+                            "byteLength": 10
+                          }
+                        }
+                      },
+                      "state": {},
+                      "executionOrder": 0
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "index": 0
+                          },
+                          "region": {
+                            "byteOffset": 5672,
+                            "byteLength": 10
+                          }
+                        }
+                      },
+                      "state": {
+                        "maxwait": {
+                          "text": "Integer 30"
+                        }
+                      },
+                      "executionOrder": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "properties": {
+            "entry": "3118b82c47b9:maxWait",
+            "bulletin": "6318634",
+            "mode": "isolated scalar re-evaluation",
+            "pointSide": "after",
+            "profile": "typed observations under recorded VBScript host",
+            "assumptions": [
+              "initializer evaluated in isolation (original assignment statements)"
+            ],
+            "producerLogSha256": "713c3d7f304623e4f512eefe279ea86977e2b0df04fea67dbbc4ca59f6219536",
+            "cutSha256": "d6e2bf51cbaf361584dda7b093c0cdd25e27f4ca497a40f5be159ea5ff05d058"
+          }
+        },
+        {
+          "level": "note",
+          "kind": "informational",
+          "message": {
+            "text": "initial-state projection"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 0
+                },
+                "region": {
+                  "byteOffset": 5672,
+                  "byteLength": 10
+                }
+              }
+            }
+          ],
+          "codeFlows": [
+            {
+              "threadFlows": [
+                {
+                  "locations": [
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "index": 0
+                          },
+                          "region": {
+                            "byteOffset": 5672,
+                            "byteLength": 10
+                          }
+                        }
+                      },
+                      "state": {},
+                      "executionOrder": 0
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "index": 0
+                          },
+                          "region": {
+                            "byteOffset": 5672,
+                            "byteLength": 10
+                          }
+                        }
+                      },
+                      "state": {
+                        "waited": {
+                          "text": "Integer 0"
+                        }
+                      },
+                      "executionOrder": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "properties": {
+            "entry": "3118b82c47b9:waited",
+            "bulletin": "6318634",
+            "mode": "isolated scalar re-evaluation",
+            "pointSide": "after",
+            "profile": "typed observations under recorded VBScript host",
+            "assumptions": [
+              "initializer evaluated in isolation (original assignment statements)"
+            ],
+            "producerLogSha256": "713c3d7f304623e4f512eefe279ea86977e2b0df04fea67dbbc4ca59f6219536",
+            "cutSha256": "d6e2bf51cbaf361584dda7b093c0cdd25e27f4ca497a40f5be159ea5ff05d058"
+          }
+        },
+        {
+          "level": "note",
+          "kind": "informational",
+          "message": {
+            "text": "original RHS"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 1
+                },
+                "region": {
+                  "byteOffset": 5823,
+                  "byteLength": 21
+                }
+              }
+            }
+          ],
+          "codeFlows": [
+            {
+              "threadFlows": [
+                {
+                  "locations": [
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "index": 1
+                          },
+                          "region": {
+                            "byteOffset": 5823,
+                            "byteLength": 21
+                          }
+                        }
+                      },
+                      "state": {
+                        "waited": {
+                          "text": "Integer 0"
+                        }
+                      },
+                      "executionOrder": 2
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "index": 1
+                          },
+                          "region": {
+                            "byteOffset": 5823,
+                            "byteLength": 21
+                          }
+                        }
+                      },
+                      "state": {
+                        "waited": {
+                          "text": "Double 0.5"
+                        }
+                      },
+                      "executionOrder": 3
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "properties": {
+            "entry": "9021d92a530b:source-step",
+            "bulletin": "6318634",
+            "mode": "isolated scalar re-evaluation",
+            "pointSide": "after",
+            "profile": "typed observations under recorded VBScript host",
+            "assumptions": [
+              "external loop predicate permits the evaluated first step"
+            ],
+            "producerLogSha256": "e358a4fb18cb126a399ee89b5e0fc5d07ed32d1680f3c6810a695c6a8bcc4551",
+            "cutSha256": "89c933928151325f6557d512fa922cc3b23996a5a862bf1b8f52e700ea07a056"
+          }
+        },
+        {
+          "level": "note",
+          "kind": "informational",
+          "message": {
+            "text": "vbSparkle 1.2.1.1"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 1
+                },
+                "region": {
+                  "byteOffset": 5823,
+                  "byteLength": 21
+                }
+              }
+            }
+          ],
+          "codeFlows": [
+            {
+              "threadFlows": [
+                {
+                  "locations": [
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "index": 1
+                          },
+                          "region": {
+                            "byteOffset": 5823,
+                            "byteLength": 21
+                          }
+                        }
+                      },
+                      "state": {
+                        "waited": {
+                          "text": "Integer 0"
+                        }
+                      },
+                      "executionOrder": 2
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "index": 1
+                          },
+                          "region": {
+                            "byteOffset": 5823,
+                            "byteLength": 21
+                          }
+                        }
+                      },
+                      "state": {
+                        "waited": {
+                          "text": "Double 5"
+                        }
+                      },
+                      "executionOrder": 3
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "properties": {
+            "entry": "9021d92a530b:transformed-step",
+            "bulletin": "6318634",
+            "mode": "isolated scalar re-evaluation",
+            "pointSide": "after",
+            "profile": "typed observations under recorded VBScript host",
+            "assumptions": [
+              "external loop predicate permits the evaluated first step"
+            ],
+            "producerLogSha256": "e358a4fb18cb126a399ee89b5e0fc5d07ed32d1680f3c6810a695c6a8bcc4551",
+            "cutSha256": "89c933928151325f6557d512fa922cc3b23996a5a862bf1b8f52e700ea07a056"
+          }
+        },
+        {
+          "level": "note",
+          "kind": "informational",
+          "message": {
+            "text": "original initializer"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 1
+                },
+                "region": {
+                  "byteOffset": 5697,
+                  "byteLength": 10
+                }
+              }
+            }
+          ],
+          "codeFlows": [
+            {
+              "threadFlows": [
+                {
+                  "locations": [
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "index": 1
+                          },
+                          "region": {
+                            "byteOffset": 5697,
+                            "byteLength": 10
+                          }
+                        }
+                      },
+                      "state": {},
+                      "executionOrder": 0
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "index": 1
+                          },
+                          "region": {
+                            "byteOffset": 5697,
+                            "byteLength": 10
+                          }
+                        }
+                      },
+                      "state": {
+                        "waited": {
+                          "text": "Integer 0"
+                        }
+                      },
+                      "executionOrder": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "properties": {
+            "entry": "9021d92a530b:source-init",
+            "bulletin": "6318634",
+            "mode": "isolated scalar re-evaluation",
+            "pointSide": "after",
+            "profile": "typed observations under recorded VBScript host",
+            "assumptions": [],
+            "producerLogSha256": "f19d604f3eecff69beb3c6210ab87d1ac78f0b4a94bdb63a1a07de0c1aed64c1",
+            "cutSha256": "dd4880bc898eb4ba2127f4f38bdc36a4725928775ed4833c3a1b04c1bd9ddada"
+          }
+        },
+        {
+          "level": "note",
+          "kind": "informational",
+          "message": {
+            "text": "vbSparkle 1.2.1.1 uk_UA"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 1
+                },
+                "region": {
+                  "byteOffset": 5697,
+                  "byteLength": 10
+                }
+              }
+            }
+          ],
+          "codeFlows": [
+            {
+              "threadFlows": [
+                {
+                  "locations": [
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "index": 1
+                          },
+                          "region": {
+                            "byteOffset": 5697,
+                            "byteLength": 10
+                          }
+                        }
+                      },
+                      "state": {},
+                      "executionOrder": 0
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "index": 1
+                          },
+                          "region": {
+                            "byteOffset": 5697,
+                            "byteLength": 10
+                          }
+                        }
+                      },
+                      "state": {
+                        "waited": {
+                          "text": "Double 0"
+                        }
+                      },
+                      "executionOrder": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "properties": {
+            "entry": "9021d92a530b:tool-init",
+            "bulletin": "6318634",
+            "mode": "isolated scalar re-evaluation",
+            "pointSide": "after",
+            "profile": "typed observations under recorded VBScript host",
+            "assumptions": [],
+            "producerLogSha256": "f19d604f3eecff69beb3c6210ab87d1ac78f0b4a94bdb63a1a07de0c1aed64c1",
+            "cutSha256": "dd4880bc898eb4ba2127f4f38bdc36a4725928775ed4833c3a1b04c1bd9ddada"
+          }
+        },
+        {
+          "level": "note",
+          "kind": "informational",
+          "message": {
+            "text": "initial-state projection"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 1
+                },
+                "region": {
+                  "byteOffset": 5697,
+                  "byteLength": 10
+                }
+              }
+            }
+          ],
+          "codeFlows": [
+            {
+              "threadFlows": [
+                {
+                  "locations": [
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "index": 1
+                          },
+                          "region": {
+                            "byteOffset": 5697,
+                            "byteLength": 10
+                          }
+                        }
+                      },
+                      "state": {},
+                      "executionOrder": 0
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "index": 1
+                          },
+                          "region": {
+                            "byteOffset": 5697,
+                            "byteLength": 10
+                          }
+                        }
+                      },
+                      "state": {
+                        "maxwait": {
+                          "text": "Integer 30"
+                        }
+                      },
+                      "executionOrder": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "properties": {
+            "entry": "9021d92a530b:maxWait",
+            "bulletin": "6318634",
+            "mode": "isolated scalar re-evaluation",
+            "pointSide": "after",
+            "profile": "typed observations under recorded VBScript host",
+            "assumptions": [
+              "initializer evaluated in isolation (original assignment statements)"
+            ],
+            "producerLogSha256": "713c3d7f304623e4f512eefe279ea86977e2b0df04fea67dbbc4ca59f6219536",
+            "cutSha256": "5dff024febee825df407142498c554a90de6e07c79c70c99d407844ba704bef9"
+          }
+        },
+        {
+          "level": "note",
+          "kind": "informational",
+          "message": {
+            "text": "initial-state projection"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 1
+                },
+                "region": {
+                  "byteOffset": 5697,
+                  "byteLength": 10
+                }
+              }
+            }
+          ],
+          "codeFlows": [
+            {
+              "threadFlows": [
+                {
+                  "locations": [
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "index": 1
+                          },
+                          "region": {
+                            "byteOffset": 5697,
+                            "byteLength": 10
+                          }
+                        }
+                      },
+                      "state": {},
+                      "executionOrder": 0
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "index": 1
+                          },
+                          "region": {
+                            "byteOffset": 5697,
+                            "byteLength": 10
+                          }
+                        }
+                      },
+                      "state": {
+                        "waited": {
+                          "text": "Integer 0"
+                        }
+                      },
+                      "executionOrder": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "properties": {
+            "entry": "9021d92a530b:waited",
+            "bulletin": "6318634",
+            "mode": "isolated scalar re-evaluation",
+            "pointSide": "after",
+            "profile": "typed observations under recorded VBScript host",
+            "assumptions": [
+              "initializer evaluated in isolation (original assignment statements)"
+            ],
+            "producerLogSha256": "713c3d7f304623e4f512eefe279ea86977e2b0df04fea67dbbc4ca59f6219536",
+            "cutSha256": "5dff024febee825df407142498c554a90de6e07c79c70c99d407844ba704bef9"
+          }
+        },
+        {
+          "level": "note",
+          "kind": "informational",
+          "message": {
+            "text": "original RHS"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 2
+                },
+                "region": {
+                  "byteOffset": 5798,
+                  "byteLength": 21
+                }
+              }
+            }
+          ],
+          "codeFlows": [
+            {
+              "threadFlows": [
+                {
+                  "locations": [
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "index": 2
+                          },
+                          "region": {
+                            "byteOffset": 5798,
+                            "byteLength": 21
+                          }
+                        }
+                      },
+                      "state": {
+                        "waited": {
+                          "text": "Integer 0"
+                        }
+                      },
+                      "executionOrder": 2
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "index": 2
+                          },
+                          "region": {
+                            "byteOffset": 5798,
+                            "byteLength": 21
+                          }
+                        }
+                      },
+                      "state": {
+                        "waited": {
+                          "text": "Double 0.5"
+                        }
+                      },
+                      "executionOrder": 3
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "properties": {
+            "entry": "9ff73802dfbf:source-step",
+            "bulletin": "6318634",
+            "mode": "isolated scalar re-evaluation",
+            "pointSide": "after",
+            "profile": "typed observations under recorded VBScript host",
+            "assumptions": [
+              "external loop predicate permits the evaluated first step"
+            ],
+            "producerLogSha256": "e358a4fb18cb126a399ee89b5e0fc5d07ed32d1680f3c6810a695c6a8bcc4551",
+            "cutSha256": "32ee4d01ed4bc87411a2c82aa6b2cbfb8768c50ca8430f5fbfa61ca6fcbb7d05"
+          }
+        },
+        {
+          "level": "note",
+          "kind": "informational",
+          "message": {
+            "text": "vbSparkle 1.2.1.1"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 2
+                },
+                "region": {
+                  "byteOffset": 5798,
+                  "byteLength": 21
+                }
+              }
+            }
+          ],
+          "codeFlows": [
+            {
+              "threadFlows": [
+                {
+                  "locations": [
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "index": 2
+                          },
+                          "region": {
+                            "byteOffset": 5798,
+                            "byteLength": 21
+                          }
+                        }
+                      },
+                      "state": {
+                        "waited": {
+                          "text": "Integer 0"
+                        }
+                      },
+                      "executionOrder": 2
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "index": 2
+                          },
+                          "region": {
+                            "byteOffset": 5798,
+                            "byteLength": 21
+                          }
+                        }
+                      },
+                      "state": {
+                        "waited": {
+                          "text": "Double 5"
+                        }
+                      },
+                      "executionOrder": 3
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "properties": {
+            "entry": "9ff73802dfbf:transformed-step",
+            "bulletin": "6318634",
+            "mode": "isolated scalar re-evaluation",
+            "pointSide": "after",
+            "profile": "typed observations under recorded VBScript host",
+            "assumptions": [
+              "external loop predicate permits the evaluated first step"
+            ],
+            "producerLogSha256": "e358a4fb18cb126a399ee89b5e0fc5d07ed32d1680f3c6810a695c6a8bcc4551",
+            "cutSha256": "32ee4d01ed4bc87411a2c82aa6b2cbfb8768c50ca8430f5fbfa61ca6fcbb7d05"
+          }
+        },
+        {
+          "level": "note",
+          "kind": "informational",
+          "message": {
+            "text": "original initializer"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 2
+                },
+                "region": {
+                  "byteOffset": 5672,
+                  "byteLength": 10
+                }
+              }
+            }
+          ],
+          "codeFlows": [
+            {
+              "threadFlows": [
+                {
+                  "locations": [
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "index": 2
+                          },
+                          "region": {
+                            "byteOffset": 5672,
+                            "byteLength": 10
+                          }
+                        }
+                      },
+                      "state": {},
+                      "executionOrder": 0
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "index": 2
+                          },
+                          "region": {
+                            "byteOffset": 5672,
+                            "byteLength": 10
+                          }
+                        }
+                      },
+                      "state": {
+                        "waited": {
+                          "text": "Integer 0"
+                        }
+                      },
+                      "executionOrder": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "properties": {
+            "entry": "9ff73802dfbf:source-init",
+            "bulletin": "6318634",
+            "mode": "isolated scalar re-evaluation",
+            "pointSide": "after",
+            "profile": "typed observations under recorded VBScript host",
+            "assumptions": [],
+            "producerLogSha256": "f19d604f3eecff69beb3c6210ab87d1ac78f0b4a94bdb63a1a07de0c1aed64c1",
+            "cutSha256": "063a723315883a85b1fc2a0e1d93b707bf9e4eb2ec738a4cd135ca55a944aadf"
+          }
+        },
+        {
+          "level": "note",
+          "kind": "informational",
+          "message": {
+            "text": "vbSparkle 1.2.1.1 uk_UA"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 2
+                },
+                "region": {
+                  "byteOffset": 5672,
+                  "byteLength": 10
+                }
+              }
+            }
+          ],
+          "codeFlows": [
+            {
+              "threadFlows": [
+                {
+                  "locations": [
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "index": 2
+                          },
+                          "region": {
+                            "byteOffset": 5672,
+                            "byteLength": 10
+                          }
+                        }
+                      },
+                      "state": {},
+                      "executionOrder": 0
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "index": 2
+                          },
+                          "region": {
+                            "byteOffset": 5672,
+                            "byteLength": 10
+                          }
+                        }
+                      },
+                      "state": {
+                        "waited": {
+                          "text": "Double 0"
+                        }
+                      },
+                      "executionOrder": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "properties": {
+            "entry": "9ff73802dfbf:tool-init",
+            "bulletin": "6318634",
+            "mode": "isolated scalar re-evaluation",
+            "pointSide": "after",
+            "profile": "typed observations under recorded VBScript host",
+            "assumptions": [],
+            "producerLogSha256": "f19d604f3eecff69beb3c6210ab87d1ac78f0b4a94bdb63a1a07de0c1aed64c1",
+            "cutSha256": "063a723315883a85b1fc2a0e1d93b707bf9e4eb2ec738a4cd135ca55a944aadf"
+          }
+        },
+        {
+          "level": "note",
+          "kind": "informational",
+          "message": {
+            "text": "initial-state projection"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 2
+                },
+                "region": {
+                  "byteOffset": 5672,
+                  "byteLength": 10
+                }
+              }
+            }
+          ],
+          "codeFlows": [
+            {
+              "threadFlows": [
+                {
+                  "locations": [
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "index": 2
+                          },
+                          "region": {
+                            "byteOffset": 5672,
+                            "byteLength": 10
+                          }
+                        }
+                      },
+                      "state": {},
+                      "executionOrder": 0
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "index": 2
+                          },
+                          "region": {
+                            "byteOffset": 5672,
+                            "byteLength": 10
+                          }
+                        }
+                      },
+                      "state": {
+                        "maxwait": {
+                          "text": "Integer 30"
+                        }
+                      },
+                      "executionOrder": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "properties": {
+            "entry": "9ff73802dfbf:maxWait",
+            "bulletin": "6318634",
+            "mode": "isolated scalar re-evaluation",
+            "pointSide": "after",
+            "profile": "typed observations under recorded VBScript host",
+            "assumptions": [
+              "initializer evaluated in isolation (original assignment statements)"
+            ],
+            "producerLogSha256": "713c3d7f304623e4f512eefe279ea86977e2b0df04fea67dbbc4ca59f6219536",
+            "cutSha256": "be66e808be9576cbcb3e0076f81392e1aa9bba14fec55f33b9602d03bf5d4ef7"
+          }
+        },
+        {
+          "level": "note",
+          "kind": "informational",
+          "message": {
+            "text": "initial-state projection"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 2
+                },
+                "region": {
+                  "byteOffset": 5672,
+                  "byteLength": 10
+                }
+              }
+            }
+          ],
+          "codeFlows": [
+            {
+              "threadFlows": [
+                {
+                  "locations": [
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "index": 2
+                          },
+                          "region": {
+                            "byteOffset": 5672,
+                            "byteLength": 10
+                          }
+                        }
+                      },
+                      "state": {},
+                      "executionOrder": 0
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "index": 2
+                          },
+                          "region": {
+                            "byteOffset": 5672,
+                            "byteLength": 10
+                          }
+                        }
+                      },
+                      "state": {
+                        "waited": {
+                          "text": "Integer 0"
+                        }
+                      },
+                      "executionOrder": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "properties": {
+            "entry": "9ff73802dfbf:waited",
+            "bulletin": "6318634",
+            "mode": "isolated scalar re-evaluation",
+            "pointSide": "after",
+            "profile": "typed observations under recorded VBScript host",
+            "assumptions": [
+              "initializer evaluated in isolation (original assignment statements)"
+            ],
+            "producerLogSha256": "713c3d7f304623e4f512eefe279ea86977e2b0df04fea67dbbc4ca59f6219536",
+            "cutSha256": "be66e808be9576cbcb3e0076f81392e1aa9bba14fec55f33b9602d03bf5d4ef7"
+          }
+        }
+      ]
+    }
+  ]
+}

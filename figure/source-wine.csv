@@ -1,0 +1,3 @@
+site_id,kind,expr,version,mode,status,reason,tool_rhs,bytes_added,src_subtype,rhs_subtype,src_value,rhs_value,numeric_equal_vbs,numeric_equal_decimal_at_precision,subtype_preserved,verdict,wine_runs_consistent
+fig6284949-2-lower,numeric,1,,source_only,source_only,,,,Integer(2),,1,,,,,,True
+fig6284949-2-upper,numeric,37235,,source_only,source_only,,,,Long(3),,37235,,,,,,True

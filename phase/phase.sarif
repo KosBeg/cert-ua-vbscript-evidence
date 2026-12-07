@@ -1,0 +1,958 @@
+{
+  "$schema": "https://docs.oasis-open.org/sarif/sarif/v2.1.0/errata01/os/schemas/sarif-schema-2.1.0.json",
+  "version": "2.1.0",
+  "runs": [
+    {
+      "tool": {
+        "driver": {
+          "name": "phase.py",
+          "version": "1.0.0",
+          "rules": [
+            {
+              "id": "PHASE001",
+              "name": "ConditionalStepObservation",
+              "shortDescription": {
+                "text": "Step observation of an original waited update"
+              }
+            },
+            {
+              "id": "PHASE002",
+              "name": "InitialProjection",
+              "shortDescription": {
+                "text": "Name projection at the initializer cut"
+              }
+            }
+          ]
+        }
+      },
+      "originalUriBaseIds": {
+        "SAMPLES": {
+          "description": {
+            "text": "samples directory given to prepare"
+          }
+        }
+      },
+      "artifacts": [
+        {
+          "location": {
+            "uri": "9206.docx_______________________________________________________________________________.vbs",
+            "uriBaseId": "SAMPLES"
+          },
+          "length": 10534,
+          "hashes": {
+            "sha-256": "3118b82c47b96140c7d6d51394a202ac0ad889f53431e2b7d11062260e691cc3",
+            "md5": "0aa3fda5567844eb0d626bd0d272bc63"
+          }
+        },
+        {
+          "location": {
+            "uri": "%D0%97%D0%B0%D0%B2%D0%BE%D0%B4%D1%81%D1%8C%D0%BA%D0%B8%D0%B9%20%D1%80%D0%B0%D0%B9%D0%BE%D0%BD.pdf%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F.vbs",
+            "uriBaseId": "SAMPLES"
+          },
+          "length": 10559,
+          "hashes": {
+            "sha-256": "9021d92a530bbb7b865d4842cc1b933e5b397d7a95c3f6a02db1c2512684222d",
+            "md5": "087981426061c62e5be314c9b761c729"
+          }
+        },
+        {
+          "location": {
+            "uri": "%D0%94%D0%BE%D0%B4%D0%B0%D1%82%D0%BE%D0%BA%207.pdf_____________________________________________________________________________.vbs",
+            "uriBaseId": "SAMPLES"
+          },
+          "length": 10534,
+          "hashes": {
+            "sha-256": "9ff73802dfbfd20b78ab62ecc1a56bf739ecaf1475806a14ac6ccf02150adaa8",
+            "md5": "88af5d862489f3bf1e7d7dd2a23ac3e8"
+          }
+        }
+      ],
+      "results": [
+        {
+          "ruleId": "PHASE001",
+          "ruleIndex": 0,
+          "kind": "informational",
+          "message": {
+            "text": "Two consecutive conditionally evaluated isolated RHS of one original assignment (Wine typed baseline). Not a recorded execution trace."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "9206.docx_______________________________________________________________________________.vbs",
+                  "uriBaseId": "SAMPLES",
+                  "index": 0
+                },
+                "region": {
+                  "byteOffset": 5798,
+                  "byteLength": 21
+                }
+              }
+            }
+          ],
+          "codeFlows": [
+            {
+              "threadFlows": [
+                {
+                  "id": "variant-1:step",
+                  "locations": [
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "9206.docx_______________________________________________________________________________.vbs",
+                            "uriBaseId": "SAMPLES",
+                            "index": 0
+                          },
+                          "region": {
+                            "byteOffset": 5798,
+                            "byteLength": 21
+                          }
+                        },
+                        "message": {
+                          "text": "phase 1: input state before the conditionally evaluated RHS"
+                        }
+                      },
+                      "state": {
+                        "maxWait": {
+                          "text": "Integer(2)=30"
+                        },
+                        "waited": {
+                          "text": "Integer(2)=0"
+                        }
+                      },
+                      "executionOrder": 2,
+                      "properties": {
+                        "phase": 1,
+                        "output_state": {
+                          "maxWait": "Integer(2)=30",
+                          "waited": "Double(5)=0.5"
+                        },
+                        "input_origin": "cut C0 (genuine original initializers)",
+                        "mode": "wine-wsh-vbscript-typed-baseline"
+                      }
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "9206.docx_______________________________________________________________________________.vbs",
+                            "uriBaseId": "SAMPLES",
+                            "index": 0
+                          },
+                          "region": {
+                            "byteOffset": 5798,
+                            "byteLength": 21
+                          }
+                        },
+                        "message": {
+                          "text": "phase 2: input state before the conditionally evaluated RHS"
+                        }
+                      },
+                      "state": {
+                        "maxWait": {
+                          "text": "Integer(2)=30"
+                        },
+                        "waited": {
+                          "text": "Double(5)=0.5"
+                        }
+                      },
+                      "executionOrder": 3,
+                      "properties": {
+                        "phase": 2,
+                        "output_state": {
+                          "maxWait": "Integer(2)=30",
+                          "waited": "Double(5)=1"
+                        },
+                        "input_origin": "output of evaluation S1 (no re-initialisation)",
+                        "mode": "wine-wsh-vbscript-typed-baseline"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "properties": {
+            "stratum": "step",
+            "file_id": "variant-1"
+          }
+        },
+        {
+          "ruleId": "PHASE001",
+          "ruleIndex": 0,
+          "kind": "informational",
+          "message": {
+            "text": "Two consecutive conditionally evaluated isolated RHS of one original assignment (Wine typed baseline). Not a recorded execution trace."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "%D0%97%D0%B0%D0%B2%D0%BE%D0%B4%D1%81%D1%8C%D0%BA%D0%B8%D0%B9%20%D1%80%D0%B0%D0%B9%D0%BE%D0%BD.pdf%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F.vbs",
+                  "uriBaseId": "SAMPLES",
+                  "index": 1
+                },
+                "region": {
+                  "byteOffset": 5823,
+                  "byteLength": 21
+                }
+              }
+            }
+          ],
+          "codeFlows": [
+            {
+              "threadFlows": [
+                {
+                  "id": "variant-2:step",
+                  "locations": [
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "%D0%97%D0%B0%D0%B2%D0%BE%D0%B4%D1%81%D1%8C%D0%BA%D0%B8%D0%B9%20%D1%80%D0%B0%D0%B9%D0%BE%D0%BD.pdf%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F.vbs",
+                            "uriBaseId": "SAMPLES",
+                            "index": 1
+                          },
+                          "region": {
+                            "byteOffset": 5823,
+                            "byteLength": 21
+                          }
+                        },
+                        "message": {
+                          "text": "phase 1: input state before the conditionally evaluated RHS"
+                        }
+                      },
+                      "state": {
+                        "maxWait": {
+                          "text": "Integer(2)=30"
+                        },
+                        "waited": {
+                          "text": "Integer(2)=0"
+                        }
+                      },
+                      "executionOrder": 2,
+                      "properties": {
+                        "phase": 1,
+                        "output_state": {
+                          "maxWait": "Integer(2)=30",
+                          "waited": "Double(5)=0.5"
+                        },
+                        "input_origin": "cut C0 (genuine original initializers)",
+                        "mode": "wine-wsh-vbscript-typed-baseline"
+                      }
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "%D0%97%D0%B0%D0%B2%D0%BE%D0%B4%D1%81%D1%8C%D0%BA%D0%B8%D0%B9%20%D1%80%D0%B0%D0%B9%D0%BE%D0%BD.pdf%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F.vbs",
+                            "uriBaseId": "SAMPLES",
+                            "index": 1
+                          },
+                          "region": {
+                            "byteOffset": 5823,
+                            "byteLength": 21
+                          }
+                        },
+                        "message": {
+                          "text": "phase 2: input state before the conditionally evaluated RHS"
+                        }
+                      },
+                      "state": {
+                        "maxWait": {
+                          "text": "Integer(2)=30"
+                        },
+                        "waited": {
+                          "text": "Double(5)=0.5"
+                        }
+                      },
+                      "executionOrder": 3,
+                      "properties": {
+                        "phase": 2,
+                        "output_state": {
+                          "maxWait": "Integer(2)=30",
+                          "waited": "Double(5)=1"
+                        },
+                        "input_origin": "output of evaluation S1 (no re-initialisation)",
+                        "mode": "wine-wsh-vbscript-typed-baseline"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "properties": {
+            "stratum": "step",
+            "file_id": "variant-2"
+          }
+        },
+        {
+          "ruleId": "PHASE001",
+          "ruleIndex": 0,
+          "kind": "informational",
+          "message": {
+            "text": "Two consecutive conditionally evaluated isolated RHS of one original assignment (Wine typed baseline). Not a recorded execution trace."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "%D0%94%D0%BE%D0%B4%D0%B0%D1%82%D0%BE%D0%BA%207.pdf_____________________________________________________________________________.vbs",
+                  "uriBaseId": "SAMPLES",
+                  "index": 2
+                },
+                "region": {
+                  "byteOffset": 5798,
+                  "byteLength": 21
+                }
+              }
+            }
+          ],
+          "codeFlows": [
+            {
+              "threadFlows": [
+                {
+                  "id": "variant-3:step",
+                  "locations": [
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "%D0%94%D0%BE%D0%B4%D0%B0%D1%82%D0%BE%D0%BA%207.pdf_____________________________________________________________________________.vbs",
+                            "uriBaseId": "SAMPLES",
+                            "index": 2
+                          },
+                          "region": {
+                            "byteOffset": 5798,
+                            "byteLength": 21
+                          }
+                        },
+                        "message": {
+                          "text": "phase 1: input state before the conditionally evaluated RHS"
+                        }
+                      },
+                      "state": {
+                        "maxWait": {
+                          "text": "Integer(2)=30"
+                        },
+                        "waited": {
+                          "text": "Integer(2)=0"
+                        }
+                      },
+                      "executionOrder": 2,
+                      "properties": {
+                        "phase": 1,
+                        "output_state": {
+                          "maxWait": "Integer(2)=30",
+                          "waited": "Double(5)=0.5"
+                        },
+                        "input_origin": "cut C0 (genuine original initializers)",
+                        "mode": "wine-wsh-vbscript-typed-baseline"
+                      }
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "%D0%94%D0%BE%D0%B4%D0%B0%D1%82%D0%BE%D0%BA%207.pdf_____________________________________________________________________________.vbs",
+                            "uriBaseId": "SAMPLES",
+                            "index": 2
+                          },
+                          "region": {
+                            "byteOffset": 5798,
+                            "byteLength": 21
+                          }
+                        },
+                        "message": {
+                          "text": "phase 2: input state before the conditionally evaluated RHS"
+                        }
+                      },
+                      "state": {
+                        "maxWait": {
+                          "text": "Integer(2)=30"
+                        },
+                        "waited": {
+                          "text": "Double(5)=0.5"
+                        }
+                      },
+                      "executionOrder": 3,
+                      "properties": {
+                        "phase": 2,
+                        "output_state": {
+                          "maxWait": "Integer(2)=30",
+                          "waited": "Double(5)=1"
+                        },
+                        "input_origin": "output of evaluation S1 (no re-initialisation)",
+                        "mode": "wine-wsh-vbscript-typed-baseline"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "properties": {
+            "stratum": "step",
+            "file_id": "variant-3"
+          }
+        },
+        {
+          "ruleId": "PHASE002",
+          "ruleIndex": 1,
+          "kind": "informational",
+          "message": {
+            "text": "Initial-state projection of 'maxWait' at cut C0 (state shared with the sibling projection)."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "9206.docx_______________________________________________________________________________.vbs",
+                  "uriBaseId": "SAMPLES",
+                  "index": 0
+                },
+                "region": {
+                  "byteOffset": 5672,
+                  "byteLength": 10
+                }
+              }
+            }
+          ],
+          "relatedLocations": [
+            {
+              "id": 1,
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "9206.docx_______________________________________________________________________________.vbs",
+                  "uriBaseId": "SAMPLES",
+                  "index": 0
+                },
+                "region": {
+                  "byteOffset": 5653,
+                  "byteLength": 12
+                }
+              },
+              "message": {
+                "text": "Statement defining the projected name"
+              }
+            }
+          ],
+          "codeFlows": [
+            {
+              "threadFlows": [
+                {
+                  "id": "variant-1:C0:maxWait",
+                  "locations": [
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "9206.docx_______________________________________________________________________________.vbs",
+                            "uriBaseId": "SAMPLES",
+                            "index": 0
+                          },
+                          "region": {
+                            "byteOffset": 5672,
+                            "byteLength": 10
+                          }
+                        },
+                        "message": {
+                          "text": "cut C0 after both original initializers"
+                        }
+                      },
+                      "state": {
+                        "maxWait": {
+                          "text": "Integer(2)=30"
+                        },
+                        "waited": {
+                          "text": "Integer(2)=0"
+                        }
+                      },
+                      "executionOrder": 1,
+                      "properties": {
+                        "projection": "maxWait",
+                        "cut": "C0"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "properties": {
+            "stratum": "join",
+            "file_id": "variant-1",
+            "projection": "maxWait"
+          }
+        },
+        {
+          "ruleId": "PHASE002",
+          "ruleIndex": 1,
+          "kind": "informational",
+          "message": {
+            "text": "Initial-state projection of 'waited' at cut C0 (state shared with the sibling projection)."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "9206.docx_______________________________________________________________________________.vbs",
+                  "uriBaseId": "SAMPLES",
+                  "index": 0
+                },
+                "region": {
+                  "byteOffset": 5672,
+                  "byteLength": 10
+                }
+              }
+            }
+          ],
+          "relatedLocations": [
+            {
+              "id": 1,
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "9206.docx_______________________________________________________________________________.vbs",
+                  "uriBaseId": "SAMPLES",
+                  "index": 0
+                },
+                "region": {
+                  "byteOffset": 5672,
+                  "byteLength": 10
+                }
+              },
+              "message": {
+                "text": "Statement defining the projected name"
+              }
+            }
+          ],
+          "codeFlows": [
+            {
+              "threadFlows": [
+                {
+                  "id": "variant-1:C0:waited",
+                  "locations": [
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "9206.docx_______________________________________________________________________________.vbs",
+                            "uriBaseId": "SAMPLES",
+                            "index": 0
+                          },
+                          "region": {
+                            "byteOffset": 5672,
+                            "byteLength": 10
+                          }
+                        },
+                        "message": {
+                          "text": "cut C0 after both original initializers"
+                        }
+                      },
+                      "state": {
+                        "maxWait": {
+                          "text": "Integer(2)=30"
+                        },
+                        "waited": {
+                          "text": "Integer(2)=0"
+                        }
+                      },
+                      "executionOrder": 1,
+                      "properties": {
+                        "projection": "waited",
+                        "cut": "C0"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "properties": {
+            "stratum": "join",
+            "file_id": "variant-1",
+            "projection": "waited"
+          }
+        },
+        {
+          "ruleId": "PHASE002",
+          "ruleIndex": 1,
+          "kind": "informational",
+          "message": {
+            "text": "Initial-state projection of 'maxWait' at cut C0 (state shared with the sibling projection)."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "%D0%97%D0%B0%D0%B2%D0%BE%D0%B4%D1%81%D1%8C%D0%BA%D0%B8%D0%B9%20%D1%80%D0%B0%D0%B9%D0%BE%D0%BD.pdf%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F.vbs",
+                  "uriBaseId": "SAMPLES",
+                  "index": 1
+                },
+                "region": {
+                  "byteOffset": 5697,
+                  "byteLength": 10
+                }
+              }
+            }
+          ],
+          "relatedLocations": [
+            {
+              "id": 1,
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "%D0%97%D0%B0%D0%B2%D0%BE%D0%B4%D1%81%D1%8C%D0%BA%D0%B8%D0%B9%20%D1%80%D0%B0%D0%B9%D0%BE%D0%BD.pdf%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F.vbs",
+                  "uriBaseId": "SAMPLES",
+                  "index": 1
+                },
+                "region": {
+                  "byteOffset": 5678,
+                  "byteLength": 12
+                }
+              },
+              "message": {
+                "text": "Statement defining the projected name"
+              }
+            }
+          ],
+          "codeFlows": [
+            {
+              "threadFlows": [
+                {
+                  "id": "variant-2:C0:maxWait",
+                  "locations": [
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "%D0%97%D0%B0%D0%B2%D0%BE%D0%B4%D1%81%D1%8C%D0%BA%D0%B8%D0%B9%20%D1%80%D0%B0%D0%B9%D0%BE%D0%BD.pdf%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F.vbs",
+                            "uriBaseId": "SAMPLES",
+                            "index": 1
+                          },
+                          "region": {
+                            "byteOffset": 5697,
+                            "byteLength": 10
+                          }
+                        },
+                        "message": {
+                          "text": "cut C0 after both original initializers"
+                        }
+                      },
+                      "state": {
+                        "maxWait": {
+                          "text": "Integer(2)=30"
+                        },
+                        "waited": {
+                          "text": "Integer(2)=0"
+                        }
+                      },
+                      "executionOrder": 1,
+                      "properties": {
+                        "projection": "maxWait",
+                        "cut": "C0"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "properties": {
+            "stratum": "join",
+            "file_id": "variant-2",
+            "projection": "maxWait"
+          }
+        },
+        {
+          "ruleId": "PHASE002",
+          "ruleIndex": 1,
+          "kind": "informational",
+          "message": {
+            "text": "Initial-state projection of 'waited' at cut C0 (state shared with the sibling projection)."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "%D0%97%D0%B0%D0%B2%D0%BE%D0%B4%D1%81%D1%8C%D0%BA%D0%B8%D0%B9%20%D1%80%D0%B0%D0%B9%D0%BE%D0%BD.pdf%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F.vbs",
+                  "uriBaseId": "SAMPLES",
+                  "index": 1
+                },
+                "region": {
+                  "byteOffset": 5697,
+                  "byteLength": 10
+                }
+              }
+            }
+          ],
+          "relatedLocations": [
+            {
+              "id": 1,
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "%D0%97%D0%B0%D0%B2%D0%BE%D0%B4%D1%81%D1%8C%D0%BA%D0%B8%D0%B9%20%D1%80%D0%B0%D0%B9%D0%BE%D0%BD.pdf%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F.vbs",
+                  "uriBaseId": "SAMPLES",
+                  "index": 1
+                },
+                "region": {
+                  "byteOffset": 5697,
+                  "byteLength": 10
+                }
+              },
+              "message": {
+                "text": "Statement defining the projected name"
+              }
+            }
+          ],
+          "codeFlows": [
+            {
+              "threadFlows": [
+                {
+                  "id": "variant-2:C0:waited",
+                  "locations": [
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "%D0%97%D0%B0%D0%B2%D0%BE%D0%B4%D1%81%D1%8C%D0%BA%D0%B8%D0%B9%20%D1%80%D0%B0%D0%B9%D0%BE%D0%BD.pdf%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F%E2%81%9F.vbs",
+                            "uriBaseId": "SAMPLES",
+                            "index": 1
+                          },
+                          "region": {
+                            "byteOffset": 5697,
+                            "byteLength": 10
+                          }
+                        },
+                        "message": {
+                          "text": "cut C0 after both original initializers"
+                        }
+                      },
+                      "state": {
+                        "maxWait": {
+                          "text": "Integer(2)=30"
+                        },
+                        "waited": {
+                          "text": "Integer(2)=0"
+                        }
+                      },
+                      "executionOrder": 1,
+                      "properties": {
+                        "projection": "waited",
+                        "cut": "C0"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "properties": {
+            "stratum": "join",
+            "file_id": "variant-2",
+            "projection": "waited"
+          }
+        },
+        {
+          "ruleId": "PHASE002",
+          "ruleIndex": 1,
+          "kind": "informational",
+          "message": {
+            "text": "Initial-state projection of 'maxWait' at cut C0 (state shared with the sibling projection)."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "%D0%94%D0%BE%D0%B4%D0%B0%D1%82%D0%BE%D0%BA%207.pdf_____________________________________________________________________________.vbs",
+                  "uriBaseId": "SAMPLES",
+                  "index": 2
+                },
+                "region": {
+                  "byteOffset": 5672,
+                  "byteLength": 10
+                }
+              }
+            }
+          ],
+          "relatedLocations": [
+            {
+              "id": 1,
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "%D0%94%D0%BE%D0%B4%D0%B0%D1%82%D0%BE%D0%BA%207.pdf_____________________________________________________________________________.vbs",
+                  "uriBaseId": "SAMPLES",
+                  "index": 2
+                },
+                "region": {
+                  "byteOffset": 5653,
+                  "byteLength": 12
+                }
+              },
+              "message": {
+                "text": "Statement defining the projected name"
+              }
+            }
+          ],
+          "codeFlows": [
+            {
+              "threadFlows": [
+                {
+                  "id": "variant-3:C0:maxWait",
+                  "locations": [
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "%D0%94%D0%BE%D0%B4%D0%B0%D1%82%D0%BE%D0%BA%207.pdf_____________________________________________________________________________.vbs",
+                            "uriBaseId": "SAMPLES",
+                            "index": 2
+                          },
+                          "region": {
+                            "byteOffset": 5672,
+                            "byteLength": 10
+                          }
+                        },
+                        "message": {
+                          "text": "cut C0 after both original initializers"
+                        }
+                      },
+                      "state": {
+                        "maxWait": {
+                          "text": "Integer(2)=30"
+                        },
+                        "waited": {
+                          "text": "Integer(2)=0"
+                        }
+                      },
+                      "executionOrder": 1,
+                      "properties": {
+                        "projection": "maxWait",
+                        "cut": "C0"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "properties": {
+            "stratum": "join",
+            "file_id": "variant-3",
+            "projection": "maxWait"
+          }
+        },
+        {
+          "ruleId": "PHASE002",
+          "ruleIndex": 1,
+          "kind": "informational",
+          "message": {
+            "text": "Initial-state projection of 'waited' at cut C0 (state shared with the sibling projection)."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "%D0%94%D0%BE%D0%B4%D0%B0%D1%82%D0%BE%D0%BA%207.pdf_____________________________________________________________________________.vbs",
+                  "uriBaseId": "SAMPLES",
+                  "index": 2
+                },
+                "region": {
+                  "byteOffset": 5672,
+                  "byteLength": 10
+                }
+              }
+            }
+          ],
+          "relatedLocations": [
+            {
+              "id": 1,
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "%D0%94%D0%BE%D0%B4%D0%B0%D1%82%D0%BE%D0%BA%207.pdf_____________________________________________________________________________.vbs",
+                  "uriBaseId": "SAMPLES",
+                  "index": 2
+                },
+                "region": {
+                  "byteOffset": 5672,
+                  "byteLength": 10
+                }
+              },
+              "message": {
+                "text": "Statement defining the projected name"
+              }
+            }
+          ],
+          "codeFlows": [
+            {
+              "threadFlows": [
+                {
+                  "id": "variant-3:C0:waited",
+                  "locations": [
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "%D0%94%D0%BE%D0%B4%D0%B0%D1%82%D0%BE%D0%BA%207.pdf_____________________________________________________________________________.vbs",
+                            "uriBaseId": "SAMPLES",
+                            "index": 2
+                          },
+                          "region": {
+                            "byteOffset": 5672,
+                            "byteLength": 10
+                          }
+                        },
+                        "message": {
+                          "text": "cut C0 after both original initializers"
+                        }
+                      },
+                      "state": {
+                        "maxWait": {
+                          "text": "Integer(2)=30"
+                        },
+                        "waited": {
+                          "text": "Integer(2)=0"
+                        }
+                      },
+                      "executionOrder": 1,
+                      "properties": {
+                        "projection": "waited",
+                        "cut": "C0"
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "properties": {
+            "stratum": "join",
+            "file_id": "variant-3",
+            "projection": "waited"
+          }
+        }
+      ],
+      "properties": {
+        "phase_summary": {
+          "step_stratum": {
+            "observations": 6,
+            "pairs": 15,
+            "locator_only": 3,
+            "state_rich_native": 0,
+            "semantic": 0,
+            "semantic_same_file": 0,
+            "semantic_cross_file": 0
+          },
+          "join_stratum": {
+            "projections": 6,
+            "pairs": 3,
+            "locator_only": 3,
+            "state_rich_native": 3,
+            "semantic": 3
+          }
+        }
+      }
+    }
+  ]
+}

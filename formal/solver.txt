@@ -1,0 +1,8 @@
+per-step value and tag agreement under source-side bounds / expect unsat
+unsat
+final bound alone does not ensure intermediate closure / expect sat
+sat
+choosing the narrowest final tag can change typed observation / expect sat
+sat
+comparison with a signed word preserves the Boolean observation under the guard / expect unsat
+unsat

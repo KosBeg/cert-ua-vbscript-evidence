@@ -1,0 +1,884 @@
+{
+  "schema": "phase-audit/1",
+  "tool_version": "1.0.0",
+  "report_id": "6318634",
+  "probe_id": "ae18a8bedc753b39",
+  "env": {
+    "engine": "VBScript 5.8.16978",
+    "host": "Windows Script Host 5.8"
+  },
+  "semantic_version": "phase-sem/1|engine=VBScript 5.8.16978|host=Windows Script Host 5.8",
+  "mode": "wine-wsh-vbscript-typed-baseline",
+  "ignored_stdout_lines": 0,
+  "chain_consistency": {
+    "C0_equals_S1.in": true,
+    "S1.out_equals_S2.in": true
+  },
+  "evidence_sharing": "one stdout run; the 3 variants carry byte-identical statement text (class a175003d0070...), observations are retained per origin file",
+  "wording": "conditionally evaluated isolated RHS; not recorded execution traces; no claim that the guarded loop ran; IR never labelled proved",
+  "rules": {
+    "locator_only": "same artifact + byteOffset + byteLength (native physicalLocation)",
+    "state_rich_native": "locator_only AND equal threadFlowLocation.state AND equal executionOrder",
+    "semantic": "same original file, byte span, site role and phase, equal input assumptions, semantic version, mode, and equal values on every overlapping state name (input and output)",
+    "join_semantic": "same origin file, same physical observation point, phase and state cut, equal assumptions/version/mode, each projection agrees with the shared typed state and common names agree"
+  },
+  "summary": {
+    "step_stratum": {
+      "observations": 6,
+      "pairs": 15,
+      "locator_only": 3,
+      "state_rich_native": 0,
+      "semantic": 0,
+      "semantic_same_file": 0,
+      "semantic_cross_file": 0
+    },
+    "join_stratum": {
+      "projections": 6,
+      "pairs": 3,
+      "locator_only": 3,
+      "state_rich_native": 3,
+      "semantic": 3
+    }
+  },
+  "site_pairs": [
+    {
+      "file_id": "variant-1",
+      "same_file_offset": true,
+      "input_differs": true,
+      "input_differing_names": [
+        "waited"
+      ],
+      "result_differs": true,
+      "result_differing_names": [
+        "waited"
+      ],
+      "note": "observations are conditional on the external guard admitting iteration; no claim that a real loop ran"
+    },
+    {
+      "file_id": "variant-2",
+      "same_file_offset": true,
+      "input_differs": true,
+      "input_differing_names": [
+        "waited"
+      ],
+      "result_differs": true,
+      "result_differing_names": [
+        "waited"
+      ],
+      "note": "observations are conditional on the external guard admitting iteration; no claim that a real loop ran"
+    },
+    {
+      "file_id": "variant-3",
+      "same_file_offset": true,
+      "input_differs": true,
+      "input_differing_names": [
+        "waited"
+      ],
+      "result_differs": true,
+      "result_differing_names": [
+        "waited"
+      ],
+      "note": "observations are conditional on the external guard admitting iteration; no claim that a real loop ran"
+    }
+  ],
+  "step_observations": [
+    {
+      "obs_id": "variant-1:step:1",
+      "file_id": "variant-1",
+      "sha256": "3118b82c47b96140c7d6d51394a202ac0ad889f53431e2b7d11062260e691cc3",
+      "site": "step_waited",
+      "phase": 1,
+      "executionOrder": 2,
+      "byte_offset": 5798,
+      "byte_length": 21,
+      "source_span_sha256": "f6aedc09ab6ceb5d0f95e0d61253824298ab75841b97323f785808ab6cda5b4a",
+      "statement": "waited = waited + 0.5",
+      "input_state": {
+        "maxWait": {
+          "vartype": 2,
+          "typename": "Integer",
+          "value": "30"
+        },
+        "waited": {
+          "vartype": 2,
+          "typename": "Integer",
+          "value": "0"
+        }
+      },
+      "output_state": {
+        "maxWait": {
+          "vartype": 2,
+          "typename": "Integer",
+          "value": "30"
+        },
+        "waited": {
+          "vartype": 5,
+          "typename": "Double",
+          "value": "0.5"
+        }
+      },
+      "input_origin": "cut C0 (genuine original initializers)",
+      "assumptions": [
+        "external guard admits this iteration (assumed; not reproduced, not verified)",
+        "input origin: cut C0 (genuine original initializers)"
+      ],
+      "mode": "wine-wsh-vbscript-typed-baseline",
+      "semantic_version": "phase-sem/1|engine=VBScript 5.8.16978|host=Windows Script Host 5.8",
+      "lift": {
+        "status": "unlifted",
+        "reason": "non-integer-literal",
+        "ir_proved": false,
+        "observation_basis": "wine_typed_baseline"
+      }
+    },
+    {
+      "obs_id": "variant-1:step:2",
+      "file_id": "variant-1",
+      "sha256": "3118b82c47b96140c7d6d51394a202ac0ad889f53431e2b7d11062260e691cc3",
+      "site": "step_waited",
+      "phase": 2,
+      "executionOrder": 3,
+      "byte_offset": 5798,
+      "byte_length": 21,
+      "source_span_sha256": "f6aedc09ab6ceb5d0f95e0d61253824298ab75841b97323f785808ab6cda5b4a",
+      "statement": "waited = waited + 0.5",
+      "input_state": {
+        "maxWait": {
+          "vartype": 2,
+          "typename": "Integer",
+          "value": "30"
+        },
+        "waited": {
+          "vartype": 5,
+          "typename": "Double",
+          "value": "0.5"
+        }
+      },
+      "output_state": {
+        "maxWait": {
+          "vartype": 2,
+          "typename": "Integer",
+          "value": "30"
+        },
+        "waited": {
+          "vartype": 5,
+          "typename": "Double",
+          "value": "1"
+        }
+      },
+      "input_origin": "output of evaluation S1 (no re-initialisation)",
+      "assumptions": [
+        "external guard admits this iteration (assumed; not reproduced, not verified)",
+        "input origin: output of evaluation S1 (no re-initialisation)"
+      ],
+      "mode": "wine-wsh-vbscript-typed-baseline",
+      "semantic_version": "phase-sem/1|engine=VBScript 5.8.16978|host=Windows Script Host 5.8",
+      "lift": {
+        "status": "unlifted",
+        "reason": "non-integer-literal",
+        "ir_proved": false,
+        "observation_basis": "wine_typed_baseline"
+      }
+    },
+    {
+      "obs_id": "variant-2:step:1",
+      "file_id": "variant-2",
+      "sha256": "9021d92a530bbb7b865d4842cc1b933e5b397d7a95c3f6a02db1c2512684222d",
+      "site": "step_waited",
+      "phase": 1,
+      "executionOrder": 2,
+      "byte_offset": 5823,
+      "byte_length": 21,
+      "source_span_sha256": "f6aedc09ab6ceb5d0f95e0d61253824298ab75841b97323f785808ab6cda5b4a",
+      "statement": "waited = waited + 0.5",
+      "input_state": {
+        "maxWait": {
+          "vartype": 2,
+          "typename": "Integer",
+          "value": "30"
+        },
+        "waited": {
+          "vartype": 2,
+          "typename": "Integer",
+          "value": "0"
+        }
+      },
+      "output_state": {
+        "maxWait": {
+          "vartype": 2,
+          "typename": "Integer",
+          "value": "30"
+        },
+        "waited": {
+          "vartype": 5,
+          "typename": "Double",
+          "value": "0.5"
+        }
+      },
+      "input_origin": "cut C0 (genuine original initializers)",
+      "assumptions": [
+        "external guard admits this iteration (assumed; not reproduced, not verified)",
+        "input origin: cut C0 (genuine original initializers)"
+      ],
+      "mode": "wine-wsh-vbscript-typed-baseline",
+      "semantic_version": "phase-sem/1|engine=VBScript 5.8.16978|host=Windows Script Host 5.8",
+      "lift": {
+        "status": "unlifted",
+        "reason": "non-integer-literal",
+        "ir_proved": false,
+        "observation_basis": "wine_typed_baseline"
+      }
+    },
+    {
+      "obs_id": "variant-2:step:2",
+      "file_id": "variant-2",
+      "sha256": "9021d92a530bbb7b865d4842cc1b933e5b397d7a95c3f6a02db1c2512684222d",
+      "site": "step_waited",
+      "phase": 2,
+      "executionOrder": 3,
+      "byte_offset": 5823,
+      "byte_length": 21,
+      "source_span_sha256": "f6aedc09ab6ceb5d0f95e0d61253824298ab75841b97323f785808ab6cda5b4a",
+      "statement": "waited = waited + 0.5",
+      "input_state": {
+        "maxWait": {
+          "vartype": 2,
+          "typename": "Integer",
+          "value": "30"
+        },
+        "waited": {
+          "vartype": 5,
+          "typename": "Double",
+          "value": "0.5"
+        }
+      },
+      "output_state": {
+        "maxWait": {
+          "vartype": 2,
+          "typename": "Integer",
+          "value": "30"
+        },
+        "waited": {
+          "vartype": 5,
+          "typename": "Double",
+          "value": "1"
+        }
+      },
+      "input_origin": "output of evaluation S1 (no re-initialisation)",
+      "assumptions": [
+        "external guard admits this iteration (assumed; not reproduced, not verified)",
+        "input origin: output of evaluation S1 (no re-initialisation)"
+      ],
+      "mode": "wine-wsh-vbscript-typed-baseline",
+      "semantic_version": "phase-sem/1|engine=VBScript 5.8.16978|host=Windows Script Host 5.8",
+      "lift": {
+        "status": "unlifted",
+        "reason": "non-integer-literal",
+        "ir_proved": false,
+        "observation_basis": "wine_typed_baseline"
+      }
+    },
+    {
+      "obs_id": "variant-3:step:1",
+      "file_id": "variant-3",
+      "sha256": "9ff73802dfbfd20b78ab62ecc1a56bf739ecaf1475806a14ac6ccf02150adaa8",
+      "site": "step_waited",
+      "phase": 1,
+      "executionOrder": 2,
+      "byte_offset": 5798,
+      "byte_length": 21,
+      "source_span_sha256": "f6aedc09ab6ceb5d0f95e0d61253824298ab75841b97323f785808ab6cda5b4a",
+      "statement": "waited = waited + 0.5",
+      "input_state": {
+        "maxWait": {
+          "vartype": 2,
+          "typename": "Integer",
+          "value": "30"
+        },
+        "waited": {
+          "vartype": 2,
+          "typename": "Integer",
+          "value": "0"
+        }
+      },
+      "output_state": {
+        "maxWait": {
+          "vartype": 2,
+          "typename": "Integer",
+          "value": "30"
+        },
+        "waited": {
+          "vartype": 5,
+          "typename": "Double",
+          "value": "0.5"
+        }
+      },
+      "input_origin": "cut C0 (genuine original initializers)",
+      "assumptions": [
+        "external guard admits this iteration (assumed; not reproduced, not verified)",
+        "input origin: cut C0 (genuine original initializers)"
+      ],
+      "mode": "wine-wsh-vbscript-typed-baseline",
+      "semantic_version": "phase-sem/1|engine=VBScript 5.8.16978|host=Windows Script Host 5.8",
+      "lift": {
+        "status": "unlifted",
+        "reason": "non-integer-literal",
+        "ir_proved": false,
+        "observation_basis": "wine_typed_baseline"
+      }
+    },
+    {
+      "obs_id": "variant-3:step:2",
+      "file_id": "variant-3",
+      "sha256": "9ff73802dfbfd20b78ab62ecc1a56bf739ecaf1475806a14ac6ccf02150adaa8",
+      "site": "step_waited",
+      "phase": 2,
+      "executionOrder": 3,
+      "byte_offset": 5798,
+      "byte_length": 21,
+      "source_span_sha256": "f6aedc09ab6ceb5d0f95e0d61253824298ab75841b97323f785808ab6cda5b4a",
+      "statement": "waited = waited + 0.5",
+      "input_state": {
+        "maxWait": {
+          "vartype": 2,
+          "typename": "Integer",
+          "value": "30"
+        },
+        "waited": {
+          "vartype": 5,
+          "typename": "Double",
+          "value": "0.5"
+        }
+      },
+      "output_state": {
+        "maxWait": {
+          "vartype": 2,
+          "typename": "Integer",
+          "value": "30"
+        },
+        "waited": {
+          "vartype": 5,
+          "typename": "Double",
+          "value": "1"
+        }
+      },
+      "input_origin": "output of evaluation S1 (no re-initialisation)",
+      "assumptions": [
+        "external guard admits this iteration (assumed; not reproduced, not verified)",
+        "input origin: output of evaluation S1 (no re-initialisation)"
+      ],
+      "mode": "wine-wsh-vbscript-typed-baseline",
+      "semantic_version": "phase-sem/1|engine=VBScript 5.8.16978|host=Windows Script Host 5.8",
+      "lift": {
+        "status": "unlifted",
+        "reason": "non-integer-literal",
+        "ir_proved": false,
+        "observation_basis": "wine_typed_baseline"
+      }
+    }
+  ],
+  "step_pair_decisions": [
+    {
+      "a": "variant-1:step:1",
+      "b": "variant-1:step:2",
+      "same_file": true,
+      "locator_only": true,
+      "state_rich_native": false,
+      "semantic": false,
+      "semantic_rejected_by": [
+        "phase",
+        "input_assumptions",
+        "values_overlap"
+      ]
+    },
+    {
+      "a": "variant-1:step:1",
+      "b": "variant-2:step:1",
+      "same_file": false,
+      "locator_only": false,
+      "state_rich_native": false,
+      "semantic": false,
+      "semantic_rejected_by": [
+        "source_point"
+      ]
+    },
+    {
+      "a": "variant-1:step:1",
+      "b": "variant-2:step:2",
+      "same_file": false,
+      "locator_only": false,
+      "state_rich_native": false,
+      "semantic": false,
+      "semantic_rejected_by": [
+        "source_point",
+        "phase",
+        "input_assumptions",
+        "values_overlap"
+      ]
+    },
+    {
+      "a": "variant-1:step:1",
+      "b": "variant-3:step:1",
+      "same_file": false,
+      "locator_only": false,
+      "state_rich_native": false,
+      "semantic": false,
+      "semantic_rejected_by": [
+        "source_point"
+      ]
+    },
+    {
+      "a": "variant-1:step:1",
+      "b": "variant-3:step:2",
+      "same_file": false,
+      "locator_only": false,
+      "state_rich_native": false,
+      "semantic": false,
+      "semantic_rejected_by": [
+        "source_point",
+        "phase",
+        "input_assumptions",
+        "values_overlap"
+      ]
+    },
+    {
+      "a": "variant-1:step:2",
+      "b": "variant-2:step:1",
+      "same_file": false,
+      "locator_only": false,
+      "state_rich_native": false,
+      "semantic": false,
+      "semantic_rejected_by": [
+        "source_point",
+        "phase",
+        "input_assumptions",
+        "values_overlap"
+      ]
+    },
+    {
+      "a": "variant-1:step:2",
+      "b": "variant-2:step:2",
+      "same_file": false,
+      "locator_only": false,
+      "state_rich_native": false,
+      "semantic": false,
+      "semantic_rejected_by": [
+        "source_point"
+      ]
+    },
+    {
+      "a": "variant-1:step:2",
+      "b": "variant-3:step:1",
+      "same_file": false,
+      "locator_only": false,
+      "state_rich_native": false,
+      "semantic": false,
+      "semantic_rejected_by": [
+        "source_point",
+        "phase",
+        "input_assumptions",
+        "values_overlap"
+      ]
+    },
+    {
+      "a": "variant-1:step:2",
+      "b": "variant-3:step:2",
+      "same_file": false,
+      "locator_only": false,
+      "state_rich_native": false,
+      "semantic": false,
+      "semantic_rejected_by": [
+        "source_point"
+      ]
+    },
+    {
+      "a": "variant-2:step:1",
+      "b": "variant-2:step:2",
+      "same_file": true,
+      "locator_only": true,
+      "state_rich_native": false,
+      "semantic": false,
+      "semantic_rejected_by": [
+        "phase",
+        "input_assumptions",
+        "values_overlap"
+      ]
+    },
+    {
+      "a": "variant-2:step:1",
+      "b": "variant-3:step:1",
+      "same_file": false,
+      "locator_only": false,
+      "state_rich_native": false,
+      "semantic": false,
+      "semantic_rejected_by": [
+        "source_point"
+      ]
+    },
+    {
+      "a": "variant-2:step:1",
+      "b": "variant-3:step:2",
+      "same_file": false,
+      "locator_only": false,
+      "state_rich_native": false,
+      "semantic": false,
+      "semantic_rejected_by": [
+        "source_point",
+        "phase",
+        "input_assumptions",
+        "values_overlap"
+      ]
+    },
+    {
+      "a": "variant-2:step:2",
+      "b": "variant-3:step:1",
+      "same_file": false,
+      "locator_only": false,
+      "state_rich_native": false,
+      "semantic": false,
+      "semantic_rejected_by": [
+        "source_point",
+        "phase",
+        "input_assumptions",
+        "values_overlap"
+      ]
+    },
+    {
+      "a": "variant-2:step:2",
+      "b": "variant-3:step:2",
+      "same_file": false,
+      "locator_only": false,
+      "state_rich_native": false,
+      "semantic": false,
+      "semantic_rejected_by": [
+        "source_point"
+      ]
+    },
+    {
+      "a": "variant-3:step:1",
+      "b": "variant-3:step:2",
+      "same_file": true,
+      "locator_only": true,
+      "state_rich_native": false,
+      "semantic": false,
+      "semantic_rejected_by": [
+        "phase",
+        "input_assumptions",
+        "values_overlap"
+      ]
+    }
+  ],
+  "join_projections": [
+    {
+      "file_id": "variant-1",
+      "sha256": "3118b82c47b96140c7d6d51394a202ac0ad889f53431e2b7d11062260e691cc3",
+      "name": "maxWait",
+      "site": "init_maxWait",
+      "observation_site": "init_waited",
+      "byte_offset": 5672,
+      "byte_length": 10,
+      "source_span_sha256": "2ba0b34b7b31a898ecd23b350b70c7dbc6df407bdcb616c777f6fc169aab57a0",
+      "cut": "C0",
+      "executionOrder": 1,
+      "definition_byte_offset": 5653,
+      "definition_byte_length": 12,
+      "definition_sha256": "b3c277b83c2dcdd3984d675650620187ca083d479ee23766aa1cf9c29fbad1ec",
+      "state": {
+        "maxWait": {
+          "vartype": 2,
+          "typename": "Integer",
+          "value": "30"
+        },
+        "waited": {
+          "vartype": 2,
+          "typename": "Integer",
+          "value": "0"
+        }
+      },
+      "native_state": {
+        "maxWait": "Integer(2)=30",
+        "waited": "Integer(2)=0"
+      },
+      "projected": {
+        "vartype": 2,
+        "typename": "Integer",
+        "value": "30"
+      },
+      "assumptions": [
+        "initializer evaluated in isolation (original assignment statements)"
+      ],
+      "mode": "wine-wsh-vbscript-typed-baseline",
+      "semantic_version": "phase-sem/1|engine=VBScript 5.8.16978|host=Windows Script Host 5.8",
+      "lift": {
+        "status": "lifted-syntactic",
+        "reason": "integer-literal",
+        "ir_proved": false,
+        "observation_basis": "wine_typed_baseline"
+      }
+    },
+    {
+      "file_id": "variant-1",
+      "sha256": "3118b82c47b96140c7d6d51394a202ac0ad889f53431e2b7d11062260e691cc3",
+      "name": "waited",
+      "site": "init_waited",
+      "observation_site": "init_waited",
+      "byte_offset": 5672,
+      "byte_length": 10,
+      "source_span_sha256": "2ba0b34b7b31a898ecd23b350b70c7dbc6df407bdcb616c777f6fc169aab57a0",
+      "cut": "C0",
+      "executionOrder": 1,
+      "definition_byte_offset": 5672,
+      "definition_byte_length": 10,
+      "definition_sha256": "2ba0b34b7b31a898ecd23b350b70c7dbc6df407bdcb616c777f6fc169aab57a0",
+      "state": {
+        "maxWait": {
+          "vartype": 2,
+          "typename": "Integer",
+          "value": "30"
+        },
+        "waited": {
+          "vartype": 2,
+          "typename": "Integer",
+          "value": "0"
+        }
+      },
+      "native_state": {
+        "maxWait": "Integer(2)=30",
+        "waited": "Integer(2)=0"
+      },
+      "projected": {
+        "vartype": 2,
+        "typename": "Integer",
+        "value": "0"
+      },
+      "assumptions": [
+        "initializer evaluated in isolation (original assignment statements)"
+      ],
+      "mode": "wine-wsh-vbscript-typed-baseline",
+      "semantic_version": "phase-sem/1|engine=VBScript 5.8.16978|host=Windows Script Host 5.8",
+      "lift": {
+        "status": "lifted-syntactic",
+        "reason": "integer-literal",
+        "ir_proved": false,
+        "observation_basis": "wine_typed_baseline"
+      }
+    },
+    {
+      "file_id": "variant-2",
+      "sha256": "9021d92a530bbb7b865d4842cc1b933e5b397d7a95c3f6a02db1c2512684222d",
+      "name": "maxWait",
+      "site": "init_maxWait",
+      "observation_site": "init_waited",
+      "byte_offset": 5697,
+      "byte_length": 10,
+      "source_span_sha256": "2ba0b34b7b31a898ecd23b350b70c7dbc6df407bdcb616c777f6fc169aab57a0",
+      "cut": "C0",
+      "executionOrder": 1,
+      "definition_byte_offset": 5678,
+      "definition_byte_length": 12,
+      "definition_sha256": "b3c277b83c2dcdd3984d675650620187ca083d479ee23766aa1cf9c29fbad1ec",
+      "state": {
+        "maxWait": {
+          "vartype": 2,
+          "typename": "Integer",
+          "value": "30"
+        },
+        "waited": {
+          "vartype": 2,
+          "typename": "Integer",
+          "value": "0"
+        }
+      },
+      "native_state": {
+        "maxWait": "Integer(2)=30",
+        "waited": "Integer(2)=0"
+      },
+      "projected": {
+        "vartype": 2,
+        "typename": "Integer",
+        "value": "30"
+      },
+      "assumptions": [
+        "initializer evaluated in isolation (original assignment statements)"
+      ],
+      "mode": "wine-wsh-vbscript-typed-baseline",
+      "semantic_version": "phase-sem/1|engine=VBScript 5.8.16978|host=Windows Script Host 5.8",
+      "lift": {
+        "status": "lifted-syntactic",
+        "reason": "integer-literal",
+        "ir_proved": false,
+        "observation_basis": "wine_typed_baseline"
+      }
+    },
+    {
+      "file_id": "variant-2",
+      "sha256": "9021d92a530bbb7b865d4842cc1b933e5b397d7a95c3f6a02db1c2512684222d",
+      "name": "waited",
+      "site": "init_waited",
+      "observation_site": "init_waited",
+      "byte_offset": 5697,
+      "byte_length": 10,
+      "source_span_sha256": "2ba0b34b7b31a898ecd23b350b70c7dbc6df407bdcb616c777f6fc169aab57a0",
+      "cut": "C0",
+      "executionOrder": 1,
+      "definition_byte_offset": 5697,
+      "definition_byte_length": 10,
+      "definition_sha256": "2ba0b34b7b31a898ecd23b350b70c7dbc6df407bdcb616c777f6fc169aab57a0",
+      "state": {
+        "maxWait": {
+          "vartype": 2,
+          "typename": "Integer",
+          "value": "30"
+        },
+        "waited": {
+          "vartype": 2,
+          "typename": "Integer",
+          "value": "0"
+        }
+      },
+      "native_state": {
+        "maxWait": "Integer(2)=30",
+        "waited": "Integer(2)=0"
+      },
+      "projected": {
+        "vartype": 2,
+        "typename": "Integer",
+        "value": "0"
+      },
+      "assumptions": [
+        "initializer evaluated in isolation (original assignment statements)"
+      ],
+      "mode": "wine-wsh-vbscript-typed-baseline",
+      "semantic_version": "phase-sem/1|engine=VBScript 5.8.16978|host=Windows Script Host 5.8",
+      "lift": {
+        "status": "lifted-syntactic",
+        "reason": "integer-literal",
+        "ir_proved": false,
+        "observation_basis": "wine_typed_baseline"
+      }
+    },
+    {
+      "file_id": "variant-3",
+      "sha256": "9ff73802dfbfd20b78ab62ecc1a56bf739ecaf1475806a14ac6ccf02150adaa8",
+      "name": "maxWait",
+      "site": "init_maxWait",
+      "observation_site": "init_waited",
+      "byte_offset": 5672,
+      "byte_length": 10,
+      "source_span_sha256": "2ba0b34b7b31a898ecd23b350b70c7dbc6df407bdcb616c777f6fc169aab57a0",
+      "cut": "C0",
+      "executionOrder": 1,
+      "definition_byte_offset": 5653,
+      "definition_byte_length": 12,
+      "definition_sha256": "b3c277b83c2dcdd3984d675650620187ca083d479ee23766aa1cf9c29fbad1ec",
+      "state": {
+        "maxWait": {
+          "vartype": 2,
+          "typename": "Integer",
+          "value": "30"
+        },
+        "waited": {
+          "vartype": 2,
+          "typename": "Integer",
+          "value": "0"
+        }
+      },
+      "native_state": {
+        "maxWait": "Integer(2)=30",
+        "waited": "Integer(2)=0"
+      },
+      "projected": {
+        "vartype": 2,
+        "typename": "Integer",
+        "value": "30"
+      },
+      "assumptions": [
+        "initializer evaluated in isolation (original assignment statements)"
+      ],
+      "mode": "wine-wsh-vbscript-typed-baseline",
+      "semantic_version": "phase-sem/1|engine=VBScript 5.8.16978|host=Windows Script Host 5.8",
+      "lift": {
+        "status": "lifted-syntactic",
+        "reason": "integer-literal",
+        "ir_proved": false,
+        "observation_basis": "wine_typed_baseline"
+      }
+    },
+    {
+      "file_id": "variant-3",
+      "sha256": "9ff73802dfbfd20b78ab62ecc1a56bf739ecaf1475806a14ac6ccf02150adaa8",
+      "name": "waited",
+      "site": "init_waited",
+      "observation_site": "init_waited",
+      "byte_offset": 5672,
+      "byte_length": 10,
+      "source_span_sha256": "2ba0b34b7b31a898ecd23b350b70c7dbc6df407bdcb616c777f6fc169aab57a0",
+      "cut": "C0",
+      "executionOrder": 1,
+      "definition_byte_offset": 5672,
+      "definition_byte_length": 10,
+      "definition_sha256": "2ba0b34b7b31a898ecd23b350b70c7dbc6df407bdcb616c777f6fc169aab57a0",
+      "state": {
+        "maxWait": {
+          "vartype": 2,
+          "typename": "Integer",
+          "value": "30"
+        },
+        "waited": {
+          "vartype": 2,
+          "typename": "Integer",
+          "value": "0"
+        }
+      },
+      "native_state": {
+        "maxWait": "Integer(2)=30",
+        "waited": "Integer(2)=0"
+      },
+      "projected": {
+        "vartype": 2,
+        "typename": "Integer",
+        "value": "0"
+      },
+      "assumptions": [
+        "initializer evaluated in isolation (original assignment statements)"
+      ],
+      "mode": "wine-wsh-vbscript-typed-baseline",
+      "semantic_version": "phase-sem/1|engine=VBScript 5.8.16978|host=Windows Script Host 5.8",
+      "lift": {
+        "status": "lifted-syntactic",
+        "reason": "integer-literal",
+        "ir_proved": false,
+        "observation_basis": "wine_typed_baseline"
+      }
+    }
+  ],
+  "join_decisions": [
+    {
+      "file_id": "variant-1",
+      "a": "maxWait",
+      "b": "waited",
+      "locator_only": true,
+      "state_rich_native": true,
+      "semantic": true,
+      "semantic_rejected_by": []
+    },
+    {
+      "file_id": "variant-2",
+      "a": "maxWait",
+      "b": "waited",
+      "locator_only": true,
+      "state_rich_native": true,
+      "semantic": true,
+      "semantic_rejected_by": []
+    },
+    {
+      "file_id": "variant-3",
+      "a": "maxWait",
+      "b": "waited",
+      "locator_only": true,
+      "state_rich_native": true,
+      "semantic": true,
+      "semantic_rejected_by": []
+    }
+  ]
+}

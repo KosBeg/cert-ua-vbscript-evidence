@@ -1,0 +1,39 @@
+{
+  "claims": 12,
+  "files": 6,
+  "reports": 3,
+  "counts": {
+    "all": {
+      "pairs": 66,
+      "number": 13,
+      "named_typed_value": 10,
+      "report_and_published_filename": 10,
+      "sarif_artifact_and_region": 0,
+      "compatible": 0
+    },
+    "same_file": {
+      "pairs": 9,
+      "number": 0,
+      "named_typed_value": 0,
+      "report_and_published_filename": 9,
+      "sarif_artifact_and_region": 0,
+      "compatible": 0
+    },
+    "other_file_same_report": {
+      "pairs": 28,
+      "number": 10,
+      "named_typed_value": 10,
+      "report_and_published_filename": 1,
+      "sarif_artifact_and_region": 0,
+      "compatible": 0
+    },
+    "other_report": {
+      "pairs": 29,
+      "number": 3,
+      "named_typed_value": 0,
+      "report_and_published_filename": 0,
+      "sarif_artifact_and_region": 0,
+      "compatible": 0
+    }
+  }
+}

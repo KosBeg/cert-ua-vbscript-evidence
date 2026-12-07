@@ -1,0 +1,56 @@
+[
+  {
+    "article_id": 37626,
+    "article_url": "https://cert.gov.ua/article/37626",
+    "official_api_response_sha256": "b5148d837ed7361451c735ed32e798a8923b4fff6646e3efa1acdf48bbec6d81",
+    "official_figure": {
+      "sha256": "bda7925d9018fadbfcc2819894f9cc0cebdd6a8551b43173ecfc6ff3bcafbc69",
+      "size_px": [
+        2774,
+        1654
+      ],
+      "crop_xyxy": [
+        70,
+        528,
+        225,
+        549
+      ],
+      "crop_size_px": [
+        155,
+        21
+      ],
+      "crop_rgb_sha256": "17245440dc4ea4461ec4e4400b364b4d0a0060971a16d6379c7b78e9b24a7ffb",
+      "rgb_note": "SHA-256 of the cropped region as 8-bit RGB, row-major, 3 bytes per pixel, alpha dropped"
+    },
+    "transcription_utf8": "ool0oo110o1=0",
+    "transcription_sha256": "e552c2fd2ab993481725f59624cb8853b07f71240691a3818bc9dd20a0fa8aa4",
+    "earlier_response_sha256": "b5148d837ed7361451c735ed32e798a8923b4fff6646e3efa1acdf48bbec6d81"
+  },
+  {
+    "article_id": 6318634,
+    "article_url": "https://cert.gov.ua/article/6318634",
+    "official_api_response_sha256": "27a15f6232b649fc16b86fc1050554f3a9a67f85f93b36cf79f16a6f99b0f54f",
+    "official_figure": {
+      "sha256": "c8bf3b9e215dd03f8b206e2d3e96c956fe7e087af22bac5a55ba6d76aed90125",
+      "size_px": [
+        3460,
+        1598
+      ],
+      "crop_xyxy": [
+        1595,
+        860,
+        1760,
+        906
+      ],
+      "crop_size_px": [
+        165,
+        46
+      ],
+      "crop_rgb_sha256": "e777b9ad51c09ed7e1d548746dcdcea0e0f31fc08b114cf934c240188cb0567c",
+      "rgb_note": "SHA-256 of the cropped region as 8-bit RGB, row-major, 3 bytes per pixel, alpha dropped"
+    },
+    "transcription_utf8": "maxWait = 30\nwaited = 0",
+    "transcription_sha256": "20ab1747d8449cac22cd0c676e82bb0e9873733560aa3e3fc980f156fbee365b",
+    "earlier_response_sha256": "211daf034d7d250233cd51aaf5c23d1adeb6fba43630c17f0b125ea60c722295"
+  }
+]

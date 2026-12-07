@@ -1,0 +1,91 @@
+E	VBScript 5.8.16384	X:\windows\system32\cscript.exe 5.812
+R	q0001	0	30	30	2	Integer	0		0	0	Empty	False	False
+R	q0002	0	30	30	2	Integer	0	30	30	5	Double	True	False
+R	q0003	0	0	0	2	Integer	0		0	0	Empty	True	False
+R	q0004	0	0	0	2	Integer	0	0	0	5	Double	True	False
+R	q0005	0	0.5	0.5	5	Double	0		0	0	Empty	False	False
+R	q0006	0	0.5	0.5	5	Double	0	0.5	0.5	5	Double	True	True
+R	q0007	0	0.5	0.5	5	Double	0	5	5	5	Double	False	True
+R	q0008	0	30	30	2	Integer	0		0	0	Empty	False	False
+R	q0009	0	30	30	2	Integer	0	30	30	5	Double	True	False
+R	q0010	0	0	0	2	Integer	0		0	0	Empty	True	False
+R	q0011	0	0	0	2	Integer	0	0	0	5	Double	True	False
+R	q0012	0	0.5	0.5	5	Double	0		0	0	Empty	False	False
+R	q0013	0	0.5	0.5	5	Double	0	0.5	0.5	5	Double	True	True
+R	q0014	0	0.5	0.5	5	Double	0	5	5	5	Double	False	True
+R	q0015	0	1073741824	1073741824	3	Long	0		0	0	Empty	False	False
+R	q0016	0	1073741824	1073741824	3	Long	0	1073741824	1073741824	5	Double	True	False
+R	q0017	0	30	30	2	Integer	0		0	0	Empty	False	False
+R	q0018	0	30	30	2	Integer	0	30	30	5	Double	True	False
+R	q0019	0	0	0	2	Integer	0		0	0	Empty	True	False
+R	q0020	0	0	0	2	Integer	0	0	0	5	Double	True	False
+R	q0021	0	0.5	0.5	5	Double	0		0	0	Empty	False	False
+R	q0022	0	0.5	0.5	5	Double	0	0.5	0.5	5	Double	True	True
+R	q0023	0	0.5	0.5	5	Double	0	5	5	5	Double	False	True
+R	q0024	0	1073741824	1073741824	3	Long	0		0	0	Empty	False	False
+R	q0025	0	1073741824	1073741824	3	Long	0	1073741824	1073741824	5	Double	True	False
+R	q0026	0	0	0	2	Integer	0		0	0	Empty	True	False
+R	q0027	0	0	0	2	Integer	0	0	0	5	Double	True	False
+R	q0028	0	101	101	5	Double	0		0	0	Empty	False	False
+R	q0029	0	101	101	5	Double	0	101	101	2	Integer	True	False
+R	q0030	0	101	101	5	Double	0	101	101	5	Double	True	True
+R	q0031	0	34	34	3	Long	0		0	0	Empty	False	False
+R	q0032	0	34	34	3	Long	0	34	34	2	Integer	True	False
+R	q0033	0	34	34	3	Long	0	34	34	5	Double	True	False
+R	q0034	0	32	32	5	Double	0		0	0	Empty	False	False
+R	q0035	0	32	32	5	Double	0	32	32	2	Integer	True	False
+R	q0036	0	32	32	5	Double	0	32	32	5	Double	True	True
+R	q0037	0	37	37	3	Long	0		0	0	Empty	False	False
+R	q0038	0	37	37	3	Long	0	37	37	2	Integer	True	False
+R	q0039	0	37	37	3	Long	0	37	37	5	Double	True	False
+R	q0040	0	116	116	3	Long	0		0	0	Empty	False	False
+R	q0041	0	116	116	3	Long	0	116	116	2	Integer	True	False
+R	q0042	0	116	116	3	Long	0	116	116	5	Double	True	False
+R	q0043	0	1	1	2	Integer	0		0	0	Empty	False	False
+R	q0044	0	1	1	2	Integer	0	1	1	5	Double	True	False
+R	q0045	0	97	97	5	Double	0		0	0	Empty	False	False
+R	q0046	0	97	97	5	Double	0	97	97	2	Integer	True	False
+R	q0047	0	97	97	5	Double	0	97	97	5	Double	True	True
+R	q0048	0	114	114	3	Long	0		0	0	Empty	False	False
+R	q0049	0	114	114	3	Long	0	114	114	2	Integer	True	False
+R	q0050	0	114	114	3	Long	0	114	114	5	Double	True	False
+R	q0051	0	52	52	3	Long	0		0	0	Empty	False	False
+R	q0052	0	52	52	3	Long	0	52	52	2	Integer	True	False
+R	q0053	0	52	52	3	Long	0	52	52	5	Double	True	False
+R	q0054	0	99	99	5	Double	0		0	0	Empty	False	False
+R	q0055	0	99	99	5	Double	0	99	99	5	Double	False	True
+R	q0056	0	46	46	3	Long	0		0	0	Empty	False	False
+R	q0057	0	46	46	3	Long	0	46	46	2	Integer	True	False
+R	q0058	0	46	46	3	Long	0	46	46	5	Double	True	False
+R	q0059	0	32	32	5	Double	0		0	0	Empty	False	False
+R	q0060	0	32	32	5	Double	0	32	32	5	Double	False	True
+R	q0061	0	116	116	5	Double	0		0	0	Empty	False	False
+R	q0062	0	116	116	5	Double	0	116	116	2	Integer	True	False
+R	q0063	0	116	116	5	Double	0	116	116	5	Double	True	True
+R	q0064	0	101	101	3	Long	0		0	0	Empty	False	False
+R	q0065	0	101	101	3	Long	0	101	101	2	Integer	True	False
+R	q0066	0	101	101	3	Long	0	101	101	5	Double	True	False
+R	q0067	0	32	32	5	Double	0		0	0	Empty	False	False
+R	q0068	0	32	32	5	Double	0	32	32	2	Integer	True	False
+R	q0069	0	32	32	5	Double	0	32	32	5	Double	True	True
+R	q0070	0	41	41	3	Long	0		0	0	Empty	False	False
+R	q0071	0	41	41	3	Long	0	41	41	2	Integer	True	False
+R	q0072	0	41	41	3	Long	0	41	41	5	Double	True	False
+R	q0073	0	116	116	3	Long	0		0	0	Empty	False	False
+R	q0074	0	116	116	3	Long	0	116	116	2	Integer	True	False
+R	q0075	0	116	116	3	Long	0	116	116	5	Double	True	False
+R	q0076	0	77	77	3	Long	0		0	0	Empty	False	False
+R	q0077	0	77	77	3	Long	0	77	77	2	Integer	True	False
+R	q0078	0	77	77	3	Long	0	77	77	5	Double	True	False
+R	q0079	0	32	32	3	Long	0		0	0	Empty	False	False
+R	q0080	0	32	32	3	Long	0	32	32	2	Integer	True	False
+R	q0081	0	32	32	3	Long	0	32	32	5	Double	True	False
+R	q0082	0	101	101	5	Double	0		0	0	Empty	False	False
+R	q0083	0	101	101	5	Double	0	101	101	2	Integer	True	False
+R	q0084	0	101	101	5	Double	0	101	101	5	Double	True	True
+R	q0085	0	112	112	3	Long	0		0	0	Empty	False	False
+R	q0086	0	112	112	3	Long	0	112	112	2	Integer	True	False
+R	q0087	0	112	112	3	Long	0	112	112	5	Double	True	False
+R	q0088	0	50	50	3	Long	0		0	0	Empty	False	False
+R	q0089	0	50	50	3	Long	0	50	50	2	Integer	True	False
+R	q0090	0	50	50	3	Long	0	50	50	5	Double	True	False

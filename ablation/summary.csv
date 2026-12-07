@@ -1,0 +1,11 @@
+stratum,key,pairs,valid_match,false_match,missed_match,correct_rejection
+step,region,15,0,7,0,8
+step,span_phase,15,0,6,0,9
+step,state_phase,15,0,6,0,9
+step,file_region,15,0,3,0,12
+step,file_region_state_phase,15,0,0,0,15
+initial,region,15,3,4,0,8
+initial,span_phase,15,3,12,0,0
+initial,state_phase,15,3,12,0,0
+initial,file_region,15,3,0,0,12
+initial,file_region_state_phase,15,3,0,0,12

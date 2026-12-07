@@ -1,0 +1,208 @@
+site_id,scope,reference_status,reference_value,reference_type,legacy_status,legacy_value,legacy_type,reason
+087981426061:5688-5690,closed,ok,30,Integer,ok,30,Integer,
+087981426061:5706-5707,closed,ok,0,Integer,ok,0,Integer,
+087981426061:5832-5844,initial_waited_zero,ok,0.5,Double,refused,,,ref: waited bound to initial Integer 0; legacy: outside legacy allowlisted grammar
+0aa3fda55678:5663-5665,closed,ok,30,Integer,ok,30,Integer,
+0aa3fda55678:5681-5682,closed,ok,0,Integer,ok,0,Integer,
+0aa3fda55678:5807-5819,initial_waited_zero,ok,0.5,Double,refused,,,ref: waited bound to initial Integer 0; legacy: outside legacy allowlisted grammar
+687ec4159b78:4462-4472,closed,ok,1073741824,Long,ok,1073741824,Long,
+88af5d862489:5663-5665,closed,ok,30,Integer,ok,30,Integer,
+88af5d862489:5681-5682,closed,ok,0,Integer,ok,0,Integer,
+88af5d862489:5807-5819,initial_waited_zero,ok,0.5,Double,refused,,,ref: waited bound to initial Integer 0; legacy: outside legacy allowlisted grammar
+aef0ff60a06a:4462-4472,closed,ok,1073741824,Long,ok,1073741824,Long,
+bc6932a04790:712-713,closed,ok,0,Integer,ok,0,Integer,
+s-0187e53c405f7915944d46c84f17d88c,closed,ok,101.0,Double,refused,,,"legacy: admit guard: unsupported expression near '/CLng(""&H419'"
+s-040ec763fc0808ddc5472a8faea90fa0,closed,ok,34,Long,refused,,,ref: hex in 0x8000..0xFFFF read positive by declared modeled convention; legacy: admit guard: unsupported hexadecimal sign extension
+s-0410fe1687d482b6b0cb70fd174d9716,closed,ok,32.0,Double,refused,,,"legacy: admit guard: unsupported expression near '/CLng(""&H116'"
+s-0486ebe3e5da15e1d91f1e22cdd60dfa,closed,ok,37,Long,ok,37,Long,
+s-04ac8dee3fcce5a1e58214a25f290754,closed,ok,116,Long,refused,,,ref: hex in 0x8000..0xFFFF read positive by declared modeled convention; legacy: admit guard: unsupported hexadecimal sign extension
+s-04aeaba249930facb51c8eb7e992fe82,closed,ok,1,Integer,ok,1,Integer,
+s-05007a8c92d7030eb0f3390097656f98,closed,ok,97.0,Double,refused,,,"legacy: admit guard: unsupported expression near '/CLng(""&H2f9'"
+s-052b09f804b968bd9b983b9900154292,closed,ok,114,Long,ok,114,Long,
+s-08915f6250c53e708bdc507be63f497c,closed,ok,52,Long,refused,,,ref: hex in 0x8000..0xFFFF read positive by declared modeled convention; legacy: admit guard: unsupported hexadecimal sign extension
+s-0c592425e675941f1f2b706917698761,closed,ok,99.0,Double,refused,,,"legacy: admit guard: unsupported expression near '/CLng(""&H37a'"
+s-0e6bd10f0dd569d2c66efc9c0ea7015a,closed,ok,46,Long,refused,,,ref: hex in 0x8000..0xFFFF read positive by declared modeled convention; legacy: admit guard: unsupported hexadecimal sign extension
+s-0ea89a3929bcf360969e47b6aeb6a75c,closed,ok,32.0,Double,refused,,,"legacy: admit guard: unsupported expression near '/CLng(""&H342'"
+s-10ed91e1245ec5a9f754ca70a15d14c2,closed,ok,116.0,Double,refused,,,"ref: hex in 0x8000..0xFFFF read positive by declared modeled convention; legacy: admit guard: unsupported expression near '/CLng(""&Ha7b'"
+s-118a580381bd3dc94ed7aaf8d3c83ec7,closed,ok,101,Long,ok,101,Long,
+s-12450bafece76705c9b875b412bd37d0,closed,ok,32.0,Double,refused,,,"ref: hex in 0x8000..0xFFFF read positive by declared modeled convention; legacy: admit guard: unsupported expression near '/CLng(""&Ha29'"
+s-12d3d2caebe3d1be0dfc7b0f429e4b4f,closed,ok,41,Long,ok,41,Long,
+s-141bcc1efae008c5d36e3f7c40833624,closed,ok,116,Long,ok,116,Long,
+s-16ca6400e2abf70ddbb1118c8eaaf476,closed,ok,77,Long,refused,,,ref: hex in 0x8000..0xFFFF read positive by declared modeled convention; legacy: admit guard: unsupported hexadecimal sign extension
+s-186d4d30af65ff7753a0732e2055bedf,closed,ok,32,Long,ok,32,Long,
+s-187dc5abc2808fcfb68997e26fcb5880,closed,ok,101.0,Double,refused,,,"legacy: admit guard: unsupported expression near '/CLng(""&H101'"
+s-1a97086d1a2c43004c310f5ea7ceb181,closed,ok,112,Long,refused,,,ref: hex in 0x8000..0xFFFF read positive by declared modeled convention; legacy: admit guard: unsupported hexadecimal sign extension
+s-1bedfd0eb4229eb3c426a5e70e2f58e8,closed,ok,50,Long,ok,50,Long,
+s-1d18e3f007fae4b506592889e2b531a3,closed,ok,108,Long,refused,,,ref: hex in 0x8000..0xFFFF read positive by declared modeled convention; legacy: admit guard: unsupported hexadecimal sign extension
+s-1e025ff7593256dcf24cc1127a44e680,closed,ok,109.0,Double,refused,,,"ref: hex in 0x8000..0xFFFF read positive by declared modeled convention; legacy: admit guard: unsupported expression near '/CLng(""&Hccf'"
+s-1f96746f91930c51c44b44c773584d4c,closed,ok,100,Long,ok,100,Long,
+s-2363115f618637779ad40508b4cf3d90,closed,ok,107,Long,ok,107,Long,
+s-24fa9d7d28e998d611d9aa048942c7a4,closed,ok,46,Long,ok,46,Long,
+s-2536e5bb6fd327f0758a71293b997168,closed,ok,100,Long,refused,,,ref: hex in 0x8000..0xFFFF read positive by declared modeled convention; legacy: admit guard: unsupported hexadecimal sign extension
+s-26c1b7e476a0c7435a1509c0de0af83b,closed,ok,32.0,Double,refused,,,"legacy: admit guard: unsupported expression near '/CLng(""&H6fa'"
+s-2a66817eea3eb348a5030bf4c6a75bb3,closed,ok,116.0,Double,refused,,,"legacy: admit guard: unsupported expression near '/CLng(""&H290'"
+s-2aa0d32cf94797e577845ee6b6ddc373,closed,ok,97,Long,ok,97,Long,
+s-2b2eaa7bcc333d0262db1a68db7d500d,closed,ok,97.0,Double,refused,,,"ref: hex in 0x8000..0xFFFF read positive by declared modeled convention; legacy: admit guard: unsupported expression near '/CLng(""&He6a'"
+s-2c0e0b85e55f3ad27f2347751548d9f8,closed,ok,99.0,Double,refused,,,"ref: hex in 0x8000..0xFFFF read positive by declared modeled convention; legacy: admit guard: unsupported expression near '/CLng(""&Hf58'"
+s-2d9e7e95963440aae0dcae71345ebc6e,closed,ok,121,Long,ok,121,Long,
+s-2e9bad3006d7e667140f910b8b44fafb,closed,ok,105.0,Double,refused,,,"legacy: admit guard: unsupported expression near '/CLng(""&H117'"
+s-30da04dcf81bb3b89a23c74304e9139e,closed,ok,32,Long,refused,,,ref: hex in 0x8000..0xFFFF read positive by declared modeled convention; legacy: admit guard: unsupported hexadecimal sign extension
+s-329957d5a2aeafc7e30d9a10074e500a,closed,ok,61,Long,refused,,,ref: hex in 0x8000..0xFFFF read positive by declared modeled convention; legacy: admit guard: unsupported hexadecimal sign extension
+s-3614ed0eb4bde81d5aff8d02b9c89cff,closed,ok,52,Long,refused,,,ref: hex in 0x8000..0xFFFF read positive by declared modeled convention; legacy: admit guard: unsupported hexadecimal sign extension
+s-362cce01fdb10a5b99f254df61d85d74,closed,ok,37.0,Double,refused,,,"legacy: admit guard: unsupported expression near '/CLng(""&H528'"
+s-3a0816c3e4ab8c18086e23ac352c5bcf,closed,ok,1,Integer,ok,1,Integer,
+s-3a14939ac63fe451e97c63f05662e3c4,closed,ok,109,Long,ok,109,Long,
+s-3bfe9642bbc1660f31e4c6454f344168,closed,ok,98.0,Double,refused,,,"legacy: admit guard: unsupported expression near '/CLng(""&H70f'"
+s-3c3e465048b3e812488aad5a910a6e2e,closed,ok,51,Long,ok,51,Long,
+s-3c729f6d40a28649cb4887b4a598a1fc,closed,ok,112,Long,ok,112,Long,
+s-3df2f1f79f90d3529b5c33467c42c545,closed,ok,100.0,Double,refused,,,"ref: hex in 0x8000..0xFFFF read positive by declared modeled convention; legacy: admit guard: unsupported expression near '/CLng(""&Hf6c'"
+s-3efac3ecfbb081aedeb0e40c1c72fead,closed,ok,32,Long,refused,,,ref: hex in 0x8000..0xFFFF read positive by declared modeled convention; legacy: admit guard: unsupported hexadecimal sign extension
+s-3f0643992a3333eb43c72007f586f6fc,closed,ok,32.0,Double,refused,,,"legacy: admit guard: unsupported expression near '/CLng(""&H11b'"
+s-420c757a40d2b26db7d92c9e82688496,closed,ok,34,Integer,ok,34,Integer,
+s-447073c2929ab30783f02049754b3be8,closed,ok,52,Long,ok,52,Long,
+s-455f1e2c90842292540981a1424e6a1c,closed,ok,106.0,Double,refused,,,"legacy: admit guard: unsupported expression near '/CLng(""&H16f'"
+s-472fc4549ac07e0f352451af974c85c4,closed,ok,92,Long,refused,,,ref: hex in 0x8000..0xFFFF read positive by declared modeled convention; legacy: admit guard: unsupported hexadecimal sign extension
+s-4739cdd582dedf6d5bd1301d28600a1b,closed,ok,34.0,Double,refused,,,"legacy: admit guard: unsupported expression near '/CLng(""&H111'"
+s-478b7f4e2dddc4f8a5313d6157336544,closed,ok,99,Long,ok,99,Long,
+s-491511c14107567e3ddd44adc763580b,closed,ok,37,Long,ok,37,Long,
+s-4a454588982731afbe2b95d6a83deb7c,closed,ok,37,Long,ok,37,Long,
+s-4a5bfda086df1b0dea31e29d93d6a58c,closed,ok,32,Long,refused,,,ref: hex in 0x8000..0xFFFF read positive by declared modeled convention; legacy: admit guard: unsupported hexadecimal sign extension
+s-4af23f2b0810daca318ec97131182b7a,closed,ok,92,Long,ok,92,Long,
+s-4d9c3c1e62e455e34f5fb353d6597bf6,closed,ok,112,Long,ok,112,Long,
+s-4e573235cfcf03a24bd232403fdff282,closed,ok,105,Long,ok,105,Long,
+s-52e3f61bc3678da7c009c84aeeef712f,closed,ok,116,Long,refused,,,ref: hex in 0x8000..0xFFFF read positive by declared modeled convention; legacy: admit guard: unsupported hexadecimal sign extension
+s-535dbaf7c26c38ee09c172f181c2577d,closed,ok,32,Long,ok,32,Long,
+s-54dd6209cf42f97a4d64768e6203c458,closed,ok,32,Long,refused,,,ref: hex in 0x8000..0xFFFF read positive by declared modeled convention; legacy: admit guard: unsupported hexadecimal sign extension
+s-59286606da6fc5db46cc651df63a1eb5,closed,ok,97.0,Double,refused,,,"ref: hex in 0x8000..0xFFFF read positive by declared modeled convention; legacy: admit guard: unsupported expression near '/CLng(""&H835'"
+s-59eb2019fc5e7bf172c085fcc94eeba3,closed,ok,121,Long,ok,121,Long,
+s-5a51fa559c8e11ef3eb6d2275fb695ea,closed,ok,108.0,Double,refused,,,"ref: hex in 0x8000..0xFFFF read positive by declared modeled convention; legacy: admit guard: unsupported expression near '/CLng(""&H830'"
+s-5d1ca764921ef4d08f561694efa54492,closed,ok,108,Long,ok,108,Long,
+s-5d8a1b49acccb79fbd5970b8faff4c29,closed,ok,37,Long,refused,,,ref: hex in 0x8000..0xFFFF read positive by declared modeled convention; legacy: admit guard: unsupported hexadecimal sign extension
+s-5ec02b9fa16241ef6f4b42a7fecf94eb,closed,ok,46.0,Double,refused,,,"legacy: admit guard: unsupported expression near '/CLng(""&H1ac'"
+s-60df7e19e299d2dba08af09808e347e1,closed,ok,112,Long,ok,112,Long,
+s-60e1b2c9dbec4cb2ea22590b3ef76aae,closed,ok,32,Long,ok,32,Long,
+s-62647acc0317762e02741f9d8831c897,closed,ok,101,Long,ok,101,Long,
+s-63035930714ae5c57d97c64ad54e69e9,closed,ok,79,Long,ok,79,Long,
+s-63c74a7fbab53e17bac483cc937efc95,closed,ok,98,Long,ok,98,Long,
+s-65faa919ef5c95fc939e3d70f796d7d0,closed,ok,37.0,Double,refused,,,"legacy: admit guard: unsupported expression near '/CLng(""&H71d'"
+s-69e448297b0642ec8e62e7ce11a62326,closed,ok,46,Long,ok,46,Long,
+s-6a4228e12238bc0ba4d9d0d7e2fe35c4,closed,ok,104,Long,ok,104,Long,
+s-6a5d85fddb44cb9c2a9e4d851439cda0,closed,ok,101.0,Double,refused,,,"ref: hex in 0x8000..0xFFFF read positive by declared modeled convention; legacy: admit guard: unsupported expression near '/CLng(""&Hca6'"
+s-6b1986eeef7fd14a7c1f56816f245788,closed,ok,108,Long,ok,108,Long,
+s-6b40de19458a7fa6717060d29fb0b931,closed,ok,112.0,Double,refused,,,"legacy: admit guard: unsupported expression near '/CLng(""&H62d'"
+s-6b643cbd8f7b72f11b4a03cbd6770f78,closed,ok,98,Long,ok,98,Long,
+s-6c7f8ea2187bf9c830b03349105c3206,closed,ok,97,Long,ok,97,Long,
+s-6d5582d933652e1d4e135ff7192d526f,closed,ok,37,Long,ok,37,Long,
+s-71de22f268e3eaa619f29f6bd8867602,closed,ok,97,Long,refused,,,ref: hex in 0x8000..0xFFFF read positive by declared modeled convention; legacy: admit guard: unsupported hexadecimal sign extension
+s-7459a065ff1cab80f154f310e9ed4645,closed,ok,83,Long,ok,83,Long,
+s-75029fc7f62816cfc6a62ce2819acfc0,closed,ok,71,Long,ok,71,Long,
+s-75ced74e28eb47bf21f92320d8769657,closed,ok,5,Integer,ok,5,Integer,
+s-76169c7a40f0b7ccf9d3ac6f3ee0b26c,closed,ok,114,Long,refused,,,ref: hex in 0x8000..0xFFFF read positive by declared modeled convention; legacy: admit guard: unsupported hexadecimal sign extension
+s-762d13b7300098776f397c779959bead,closed,ok,101,Long,ok,101,Long,
+s-78915bd2c66ac2b5da5d93ee5fd0b2ff,closed,ok,71,Long,ok,71,Long,
+s-78e76ff7366e61d087f846dddaa5c24b,closed,ok,100,Long,ok,100,Long,
+s-7904113258a45edf58550b56ed0df87e,closed,ok,46.0,Double,refused,,,"legacy: admit guard: unsupported expression near '/CLng(""&H140'"
+s-7bddd71d3c4d4a1867e6770168ec6fcc,closed,ok,49,Long,refused,,,ref: hex in 0x8000..0xFFFF read positive by declared modeled convention; legacy: admit guard: unsupported hexadecimal sign extension
+s-7c580436977245dd62b54d9f14535a69,closed,ok,112.0,Double,refused,,,"ref: hex in 0x8000..0xFFFF read positive by declared modeled convention; legacy: admit guard: unsupported expression near '/CLng(""&Hd1e'"
+s-7f85c727e38564b29e0db5e00fede7b2,closed,ok,40,Long,refused,,,ref: hex in 0x8000..0xFFFF read positive by declared modeled convention; legacy: admit guard: unsupported hexadecimal sign extension
+s-82001f9854d9cd68153371682c4d6c79,closed,ok,116.0,Double,refused,,,"legacy: admit guard: unsupported expression near '/CLng(""&Hb44'"
+s-8260ee04434f2d49746b93c0ee69f1a7,closed,ok,112,Long,ok,112,Long,
+s-8315de168b8f85e141b4ebfedd27c714,closed,ok,77,Long,refused,,,ref: hex in 0x8000..0xFFFF read positive by declared modeled convention; legacy: admit guard: unsupported hexadecimal sign extension
+s-8350a0c716e572081acd667e185ec7b9,closed,ok,117.0,Double,refused,,,"ref: hex in 0x8000..0xFFFF read positive by declared modeled convention; legacy: admit guard: unsupported expression near '/CLng(""&Hffa'"
+s-8377e92818c3177606911e2b4f4b7980,closed,ok,121,Long,ok,121,Long,
+s-84a53907b6d5044f224ea3777b23ca2f,closed,ok,114,Long,ok,114,Long,
+s-8505cfe1a7e6a213b0feb4cd3bce1716,closed,ok,87,Long,ok,87,Long,
+s-857ae0aa80134396d1435ba3c16f67b6,closed,ok,106,Long,ok,106,Long,
+s-872ee26874330bc5d82b35eb06dad98e,closed,ok,84.0,Double,refused,,,"legacy: admit guard: unsupported expression near '/CLng(""&H14e'"
+s-881e89560e6df93b1c3ddd9aaf2fc3fd,closed,ok,32,Long,ok,32,Long,
+s-8a953659ac0be39034e4d225916d2e33,closed,ok,111,Long,ok,111,Long,
+s-8b0204eab40ad53f069078c7f149e0ce,closed,ok,97,Long,ok,97,Long,
+s-8b57fbd02d8380c5de2356be8c6b6e7a,closed,ok,87,Long,refused,,,ref: hex in 0x8000..0xFFFF read positive by declared modeled convention; legacy: admit guard: unsupported hexadecimal sign extension
+s-8b7e62df495c447e9024207e55bf4216,closed,ok,97,Long,ok,97,Long,
+s-8ecbc6fe872117747760aa35efc9e4d1,closed,ok,97,Long,ok,97,Long,
+s-8f162e480eab16bca2e914176d0dc20f,closed,ok,104,Long,refused,,,ref: hex in 0x8000..0xFFFF read positive by declared modeled convention; legacy: admit guard: unsupported hexadecimal sign extension
+s-8f283846b623bd0c8f1eae8426d4f1d7,closed,ok,112,Long,ok,112,Long,
+s-8fd9dced5a0519ad8f0cc3a9120ea5cb,closed,ok,108,Long,refused,,,ref: hex in 0x8000..0xFFFF read positive by declared modeled convention; legacy: admit guard: unsupported hexadecimal sign extension
+s-902e113d5a14262aca5c691aeca8ab33,closed,ok,114,Long,ok,114,Long,
+s-90717f1fdbdcd9447ab477c7ddb73d0f,closed,ok,73,Long,refused,,,ref: hex in 0x8000..0xFFFF read positive by declared modeled convention; legacy: admit guard: unsupported hexadecimal sign extension
+s-91f46b205cddd9a22326162f42eb1a38,closed,ok,112.0,Double,refused,,,"legacy: admit guard: unsupported expression near '/CLng(""&H134'"
+s-925275e5d371358cf7efd91fe1507a9b,closed,ok,109,Long,ok,109,Long,
+s-92e1fe180acdd99d01c5736799c9f353,closed,ok,92,Long,ok,92,Long,
+s-93934a3d76096d9181fcf0fee2f33513,closed,ok,52,Long,ok,52,Long,
+s-93e91817bf52fd9ed5a07b7a1eb21b70,closed,ok,111.0,Double,refused,,,"legacy: admit guard: unsupported expression near '/CLng(""&H18e'"
+s-942d5a8c840acc187fff13dda0e457d2,closed,ok,110.0,Double,refused,,,"legacy: admit guard: unsupported expression near '/CLng(""&H1aa'"
+s-94c5c29237549cb4c955ab33b3de46ca,closed,ok,51,Long,refused,,,ref: hex in 0x8000..0xFFFF read positive by declared modeled convention; legacy: admit guard: unsupported hexadecimal sign extension
+s-95db3d5a0a617bf6b54b2d04c7ce1e4c,closed,ok,73.0,Double,refused,,,"ref: hex in 0x8000..0xFFFF read positive by declared modeled convention; legacy: admit guard: unsupported expression near '/CLng(""&Hf32'"
+s-96798379efceab0299b41b31d2b9542a,closed,ok,5,Integer,ok,5,Integer,
+s-96bdb6b142c280bce6cd7fadbf9da22f,closed,ok,32.0,Double,refused,,,"legacy: admit guard: unsupported expression near '/CLng(""&H10a'"
+s-975f537a5ea26ea3df9714010bb96100,closed,ok,101,Long,ok,101,Long,
+s-9a08670572160aa7a421129e5b17ebc9,closed,ok,83.0,Double,refused,,,"ref: hex in 0x8000..0xFFFF read positive by declared modeled convention; legacy: admit guard: unsupported expression near '/CLng(""&Hbec'"
+s-9b21cfbafff2dda9acbced712b5b5314,closed,ok,97.0,Double,refused,,,"ref: hex in 0x8000..0xFFFF read positive by declared modeled convention; legacy: admit guard: unsupported expression near '/CLng(""&H935'"
+s-9b4dd0c31841ca3739b480b7b5172d4d,closed,ok,100,Long,ok,100,Long,
+s-9b96cc55ea9d93ee946e9637d9fd2cfa,closed,ok,38,Long,refused,,,ref: hex in 0x8000..0xFFFF read positive by declared modeled convention; legacy: admit guard: unsupported hexadecimal sign extension
+s-9c8d7c34aa863e12b8c7149191918b37,closed,ok,46,Long,ok,46,Long,
+s-9eeee60c3563092210dded11cb552ebf,closed,ok,32,Long,ok,32,Long,
+s-9f7f45bf851662897613b2deae14868f,closed,ok,92.0,Double,refused,,,"ref: hex in 0x8000..0xFFFF read positive by declared modeled convention; legacy: admit guard: unsupported expression near '/CLng(""&H8c0'"
+s-a0b201b885ebe8015cee89ab5ad5e22a,closed,ok,51.0,Double,refused,,,"ref: hex in 0x8000..0xFFFF read positive by declared modeled convention; legacy: admit guard: unsupported expression near '/CLng(""&H9ab'"
+s-a249fd49107855ab80c4fcd3bf0ee3ae,closed,ok,50,Long,ok,50,Long,
+s-a27fc42757d047a0c775665ca7b416f2,closed,ok,101,Long,refused,,,ref: hex in 0x8000..0xFFFF read positive by declared modeled convention; legacy: admit guard: unsupported hexadecimal sign extension
+s-a47bd54487f5de7abbf28e43e2d9ce68,closed,ok,112.0,Double,refused,,,"ref: hex in 0x8000..0xFFFF read positive by declared modeled convention; legacy: admit guard: unsupported expression near '/CLng(""&Hcf3'"
+s-a801726dd853fe1ee9a2ac144e6b15ab,closed,ok,46,Long,ok,46,Long,
+s-a8f6ae6297abbba70a5adb8bbe8cddeb,closed,ok,1,Integer,ok,1,Integer,
+s-aaefbf0f047710973b34eca6ce0849b4,closed,ok,120,Long,ok,120,Long,
+s-ab1694878c1fa3ddeea449435c358971,closed,ok,50,Long,ok,50,Long,
+s-ab3fc900482c19ff3e75c6f5a0843b4a,closed,ok,112,Long,ok,112,Long,
+s-acdc42990538840254dec801e2417811,closed,ok,111,Long,ok,111,Long,
+s-ad2ac9905c01fc562d6422f6663176bb,closed,ok,97,Long,ok,97,Long,
+s-afb414265cdf8021266f96bec53f0b45,closed,ok,32,Long,ok,32,Long,
+s-afb5a3b3412ecf412934c3c2d61b72ab,closed,ok,120,Long,refused,,,ref: hex in 0x8000..0xFFFF read positive by declared modeled convention; legacy: admit guard: unsupported hexadecimal sign extension
+s-afe320d88a13958dc90e6b8794a0ad80,closed,ok,38.0,Double,refused,,,"ref: hex in 0x8000..0xFFFF read positive by declared modeled convention; legacy: admit guard: unsupported expression near '/CLng(""&H91e'"
+s-b182338fbcf9c01d6bc62d933fc067b8,closed,ok,99,Long,refused,,,ref: hex in 0x8000..0xFFFF read positive by declared modeled convention; legacy: admit guard: unsupported hexadecimal sign extension
+s-b29ef0e3807daafef2bfbf42b63c84ae,closed,ok,112,Long,ok,112,Long,
+s-b2ea1b3a9665060cc78ff69c299bfe34,closed,ok,82,Long,refused,,,ref: hex in 0x8000..0xFFFF read positive by declared modeled convention; legacy: admit guard: unsupported hexadecimal sign extension
+s-b35d0a47b146350ff8953807e141313e,closed,ok,71,Long,ok,71,Long,
+s-b3ae0ac17f74daec627091f187c0903f,closed,ok,49,Long,ok,49,Long,
+s-b5ccb6cf3c9c02f1c8cbb597d9dfef4e,closed,ok,49.0,Double,refused,,,"ref: hex in 0x8000..0xFFFF read positive by declared modeled convention; legacy: admit guard: unsupported expression near '/CLng(""&Hc3e'"
+s-b88ace5b65fc6b97f204cf1de43e0cff,closed,ok,97,Long,ok,97,Long,
+s-bb866469b7a136348dbe03aeac8f42de,closed,ok,77,Long,ok,77,Long,
+s-bbf12c5946c9e1dd6782bfe007c706eb,closed,ok,101.0,Double,refused,,,"legacy: admit guard: unsupported expression near '/CLng(""&H4e9'"
+s-bceaf782165d192a7cde46c133add229,closed,ok,97,Long,ok,97,Long,
+s-be56eb37d0770f1d8e2f8fac503dcaec,closed,ok,101,Long,refused,,,ref: hex in 0x8000..0xFFFF read positive by declared modeled convention; legacy: admit guard: unsupported hexadecimal sign extension
+s-be5f53c505a0ad588262364bbb1226cd,closed,ok,116,Long,ok,116,Long,
+s-c03ab70155f370da2402d1712752558b,closed,ok,49,Long,ok,49,Long,
+s-c10916102b459e312053555f83e51115,closed,ok,112,Long,ok,112,Long,
+s-c270a150b24d57a0db668972057aab9a,closed,ok,52.0,Double,refused,,,"legacy: admit guard: unsupported expression near '/CLng(""&H356'"
+s-c457377c36a272ea30c7a33d57d932cf,closed,ok,37,Long,ok,37,Long,
+s-c4cb595b797f4331f26aa2c783c0aa5c,closed,ok,116,Long,refused,,,ref: hex in 0x8000..0xFFFF read positive by declared modeled convention; legacy: admit guard: unsupported hexadecimal sign extension
+s-c591d2dc44efd4a5e2657a5d54d089ae,closed,ok,112,Long,refused,,,ref: hex in 0x8000..0xFFFF read positive by declared modeled convention; legacy: admit guard: unsupported hexadecimal sign extension
+s-c6e8cc28832d5147d75d75aa43ddebb1,closed,ok,106,Long,refused,,,ref: hex in 0x8000..0xFFFF read positive by declared modeled convention; legacy: admit guard: unsupported hexadecimal sign extension
+s-c7252e5849d94b038f13e41a3efcceb2,closed,ok,108.0,Double,refused,,,"ref: hex in 0x8000..0xFFFF read positive by declared modeled convention; legacy: admit guard: unsupported expression near '/CLng(""&H876'"
+s-c7c8ec896f466f4e785c05743efd71a4,closed,ok,101,Long,refused,,,ref: hex in 0x8000..0xFFFF read positive by declared modeled convention; legacy: admit guard: unsupported hexadecimal sign extension
+s-ca99a66af680c29fc5389d87f16aadb1,closed,ok,10,Long,refused,,,ref: hex in 0x8000..0xFFFF read positive by declared modeled convention; legacy: admit guard: unsupported hexadecimal sign extension
+s-cbd387e6d3db0be26ec4847b9ca30818,closed,ok,83,Long,ok,83,Long,
+s-ccb5523a8773fcdbcf0778627456a400,closed,ok,46,Long,ok,46,Long,
+s-cd091df6d7111384e489812d85ea8f58,closed,ok,99,Long,ok,99,Long,
+s-cf1494b3ddb7d29834afcafd745384d6,closed,ok,38.0,Double,refused,,,"legacy: admit guard: unsupported expression near '/CLng(""&H105'"
+s-d04ead7571a4ce25b37405655a450884,closed,ok,34,Long,refused,,,ref: hex in 0x8000..0xFFFF read positive by declared modeled convention; legacy: admit guard: unsupported hexadecimal sign extension
+s-d0aa2078261357eb52dfdceb75873ccf,closed,ok,32,Long,ok,32,Long,
+s-d2388b8d85d66d2ee93db43e7b0e8bb7,closed,ok,101,Long,ok,101,Long,
+s-d56bcc4a618d9a9de559662a192c50d9,closed,ok,83,Long,ok,83,Long,
+s-d80e34a2232209b419b320edaf5a8b77,closed,ok,99,Long,ok,99,Long,
+s-da00657777384d53269a2d1ee414592d,closed,ok,52,Long,ok,52,Long,
+s-dd369cff3ab55ea9f4c70d88aa091113,closed,ok,73.0,Double,refused,,,"legacy: admit guard: unsupported expression near '/CLng(""&H103'"
+s-df206b0078fba272eec3eda738290eda,closed,ok,111,Long,refused,,,ref: hex in 0x8000..0xFFFF read positive by declared modeled convention; legacy: admit guard: unsupported hexadecimal sign extension
+s-e5bc28de83e6568ff15bd3828cbc569f,closed,ok,99.0,Double,refused,,,"legacy: admit guard: unsupported expression near '/CLng(""&H7ad'"
+s-e5f8b22f62c6522e14a3f57e32a362f2,closed,ok,44.0,Double,refused,,,"legacy: admit guard: unsupported expression near '/CLng(""&H127'"
+s-e62daa406068345b3f7545ad50261ec8,closed,ok,47,Long,refused,,,ref: hex in 0x8000..0xFFFF read positive by declared modeled convention; legacy: admit guard: unsupported hexadecimal sign extension
+s-ec9ddecf25fb9f2100999407d2b44aab,closed,ok,34,Long,ok,34,Long,
+s-ee34d5277a162ee974ac86251c5cb361,closed,ok,116,Long,ok,116,Long,
+s-efd6300565acf352dd6127255a9678aa,closed,ok,104.0,Double,refused,,,"legacy: admit guard: unsupported expression near '/CLng(""&H2a0'"
+s-f2b7149ddbd89bf0005c59c16a695d7c,closed,ok,115,Long,ok,115,Long,
+s-f5535e7f6f82801e0c6b6fb63e2ecd07,closed,ok,101,Long,refused,,,ref: hex in 0x8000..0xFFFF read positive by declared modeled convention; legacy: admit guard: unsupported hexadecimal sign extension
+s-f6d9f9c59dc9163726e8553b962858b6,closed,ok,34,Integer,ok,34,Integer,
+s-f6e21fcc61fafa165eab8377b0fb5696,closed,ok,83.0,Double,refused,,,"legacy: admit guard: unsupported expression near '/CLng(""&H255'"
+s-f9234d23434bb9bb89f31d10865fca3f,closed,ok,117,Long,ok,117,Long,
+s-f98d6b4fd35b5fe6b7654aa2b7c9df33,closed,ok,49,Long,refused,,,ref: hex in 0x8000..0xFFFF read positive by declared modeled convention; legacy: admit guard: unsupported hexadecimal sign extension
+s-f9b1af54caa4dd3ce0927c889283bac4,closed,ok,67.0,Double,refused,,,"ref: hex in 0x8000..0xFFFF read positive by declared modeled convention; legacy: admit guard: unsupported expression near '/CLng(""&H953'"
+s-fb30bf96f9a953bf208b12e439d59049,closed,ok,112.0,Double,refused,,,"ref: hex in 0x8000..0xFFFF read positive by declared modeled convention; legacy: admit guard: unsupported expression near '/CLng(""&H91a'"
+s-fead37a5c050c26b1b597d1075c1ecab,closed,ok,109,Long,ok,109,Long,

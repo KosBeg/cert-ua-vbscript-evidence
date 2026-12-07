@@ -1,0 +1,22 @@
+{
+  "adapter": "VbSparkleSites",
+  "runtime": ".NET 8.0.34",
+  "os": "Manjaro Linux",
+  "vbsparkle_assembly": "vbSparkle, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+  "vbsparkle_informational_version": "1.0.0",
+  "vbsparkle_dll_sha256": "c81c3ef2e019027ce7f8f4e1c16e4b2cea68a315a61b515e45d82b85391e8da0",
+  "results": [
+    {
+      "key": "original-assignments",
+      "mode": "public",
+      "text_sent": "waited = 0\r\nwaited = waited + 0.5",
+      "text_sent_sha256": "0283f8467279ad91e28e5a5a02e13819ca2a4c0b46df4d3fcbdc74c0dfb4b461",
+      "output": null,
+      "stdout": "",
+      "stderr": "",
+      "exception_type": "System.FormatException",
+      "exception_message": "The input string '0.5' was not in a correct format.",
+      "syntax_errors": 0
+    }
+  ]
+}

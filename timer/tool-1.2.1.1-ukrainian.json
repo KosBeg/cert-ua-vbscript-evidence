@@ -1,0 +1,22 @@
+{
+  "adapter": "VbSparkleSites",
+  "runtime": ".NET 8.0.34",
+  "os": "Manjaro Linux",
+  "vbsparkle_assembly": "vbSparkle, Version=1.2.1.1, Culture=neutral, PublicKeyToken=null",
+  "vbsparkle_informational_version": "1.2.1.1+d342d4cc136286c4c81c389ff78b1361833bd601",
+  "vbsparkle_dll_sha256": "9a31446670cb62649e9bc46c19a0d900a543edc74de6182cc9a6bbfe70ae602b",
+  "results": [
+    {
+      "key": "unbound-update",
+      "mode": "public",
+      "text_sent": "waited = waited + 0.5",
+      "text_sent_sha256": "f6aedc09ab6ceb5d0f95e0d61253824298ab75841b97323f785808ab6cda5b4a",
+      "output": "waited = waited + 0.5",
+      "stdout": "",
+      "stderr": "",
+      "exception_type": null,
+      "exception_message": null,
+      "syntax_errors": 0
+    }
+  ]
+}

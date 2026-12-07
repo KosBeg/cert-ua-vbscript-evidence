@@ -1,0 +1,53 @@
+{
+  "native_environment": {
+    "engine": "VBScript 5.8.16384",
+    "host": "X:\\windows\\system32\\cscript.exe 5.812"
+  },
+  "native_probes": 598,
+  "source_positions": 207,
+  "matching_Wine_number_and_tag": 207,
+  "src_differences": [],
+  "tool_comparisons": {
+    "1.0.0/assign": {
+      "unchanged": 19,
+      "VALUE_EQUAL_SUBTYPE_CHANGED": 181,
+      "VALUE_DIFFERS": 7
+    },
+    "1.0.0/visitor": {
+      "unchanged": 19,
+      "VALUE_EQUAL_SUBTYPE_CHANGED": 181,
+      "VALUE_DIFFERS": 7
+    },
+    "1.2.1.1/assign": {
+      "VALUE_EQUAL_SUBTYPE_CHANGED": 150,
+      "refused": 3,
+      "VALUE_AND_SUBTYPE_PRESERVED": 47,
+      "VALUE_DIFFERS": 7
+    },
+    "1.2.1.1/visitor": {
+      "VALUE_EQUAL_SUBTYPE_CHANGED": 150,
+      "refused": 3,
+      "VALUE_AND_SUBTYPE_PRESERVED": 47,
+      "VALUE_DIFFERS": 7
+    },
+    "1.0.0/assign_bound": {
+      "VALUE_AND_SUBTYPE_PRESERVED": 3
+    },
+    "1.2.1.1/assign_bound": {
+      "VALUE_DIFFERS": 3
+    }
+  },
+  "tool_policy_disagreements": [],
+  "chr_distinct_pairs": 371,
+  "chr_native_outputs_equal": 371,
+  "additional_source_positions": {
+    "intermediate": {
+      "total": 188,
+      "same_as_Wine": 188
+    },
+    "figure": {
+      "total": 2,
+      "same_as_Wine": 2
+    }
+  }
+}
