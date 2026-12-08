@@ -1,0 +1,48 @@
+{
+  "source_selection": "two exact loop-control statements in two variants of one report; smallest full SHA256 supplies the measured location",
+  "sources": [
+    {
+      "report": "6282902",
+      "source_sha256": "2e38f3413f88b38ac5f958de12e6fec37dd53de3f8fb1644172e112346e5ede2",
+      "source_md5": "aef0ff60a06aee4ec0a883acf32cccd6",
+      "header": {
+        "text": "For i = 1 To 5",
+        "start": 6043,
+        "end": 6057,
+        "sha256": "087ec74a1f2a5f0f6e01ab3b58d09084d8a5619db0b3179f280a15422659bc4c"
+      },
+      "tail": {
+        "text": "Next",
+        "start": 7760,
+        "end": 7764,
+        "sha256": "1ff57a29d7c9d11bdf61c1b80f2b289b44c1ea844824d4b94a0d52b6ba5fc858"
+      }
+    },
+    {
+      "report": "6282902",
+      "source_sha256": "3c6c0ed1ff12b5489a6838b7a9d4ab84bb8e2b5f0b46fb093b39b0f030b5ef16",
+      "source_md5": "687ec4159b78f825fe10443989070516",
+      "header": {
+        "text": "For i = 1 To 5",
+        "start": 6043,
+        "end": 6057,
+        "sha256": "087ec74a1f2a5f0f6e01ab3b58d09084d8a5619db0b3179f280a15422659bc4c"
+      },
+      "tail": {
+        "text": "Next",
+        "start": 7760,
+        "end": 7764,
+        "sha256": "1ff57a29d7c9d11bdf61c1b80f2b289b44c1ea844824d4b94a0d52b6ba5fc858"
+      }
+    }
+  ],
+  "target_visits": [
+    2,
+    4,
+    5
+  ],
+  "conditions": [
+    "Run only both verified loop control statements plus observation code.",
+    "No original loop-body operations participate in this observation."
+  ]
+}

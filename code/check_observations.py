@@ -105,7 +105,7 @@ def read_timer(path):
 
 def export_sarif(claims, *, legacy_order=False):
     artifacts=sorted({c.point.file_sha256 for c in claims})
-    version = (Path(__file__).resolve().parents[1] / "VERSION").read_text().strip()
+    version = (Path(__file__).resolve().parents[1] / "SARIF_EXPORTER_VERSION").read_text().strip()
     doc={"version":"2.1.0",
          "$schema":"https://docs.oasis-open.org/sarif/sarif/v2.1.0/errata01/os/schemas/sarif-schema-2.1.0.json",
          "runs":[{"tool":{"driver":{"name":"Typed observation audit","version":version,

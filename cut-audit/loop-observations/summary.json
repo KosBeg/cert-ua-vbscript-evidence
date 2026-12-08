@@ -1,0 +1,72 @@
+{
+  "source_sha256": "2e38f3413f88b38ac5f958de12e6fec37dd53de3f8fb1644172e112346e5ede2",
+  "hypothesis_scope": "isolated loop control",
+  "engine_versions": {
+    "native": "5.8.16384",
+    "wine": "5.8.16978"
+  },
+  "observed_full": [
+    [
+      1,
+      1,
+      2
+    ],
+    [
+      2,
+      2,
+      2
+    ],
+    [
+      3,
+      3,
+      2
+    ],
+    [
+      4,
+      4,
+      2
+    ],
+    [
+      5,
+      5,
+      2
+    ]
+  ],
+  "observed_sparse": [
+    [
+      2,
+      2,
+      2
+    ],
+    [
+      4,
+      4,
+      2
+    ],
+    [
+      5,
+      5,
+      2
+    ]
+  ],
+  "comparison": {
+    "cross_flow_pairs": 15,
+    "ordered_mappings": 10,
+    "ordered_mappings_with_observed_type_and_value": 1,
+    "local_order_counts": {
+      "correct": 0,
+      "incorrect": 3,
+      "missed": 3
+    },
+    "local_order_and_value_counts": {
+      "correct": 0,
+      "incorrect": 0,
+      "missed": 3
+    },
+    "verified_full_ordinals": [
+      2,
+      4,
+      5
+    ]
+  }
+}

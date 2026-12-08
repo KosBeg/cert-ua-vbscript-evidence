@@ -1,0 +1,253 @@
+{
+  "version": "2.1.0",
+  "$schema": "https://docs.oasis-open.org/sarif/sarif/v2.1.0/errata01/os/schemas/sarif-schema-2.1.0.json",
+  "runs": [
+    {
+      "tool": {
+        "driver": {
+          "name": "Loop index observation",
+          "version": "2026.12.08.4",
+          "informationUri": "https://github.com/KosBeg/cert-ua-vbscript-evidence",
+          "rules": [
+            {
+              "id": "loop-index",
+              "shortDescription": {
+                "text": "Observed local loop index"
+              }
+            }
+          ]
+        }
+      },
+      "artifacts": [
+        {
+          "location": {
+            "uri": "urn:sha256:2e38f3413f88b38ac5f958de12e6fec37dd53de3f8fb1644172e112346e5ede2"
+          },
+          "hashes": {
+            "sha-256": "2e38f3413f88b38ac5f958de12e6fec37dd53de3f8fb1644172e112346e5ede2"
+          }
+        }
+      ],
+      "results": [
+        {
+          "ruleId": "loop-index",
+          "ruleIndex": 0,
+          "level": "note",
+          "kind": "informational",
+          "message": {
+            "text": "Full observation of the local loop index"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 0
+                },
+                "region": {
+                  "byteOffset": 6043,
+                  "byteLength": 14
+                }
+              }
+            }
+          ],
+          "codeFlows": [
+            {
+              "threadFlows": [
+                {
+                  "id": "full",
+                  "locations": [
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "index": 0
+                          },
+                          "region": {
+                            "byteOffset": 6043,
+                            "byteLength": 14
+                          }
+                        }
+                      },
+                      "executionOrder": 1,
+                      "state": {
+                        "i": {
+                          "text": "Integer 1"
+                        }
+                      }
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "index": 0
+                          },
+                          "region": {
+                            "byteOffset": 6043,
+                            "byteLength": 14
+                          }
+                        }
+                      },
+                      "executionOrder": 2,
+                      "state": {
+                        "i": {
+                          "text": "Integer 2"
+                        }
+                      }
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "index": 0
+                          },
+                          "region": {
+                            "byteOffset": 6043,
+                            "byteLength": 14
+                          }
+                        }
+                      },
+                      "executionOrder": 3,
+                      "state": {
+                        "i": {
+                          "text": "Integer 3"
+                        }
+                      }
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "index": 0
+                          },
+                          "region": {
+                            "byteOffset": 6043,
+                            "byteLength": 14
+                          }
+                        }
+                      },
+                      "executionOrder": 4,
+                      "state": {
+                        "i": {
+                          "text": "Integer 4"
+                        }
+                      }
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "index": 0
+                          },
+                          "region": {
+                            "byteOffset": 6043,
+                            "byteLength": 14
+                          }
+                        }
+                      },
+                      "executionOrder": 5,
+                      "state": {
+                        "i": {
+                          "text": "Integer 5"
+                        }
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "ruleId": "loop-index",
+          "ruleIndex": 0,
+          "level": "note",
+          "kind": "informational",
+          "message": {
+            "text": "Sparse observation of the local loop index"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 0
+                },
+                "region": {
+                  "byteOffset": 6043,
+                  "byteLength": 14
+                }
+              }
+            }
+          ],
+          "codeFlows": [
+            {
+              "threadFlows": [
+                {
+                  "id": "sparse",
+                  "locations": [
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "index": 0
+                          },
+                          "region": {
+                            "byteOffset": 6043,
+                            "byteLength": 14
+                          }
+                        }
+                      },
+                      "executionOrder": 1,
+                      "state": {
+                        "i": {
+                          "text": "Integer 2"
+                        }
+                      }
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "index": 0
+                          },
+                          "region": {
+                            "byteOffset": 6043,
+                            "byteLength": 14
+                          }
+                        }
+                      },
+                      "executionOrder": 2,
+                      "state": {
+                        "i": {
+                          "text": "Integer 4"
+                        }
+                      }
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "index": 0
+                          },
+                          "region": {
+                            "byteOffset": 6043,
+                            "byteLength": 14
+                          }
+                        }
+                      },
+                      "executionOrder": 3,
+                      "state": {
+                        "i": {
+                          "text": "Integer 5"
+                        }
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

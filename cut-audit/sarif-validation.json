@@ -75,6 +75,11 @@
       "document": "cut-audit/scope/calibrated-order.sarif",
       "exit": 0,
       "diagnostics": []
+    },
+    "loop index observations": {
+      "document": "cut-audit/loop-observations/loop-flows.sarif",
+      "exit": 0,
+      "diagnostics": []
     }
   }
 }

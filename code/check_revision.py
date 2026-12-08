@@ -52,7 +52,10 @@ def main():
         run("compare_control_literals.py","--mapping",root/"conditions/literal-probes.csv","--runner",root/"code",
             "--wine",root/"conditions/wine.stdout","--native",native/"controls.txt","--out",work/"controls.json")
         same(work/"controls.json",root/"conditions/observed.json")
-    print("Reproduced native comparisons, typed round trips, conditional exit proof, and SARIF audit.")
+        run("loop_observations.py", "--root", root, "--out", work/"loop")
+        for filename in ("summary.json", "loop-flows.sarif"):
+            same(work/"loop"/filename, root/"cut-audit/loop-observations"/filename)
+    print("Reproduced native comparisons, typed round trips, conditional exit proof, and both SARIF flow studies.")
 
 if __name__=="__main__":
     main()

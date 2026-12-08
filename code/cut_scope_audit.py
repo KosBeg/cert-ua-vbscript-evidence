@@ -91,7 +91,7 @@ def derive(root):
         return {'version': '2.1.0',
                 '$schema': 'https://docs.oasis-open.org/sarif/sarif/v2.1.0/errata01/os/schemas/sarif-schema-2.1.0.json',
                 'runs': [{'tool': {'driver': {'name': 'Typed observation audit',
-                                              'version': (root/'VERSION').read_text().strip(),
+                                              'version': (root/'SARIF_EXPORTER_VERSION').read_text().strip(),
                                               'informationUri': 'https://github.com/KosBeg/cert-ua-vbscript-evidence',
                                               'rules': [{'id': 'verified-observation', 'shortDescription': {'text': 'Verified local observation'}}]}},
                           'artifacts': [{'location': {'uri': 'urn:sha256:' + digest}, 'hashes': {'sha-256': digest}}],

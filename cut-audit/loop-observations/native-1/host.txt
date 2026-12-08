@@ -1,0 +1,6 @@
+
+Microsoft Windows [Version 10.0.20348.587]
+
+HKEY_LOCAL_MACHINE\Software\Microsoft\Windows NT\CurrentVersion
+    BuildLabEx    REG_SZ    20348.1.amd64fre.fe_release.210507-1500
+

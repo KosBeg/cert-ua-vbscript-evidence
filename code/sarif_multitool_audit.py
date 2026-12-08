@@ -20,6 +20,7 @@ DOCUMENTS = {
     "conditional relative regions":"coordinate-audit/relative-repair/conditional.sarif",
     "independent codeFlow order":"cut-audit/scope/local-order.sarif",
     "calibrated codeFlow order":"cut-audit/scope/calibrated-order.sarif",
+    "loop index observations":"cut-audit/loop-observations/loop-flows.sarif",
 }
 
 

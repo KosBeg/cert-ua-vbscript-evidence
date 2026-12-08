@@ -29,7 +29,7 @@ def sarif(claims):
     artifacts = []
     indexes = {}
     results = []
-    version = (Path(__file__).resolve().parents[1] / "VERSION").read_text().strip()
+    version = (Path(__file__).resolve().parents[1] / "SARIF_EXPORTER_VERSION").read_text().strip()
     for c in claims:
         sha=c['sha']
         if sha not in indexes:

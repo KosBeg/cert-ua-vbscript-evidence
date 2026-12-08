@@ -127,7 +127,7 @@ def sarif(records):
         results.append({"ruleId": "source-region", "level": "note", "message": {"text": row["role"]},
                         "locations": [{"physicalLocation": physical}],
                         "properties": {"spanSha256": row["span_sha256"], "bulletin": row["bulletin"]}})
-    version = (Path(__file__).resolve().parents[1] / "VERSION").read_text().strip()
+    version = (Path(__file__).resolve().parents[1] / "SARIF_EXPORTER_VERSION").read_text().strip()
     tool = {"driver":{"name":"VBScript source-region audit","version":version,
             "informationUri":"https://github.com/KosBeg/cert-ua-vbscript-evidence",
             "rules":[{"id":"source-region","shortDescription":{"text":"Verified source region"}}]}}
