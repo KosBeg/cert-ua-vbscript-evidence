@@ -607,7 +607,8 @@ def build_sarif(loc, steps, projections, include_init, summary):
         "$schema": "https://docs.oasis-open.org/sarif/sarif/v2.1.0/errata01/os/schemas/sarif-schema-2.1.0.json",
         "version": "2.1.0",
         "runs": [{
-            "tool": {"driver": {"name": "phase.py", "version": VERSION, "rules": [
+            "tool": {"driver": {"name": "phase.py", "version": VERSION,
+                                "informationUri": "https://github.com/KosBeg/cert-ua-vbscript-evidence", "rules": [
                 {"id": "PHASE001", "name": "ConditionalStepObservation",
                  "shortDescription": {"text": "Step observation of an original waited update"}},
                 {"id": "PHASE002", "name": "InitialProjection",

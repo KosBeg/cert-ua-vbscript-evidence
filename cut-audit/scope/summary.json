@@ -1,0 +1,79 @@
+{
+  "source_sha256": "3118b82c47b96140c7d6d51394a202ac0ad889f53431e2b7d11062260e691cc3",
+  "full_visit_ids": [
+    "S1.pre",
+    "S1.post",
+    "S2.pre",
+    "S2.post"
+  ],
+  "projected_visit_ids": [
+    "S2.pre",
+    "S2.post"
+  ],
+  "captured_log_sha256": {
+    "full": "3fac1deb0acf4fddb5f624c1f0dc7a9baec408924615307453bf0f389131035b",
+    "overlap": "06a481eca569bcb9348d67809aa153d0a506f738a931b2bbdf69106f0c1fbdfb"
+  },
+  "comparisons": {
+    "local": {
+      "considered": 8,
+      "correct": [],
+      "false_matches": [
+        {
+          "full_cut": "S1.pre",
+          "projected_cut": "S2.pre",
+          "observed_states_differ": true
+        },
+        {
+          "full_cut": "S1.post",
+          "projected_cut": "S2.post",
+          "observed_states_differ": true
+        }
+      ],
+      "missed": [
+        {
+          "full_cut": "S2.pre",
+          "projected_cut": "S2.pre",
+          "observed_states_differ": false
+        },
+        {
+          "full_cut": "S2.post",
+          "projected_cut": "S2.post",
+          "observed_states_differ": false
+        }
+      ]
+    },
+    "calibrated": {
+      "considered": 8,
+      "correct": [
+        {
+          "full_cut": "S2.pre",
+          "projected_cut": "S2.pre",
+          "observed_states_differ": false
+        },
+        {
+          "full_cut": "S2.post",
+          "projected_cut": "S2.post",
+          "observed_states_differ": false
+        }
+      ],
+      "false_matches": [],
+      "missed": []
+    }
+  },
+  "order_and_value_alignment": {
+    "waited_capture_sha256": "341442b2d760a31c04f5d39ab38f646bafdffd6746030532a1286cd9b4075523",
+    "candidate_counts": {
+      "maxWait": {
+        "monotone_and_value_compatible": 6,
+        "also_same_phase": 3,
+        "also_one_visit": 2
+      },
+      "waited": {
+        "monotone_and_value_compatible": 2,
+        "also_same_phase": 1,
+        "also_one_visit": 1
+      }
+    }
+  }
+}

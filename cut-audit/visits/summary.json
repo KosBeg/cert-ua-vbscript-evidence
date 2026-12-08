@@ -1,0 +1,308 @@
+{
+  "source_sha256": "3118b82c47b96140c7d6d51394a202ac0ad889f53431e2b7d11062260e691cc3",
+  "host": "5.812",
+  "engine_version": "5.8.16384",
+  "full_sha256": "3fac1deb0acf4fddb5f624c1f0dc7a9baec408924615307453bf0f389131035b",
+  "overlap_sha256": "06a481eca569bcb9348d67809aa153d0a506f738a931b2bbdf69106f0c1fbdfb",
+  "ordered_pairs": 16,
+  "observations": {
+    "C0": {
+      "maxwait": [
+        "30",
+        "Integer"
+      ],
+      "waited": [
+        "0",
+        "Integer"
+      ]
+    },
+    "S1.pre": {
+      "maxwait": [
+        "30",
+        "Integer"
+      ],
+      "waited": [
+        "0",
+        "Integer"
+      ]
+    },
+    "S1.post": {
+      "maxwait": [
+        "30",
+        "Integer"
+      ],
+      "waited": [
+        "0.5",
+        "Double"
+      ]
+    },
+    "S2.pre": {
+      "maxwait": [
+        "30",
+        "Integer"
+      ],
+      "waited": [
+        "0.5",
+        "Double"
+      ]
+    },
+    "S2.post": {
+      "maxwait": [
+        "30",
+        "Integer"
+      ],
+      "waited": [
+        "1",
+        "Double"
+      ]
+    }
+  },
+  "policies": {
+    "visit_and_side": {
+      "same_point_unions": [
+        [
+          "S1.pre",
+          "S1.pre"
+        ],
+        [
+          "S1.post",
+          "S1.post"
+        ],
+        [
+          "S2.pre",
+          "S2.pre"
+        ],
+        [
+          "S2.post",
+          "S2.post"
+        ]
+      ],
+      "different_point_unions": [],
+      "different_point_and_full_state": []
+    },
+    "visit_only": {
+      "same_point_unions": [
+        [
+          "S1.pre",
+          "S1.pre"
+        ],
+        [
+          "S1.post",
+          "S1.post"
+        ],
+        [
+          "S2.pre",
+          "S2.pre"
+        ],
+        [
+          "S2.post",
+          "S2.post"
+        ]
+      ],
+      "different_point_unions": [
+        [
+          "S1.pre",
+          "S1.post"
+        ],
+        [
+          "S1.post",
+          "S1.pre"
+        ],
+        [
+          "S2.pre",
+          "S2.post"
+        ],
+        [
+          "S2.post",
+          "S2.pre"
+        ]
+      ],
+      "different_point_and_full_state": [
+        [
+          "S1.pre",
+          "S1.post"
+        ],
+        [
+          "S1.post",
+          "S1.pre"
+        ],
+        [
+          "S2.pre",
+          "S2.post"
+        ],
+        [
+          "S2.post",
+          "S2.pre"
+        ]
+      ]
+    },
+    "side_only": {
+      "same_point_unions": [
+        [
+          "S1.pre",
+          "S1.pre"
+        ],
+        [
+          "S1.post",
+          "S1.post"
+        ],
+        [
+          "S2.pre",
+          "S2.pre"
+        ],
+        [
+          "S2.post",
+          "S2.post"
+        ]
+      ],
+      "different_point_unions": [
+        [
+          "S1.pre",
+          "S2.pre"
+        ],
+        [
+          "S1.post",
+          "S2.post"
+        ],
+        [
+          "S2.pre",
+          "S1.pre"
+        ],
+        [
+          "S2.post",
+          "S1.post"
+        ]
+      ],
+      "different_point_and_full_state": [
+        [
+          "S1.pre",
+          "S2.pre"
+        ],
+        [
+          "S1.post",
+          "S2.post"
+        ],
+        [
+          "S2.pre",
+          "S1.pre"
+        ],
+        [
+          "S2.post",
+          "S1.post"
+        ]
+      ]
+    },
+    "neither": {
+      "same_point_unions": [
+        [
+          "S1.pre",
+          "S1.pre"
+        ],
+        [
+          "S1.post",
+          "S1.post"
+        ],
+        [
+          "S2.pre",
+          "S2.pre"
+        ],
+        [
+          "S2.post",
+          "S2.post"
+        ]
+      ],
+      "different_point_unions": [
+        [
+          "S1.pre",
+          "S1.post"
+        ],
+        [
+          "S1.pre",
+          "S2.pre"
+        ],
+        [
+          "S1.pre",
+          "S2.post"
+        ],
+        [
+          "S1.post",
+          "S1.pre"
+        ],
+        [
+          "S1.post",
+          "S2.pre"
+        ],
+        [
+          "S1.post",
+          "S2.post"
+        ],
+        [
+          "S2.pre",
+          "S1.pre"
+        ],
+        [
+          "S2.pre",
+          "S1.post"
+        ],
+        [
+          "S2.pre",
+          "S2.post"
+        ],
+        [
+          "S2.post",
+          "S1.pre"
+        ],
+        [
+          "S2.post",
+          "S1.post"
+        ],
+        [
+          "S2.post",
+          "S2.pre"
+        ]
+      ],
+      "different_point_and_full_state": [
+        [
+          "S1.pre",
+          "S1.post"
+        ],
+        [
+          "S1.pre",
+          "S2.pre"
+        ],
+        [
+          "S1.pre",
+          "S2.post"
+        ],
+        [
+          "S1.post",
+          "S1.pre"
+        ],
+        [
+          "S1.post",
+          "S2.post"
+        ],
+        [
+          "S2.pre",
+          "S1.pre"
+        ],
+        [
+          "S2.pre",
+          "S2.post"
+        ],
+        [
+          "S2.post",
+          "S1.pre"
+        ],
+        [
+          "S2.post",
+          "S1.post"
+        ],
+        [
+          "S2.post",
+          "S2.pre"
+        ]
+      ]
+    }
+  }
+}

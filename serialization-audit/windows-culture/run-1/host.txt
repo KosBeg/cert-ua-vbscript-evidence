@@ -1,0 +1,9 @@
+
+Microsoft Windows [Version 10.0.20348.587]
+systemroot=X:\windows 
+architecture=AMD64 
+
+HKEY_LOCAL_MACHINE\Software\Microsoft\Windows NT\CurrentVersion
+    BuildLabEx    REG_SZ    20348.1.amd64fre.fe_release.210507-1500
+
+Microsoft.NETCore.App 8.0.34 [E:\dotnet\shared\Microsoft.NETCore.App]

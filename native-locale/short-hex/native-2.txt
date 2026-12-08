@@ -1,0 +1,5 @@
+E	VBScript 5.8.16384	X:\windows\system32\cscript.exe 5.812
+R	v001	0	70	70	2	Integer	0	70	70	2	Integer	True	True
+R	l001	0	640	640	2	Integer	0		0	0	Empty	False	False
+R	v002	0	99	99	2	Integer	0	99	99	2	Integer	True	True
+R	l002	0	226	226	2	Integer	0		0	0	Empty	False	False

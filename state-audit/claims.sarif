@@ -5,7 +5,17 @@
     {
       "tool": {
         "driver": {
-          "name": "Typed observation audit"
+          "name": "Typed observation audit",
+          "version": "2026.12.08.3",
+          "informationUri": "https://github.com/KosBeg/cert-ua-vbscript-evidence",
+          "rules": [
+            {
+              "id": "typed-observation",
+              "shortDescription": {
+                "text": "Typed local state observation"
+              }
+            }
+          ]
         }
       },
       "artifacts": [
@@ -36,6 +46,8 @@
       ],
       "results": [
         {
+          "ruleId": "typed-observation",
+          "ruleIndex": 0,
           "level": "note",
           "kind": "informational",
           "message": {
@@ -95,7 +107,7 @@
                           "text": "Double 0.5"
                         }
                       },
-                      "executionOrder": 3
+                      "executionOrder": 4
                     }
                   ]
                 }
@@ -116,6 +128,8 @@
           }
         },
         {
+          "ruleId": "typed-observation",
+          "ruleIndex": 0,
           "level": "note",
           "kind": "informational",
           "message": {
@@ -175,7 +189,7 @@
                           "text": "Double 5"
                         }
                       },
-                      "executionOrder": 3
+                      "executionOrder": 4
                     }
                   ]
                 }
@@ -196,6 +210,8 @@
           }
         },
         {
+          "ruleId": "typed-observation",
+          "ruleIndex": 0,
           "level": "note",
           "kind": "informational",
           "message": {
@@ -270,6 +286,8 @@
           }
         },
         {
+          "ruleId": "typed-observation",
+          "ruleIndex": 0,
           "level": "note",
           "kind": "informational",
           "message": {
@@ -344,6 +362,8 @@
           }
         },
         {
+          "ruleId": "typed-observation",
+          "ruleIndex": 0,
           "level": "note",
           "kind": "informational",
           "message": {
@@ -420,6 +440,8 @@
           }
         },
         {
+          "ruleId": "typed-observation",
+          "ruleIndex": 0,
           "level": "note",
           "kind": "informational",
           "message": {
@@ -496,6 +518,8 @@
           }
         },
         {
+          "ruleId": "typed-observation",
+          "ruleIndex": 0,
           "level": "note",
           "kind": "informational",
           "message": {
@@ -555,7 +579,7 @@
                           "text": "Double 0.5"
                         }
                       },
-                      "executionOrder": 3
+                      "executionOrder": 4
                     }
                   ]
                 }
@@ -576,6 +600,8 @@
           }
         },
         {
+          "ruleId": "typed-observation",
+          "ruleIndex": 0,
           "level": "note",
           "kind": "informational",
           "message": {
@@ -635,7 +661,7 @@
                           "text": "Double 5"
                         }
                       },
-                      "executionOrder": 3
+                      "executionOrder": 4
                     }
                   ]
                 }
@@ -656,6 +682,8 @@
           }
         },
         {
+          "ruleId": "typed-observation",
+          "ruleIndex": 0,
           "level": "note",
           "kind": "informational",
           "message": {
@@ -730,6 +758,8 @@
           }
         },
         {
+          "ruleId": "typed-observation",
+          "ruleIndex": 0,
           "level": "note",
           "kind": "informational",
           "message": {
@@ -804,6 +834,8 @@
           }
         },
         {
+          "ruleId": "typed-observation",
+          "ruleIndex": 0,
           "level": "note",
           "kind": "informational",
           "message": {
@@ -880,6 +912,8 @@
           }
         },
         {
+          "ruleId": "typed-observation",
+          "ruleIndex": 0,
           "level": "note",
           "kind": "informational",
           "message": {
@@ -956,6 +990,8 @@
           }
         },
         {
+          "ruleId": "typed-observation",
+          "ruleIndex": 0,
           "level": "note",
           "kind": "informational",
           "message": {
@@ -1015,7 +1051,7 @@
                           "text": "Double 0.5"
                         }
                       },
-                      "executionOrder": 3
+                      "executionOrder": 4
                     }
                   ]
                 }
@@ -1036,6 +1072,8 @@
           }
         },
         {
+          "ruleId": "typed-observation",
+          "ruleIndex": 0,
           "level": "note",
           "kind": "informational",
           "message": {
@@ -1095,7 +1133,7 @@
                           "text": "Double 5"
                         }
                       },
-                      "executionOrder": 3
+                      "executionOrder": 4
                     }
                   ]
                 }
@@ -1116,6 +1154,8 @@
           }
         },
         {
+          "ruleId": "typed-observation",
+          "ruleIndex": 0,
           "level": "note",
           "kind": "informational",
           "message": {
@@ -1190,6 +1230,8 @@
           }
         },
         {
+          "ruleId": "typed-observation",
+          "ruleIndex": 0,
           "level": "note",
           "kind": "informational",
           "message": {
@@ -1264,6 +1306,8 @@
           }
         },
         {
+          "ruleId": "typed-observation",
+          "ruleIndex": 0,
           "level": "note",
           "kind": "informational",
           "message": {
@@ -1340,6 +1384,8 @@
           }
         },
         {
+          "ruleId": "typed-observation",
+          "ruleIndex": 0,
           "level": "note",
           "kind": "informational",
           "message": {

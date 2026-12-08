@@ -1,0 +1,3 @@
+C0	waited	0	2
+S1.pre	waited	0	2
+S1.post	waited	0.5	5

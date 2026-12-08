@@ -1,0 +1,156 @@
+{
+  "observations_per_backend": 20,
+  "calls_per_observation": 3,
+  "windows_cases_per_boot": {
+    "run-1": 19,
+    "run-2": 15,
+    "run-3": 1,
+    "run-4": 20
+  },
+  "windows_cases_repeated": 20,
+  "outcomes": {
+    "windows_nls": {
+      "1.0.0": {
+        "0.5": 5,
+        "format-error": 4,
+        "5": 1
+      },
+      "1.2.1.1": {
+        "5": 5,
+        "0.5": 4,
+        "format-error": 1
+      }
+    },
+    "linux_icu": {
+      "1.0.0": {
+        "0.5": 4,
+        "format-error": 5,
+        "5": 1
+      },
+      "1.2.1.1": {
+        "5": 3,
+        "0.5": 4,
+        "format-error": 3
+      }
+    }
+  },
+  "changed_separators": [
+    {
+      "version": "1.0.0",
+      "culture": "fr-FR",
+      "windows_separators": [
+        ",",
+        " "
+      ],
+      "linux_separators": [
+        ",",
+        " "
+      ],
+      "windows_outcome": "format-error",
+      "linux_outcome": "format-error"
+    },
+    {
+      "version": "1.0.0",
+      "culture": "de-CH",
+      "windows_separators": [
+        ".",
+        "’"
+      ],
+      "linux_separators": [
+        ".",
+        "'"
+      ],
+      "windows_outcome": "0.5",
+      "linux_outcome": "0.5"
+    },
+    {
+      "version": "1.0.0",
+      "culture": "ar-SA",
+      "windows_separators": [
+        ".",
+        ","
+      ],
+      "linux_separators": [
+        "٫",
+        "٬"
+      ],
+      "windows_outcome": "0.5",
+      "linux_outcome": "format-error"
+    },
+    {
+      "version": "1.0.0",
+      "culture": "fa-IR",
+      "windows_separators": [
+        "/",
+        ","
+      ],
+      "linux_separators": [
+        "٫",
+        "٬"
+      ],
+      "windows_outcome": "format-error",
+      "linux_outcome": "format-error"
+    },
+    {
+      "version": "1.2.1.1",
+      "culture": "fr-FR",
+      "windows_separators": [
+        ",",
+        " "
+      ],
+      "linux_separators": [
+        ",",
+        " "
+      ],
+      "windows_outcome": "0.5",
+      "linux_outcome": "0.5"
+    },
+    {
+      "version": "1.2.1.1",
+      "culture": "de-CH",
+      "windows_separators": [
+        ".",
+        "’"
+      ],
+      "linux_separators": [
+        ".",
+        "'"
+      ],
+      "windows_outcome": "format-error",
+      "linux_outcome": "format-error"
+    },
+    {
+      "version": "1.2.1.1",
+      "culture": "ar-SA",
+      "windows_separators": [
+        ".",
+        ","
+      ],
+      "linux_separators": [
+        "٫",
+        "٬"
+      ],
+      "windows_outcome": "5",
+      "linux_outcome": "format-error"
+    },
+    {
+      "version": "1.2.1.1",
+      "culture": "fa-IR",
+      "windows_separators": [
+        "/",
+        ","
+      ],
+      "linux_separators": [
+        "٫",
+        "٬"
+      ],
+      "windows_outcome": "5",
+      "linux_outcome": "format-error"
+    }
+  ],
+  "changed_outcome_count": 3,
+  "changed_outcomes_by_version": {
+    "1.0.0": 1,
+    "1.2.1.1": 2
+  }
+}

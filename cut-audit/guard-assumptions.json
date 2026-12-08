@@ -1,0 +1,14 @@
+{
+  "native_numeric_cut": {
+    "original": 60,
+    "transformed": 6
+  },
+  "domain": "Boolean gate valuations in local model, with deterministic normal arithmetic updates",
+  "original_prefix_length": 7,
+  "independent_transformed_prefix_length": 6,
+  "logical_prefixes": 128,
+  "shared_gate_prefixes_with_distinct_cut": 1,
+  "logical_original_prefixes_forcing_transformed_earlier_under_any_gates": 1,
+  "proof_condition": "every original external gate through the shorter numeric cut is true",
+  "external_event_and_error_behavior": "outside local measurement"
+}

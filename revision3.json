@@ -1,0 +1,692 @@
+{
+  "coverage": {
+    "vbs_indicators": 25,
+    "vbs_authenticated_files": 4,
+    "vbs_sites_in_frozen_profile": 0,
+    "container_indicators": 85,
+    "container_metadata_matches": 10,
+    "container_authenticated_files": 9,
+    "container_sites_in_frozen_profile": 0,
+    "container_arithmetic_shape_sites": 28910
+  },
+  "culture": [
+    {
+      "host": "native",
+      "lcid": 1033,
+      "engine": {
+        "engine": "VBScript 5.8.16384",
+        "host": "X:\\windows\\system32\\cscript.exe 5.812"
+      },
+      "queries": 357,
+      "number_equal": 357,
+      "subtype_equal": 223,
+      "difference_from_native_1033": 0
+    },
+    {
+      "host": "native",
+      "lcid": 1058,
+      "engine": {
+        "engine": "VBScript 5.8.16384",
+        "host": "X:\\windows\\system32\\cscript.exe 5.812"
+      },
+      "queries": 357,
+      "number_equal": 357,
+      "subtype_equal": 223,
+      "difference_from_native_1033": 0
+    },
+    {
+      "host": "wine",
+      "lcid": 1033,
+      "engine": {
+        "engine": "VBScript 5.8.16978",
+        "host": "C:\\windows\\system32\\cscript.exe 5.8"
+      },
+      "queries": 357,
+      "number_equal": 357,
+      "subtype_equal": 223,
+      "difference_from_native_1033": 0
+    },
+    {
+      "host": "wine",
+      "lcid": 1058,
+      "engine": {
+        "engine": "VBScript 5.8.16978",
+        "host": "C:\\windows\\system32\\cscript.exe 5.8"
+      },
+      "queries": 357,
+      "number_equal": 357,
+      "subtype_equal": 223,
+      "difference_from_native_1033": 0
+    }
+  ],
+  "tool_culture": {
+    "1.0.0": {
+      "0.5": 4,
+      "format-error": 5,
+      "5": 1
+    },
+    "1.2.1.1": {
+      "5": 3,
+      "0.5": 4,
+      "format-error": 3
+    }
+  },
+  "sdk_regions": {
+    "historical": {
+      "total": 12,
+      "sdk_returned_input": 12,
+      "text_agrees": 0,
+      "text_differs": 12,
+      "no_text": 0
+    },
+    "corrected": {
+      "total": 12,
+      "sdk_returned_input": 12,
+      "text_agrees": 1,
+      "text_differs": 0,
+      "no_text": 11
+    },
+    "expanded": {
+      "total": 267,
+      "sdk_returned_input": 267,
+      "text_agrees": 199,
+      "text_differs": 0,
+      "no_text": 68
+    }
+  },
+  "division": {
+    "1.2.1.1": {
+      "original_divisions": 54,
+      "reciprocal_matches_published": 54,
+      "mathnet_matches_published": 54,
+      "direct_differs_from_published": 7,
+      "one_adjacent_binary64_value": 7
+    },
+    "1.0.0": {
+      "original_divisions": 54,
+      "reciprocal_matches_published": 54,
+      "mathnet_matches_published": 54,
+      "direct_differs_from_published": 7,
+      "one_adjacent_binary64_value": 7
+    }
+  },
+  "control_literals": {
+    "crop": 5,
+    "byte region": 2
+  },
+  "order_scope": {
+    "local": {
+      "considered": 8,
+      "correct": [],
+      "false_matches": [
+        {
+          "full_cut": "S1.pre",
+          "projected_cut": "S2.pre",
+          "observed_states_differ": true
+        },
+        {
+          "full_cut": "S1.post",
+          "projected_cut": "S2.post",
+          "observed_states_differ": true
+        }
+      ],
+      "missed": [
+        {
+          "full_cut": "S2.pre",
+          "projected_cut": "S2.pre",
+          "observed_states_differ": false
+        },
+        {
+          "full_cut": "S2.post",
+          "projected_cut": "S2.post",
+          "observed_states_differ": false
+        }
+      ]
+    },
+    "calibrated": {
+      "considered": 8,
+      "correct": [
+        {
+          "full_cut": "S2.pre",
+          "projected_cut": "S2.pre",
+          "observed_states_differ": false
+        },
+        {
+          "full_cut": "S2.post",
+          "projected_cut": "S2.post",
+          "observed_states_differ": false
+        }
+      ],
+      "false_matches": [],
+      "missed": []
+    }
+  },
+  "order_alignment": {
+    "maxWait": {
+      "monotone_and_value_compatible": 6,
+      "also_same_phase": 3,
+      "also_one_visit": 2
+    },
+    "waited": {
+      "monotone_and_value_compatible": 2,
+      "also_same_phase": 1,
+      "also_one_visit": 1
+    }
+  },
+  "relative_regions": {
+    "unknown_encoding_sites": 11,
+    "strict_candidate_round_trips": 24,
+    "candidates_per_site": {
+      "2": 9,
+      "3": 2
+    },
+    "sites_with_stable_absolute_offsets": 0,
+    "selectable_charsets": [
+      "utf-8",
+      "cp1251",
+      "cp1252",
+      "latin-1"
+    ],
+    "successfully_resolved": 24
+  },
+  "encoding_prefix_control": {
+    "expanded": 68,
+    "expanded_with_ascii_prefixes": 68,
+    "historical": 11,
+    "historical_with_ascii_prefixes": 11,
+    "files": 5,
+    "bulletins": 2,
+    "control_positions": 5,
+    "column_differences": [
+      9,
+      32
+    ],
+    "own_coordinate_matches": 12,
+    "copied_utf8_coordinate_mismatches": 7
+  },
+  "loaded_division_dependencies": {
+    "exact_quotient": {
+      "integer": {
+        "positions": 54,
+        "different_from_host": 7
+      }
+    },
+    "integer_ratio_rounding": {
+      "equal": 47,
+      "below": 2,
+      "above": 5
+    },
+    "by_version": {
+      "1.0.0": {
+        "archived_outputs_repeated": 54,
+        "assemblies": [
+          {
+            "name": "vbSparkle",
+            "identity": "vbSparkle, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+            "informationalVersion": "1.0.0",
+            "sha256": "c81c3ef2e019027ce7f8f4e1c16e4b2cea68a315a61b515e45d82b85391e8da0"
+          },
+          {
+            "name": "MathNet.Symbolics",
+            "identity": "MathNet.Symbolics, Version=0.21.0.0, Culture=neutral, PublicKeyToken=null",
+            "informationalVersion": "0.21.0",
+            "sha256": "a994c5fdab0b987b783ecc51f533fe9c7ff72e447bbd3afc3d11f7b6a972fdf1"
+          }
+        ]
+      },
+      "1.2.1.1": {
+        "archived_outputs_repeated": 54,
+        "assemblies": [
+          {
+            "name": "vbSparkle",
+            "identity": "vbSparkle, Version=1.2.1.1, Culture=neutral, PublicKeyToken=null",
+            "informationalVersion": "1.2.1.1+d342d4cc136286c4c81c389ff78b1361833bd601",
+            "sha256": "9a31446670cb62649e9bc46c19a0d900a543edc74de6182cc9a6bbfe70ae602b"
+          },
+          {
+            "name": "MathNet.Symbolics",
+            "identity": "MathNet.Symbolics, Version=0.25.0.0, Culture=neutral, PublicKeyToken=null",
+            "informationalVersion": "0.25+895787993f107be007dd18fa705f77df9aeb563e",
+            "sha256": "52b02c4eb34d54638746f7089b26374cd17c7b9740b8482f5743b8b2a778dc95"
+          }
+        ]
+      }
+    }
+  },
+  "arithmetic_operator_control": {
+    "positions": 54,
+    "distinct_operand_pairs": 54,
+    "distinct_mismatching_operand_pairs": 7,
+    "by_version": {
+      "1.0.0": {
+        "control": {
+          "operator_entries": 54,
+          "host_mismatches": 7,
+          "loaded_arithmetic_sha256": "b45078acad9bba2eccee3b41654c7860a20cba1819b487940ca0791c411f8f44"
+        },
+        "direct": {
+          "operator_entries": 54,
+          "host_mismatches": 0,
+          "loaded_arithmetic_sha256": "b78cf63a613d3da0ce1463ee1dc96f07f9d033d1bc7bb35fe73f02e4709b9ef1"
+        }
+      },
+      "1.2.1.1": {
+        "control": {
+          "operator_entries": 54,
+          "host_mismatches": 7,
+          "loaded_arithmetic_sha256": "c565b24982c9a1b737d2749c53dbbcf55327f8e05ed49af26961131486658207"
+        },
+        "direct": {
+          "operator_entries": 54,
+          "host_mismatches": 0,
+          "loaded_arithmetic_sha256": "e0e0d55d105f75c25636d925f30ffe1e445d8b04c437f9400271f2e54a0a4c47"
+        }
+      }
+    }
+  },
+  "windows_nls_comparison": {
+    "observations_per_backend": 20,
+    "calls_per_observation": 3,
+    "windows_cases_per_boot": {
+      "run-1": 19,
+      "run-2": 15,
+      "run-3": 1,
+      "run-4": 20
+    },
+    "windows_cases_repeated": 20,
+    "outcomes": {
+      "windows_nls": {
+        "1.0.0": {
+          "0.5": 5,
+          "format-error": 4,
+          "5": 1
+        },
+        "1.2.1.1": {
+          "5": 5,
+          "0.5": 4,
+          "format-error": 1
+        }
+      },
+      "linux_icu": {
+        "1.0.0": {
+          "0.5": 4,
+          "format-error": 5,
+          "5": 1
+        },
+        "1.2.1.1": {
+          "5": 3,
+          "0.5": 4,
+          "format-error": 3
+        }
+      }
+    },
+    "changed_separators": [
+      {
+        "version": "1.0.0",
+        "culture": "fr-FR",
+        "windows_separators": [
+          ",",
+          " "
+        ],
+        "linux_separators": [
+          ",",
+          " "
+        ],
+        "windows_outcome": "format-error",
+        "linux_outcome": "format-error"
+      },
+      {
+        "version": "1.0.0",
+        "culture": "de-CH",
+        "windows_separators": [
+          ".",
+          "’"
+        ],
+        "linux_separators": [
+          ".",
+          "'"
+        ],
+        "windows_outcome": "0.5",
+        "linux_outcome": "0.5"
+      },
+      {
+        "version": "1.0.0",
+        "culture": "ar-SA",
+        "windows_separators": [
+          ".",
+          ","
+        ],
+        "linux_separators": [
+          "٫",
+          "٬"
+        ],
+        "windows_outcome": "0.5",
+        "linux_outcome": "format-error"
+      },
+      {
+        "version": "1.0.0",
+        "culture": "fa-IR",
+        "windows_separators": [
+          "/",
+          ","
+        ],
+        "linux_separators": [
+          "٫",
+          "٬"
+        ],
+        "windows_outcome": "format-error",
+        "linux_outcome": "format-error"
+      },
+      {
+        "version": "1.2.1.1",
+        "culture": "fr-FR",
+        "windows_separators": [
+          ",",
+          " "
+        ],
+        "linux_separators": [
+          ",",
+          " "
+        ],
+        "windows_outcome": "0.5",
+        "linux_outcome": "0.5"
+      },
+      {
+        "version": "1.2.1.1",
+        "culture": "de-CH",
+        "windows_separators": [
+          ".",
+          "’"
+        ],
+        "linux_separators": [
+          ".",
+          "'"
+        ],
+        "windows_outcome": "format-error",
+        "linux_outcome": "format-error"
+      },
+      {
+        "version": "1.2.1.1",
+        "culture": "ar-SA",
+        "windows_separators": [
+          ".",
+          ","
+        ],
+        "linux_separators": [
+          "٫",
+          "٬"
+        ],
+        "windows_outcome": "5",
+        "linux_outcome": "format-error"
+      },
+      {
+        "version": "1.2.1.1",
+        "culture": "fa-IR",
+        "windows_separators": [
+          "/",
+          ","
+        ],
+        "linux_separators": [
+          "٫",
+          "٬"
+        ],
+        "windows_outcome": "5",
+        "linux_outcome": "format-error"
+      }
+    ],
+    "changed_outcome_count": 3,
+    "changed_outcomes_by_version": {
+      "1.0.0": 1,
+      "1.2.1.1": 2
+    }
+  },
+  "number_separator_interventions": {
+    "distinct_conditions": 24,
+    "matched_settings": 8,
+    "changed_outcomes": 3,
+    "per_setting": [
+      {
+        "version": "1.0.0",
+        "culture": "fr-FR",
+        "linux": "format-error",
+        "decimal-from-windows": "format-error",
+        "group-from-windows": "format-error",
+        "both-from-windows": "format-error"
+      },
+      {
+        "version": "1.0.0",
+        "culture": "de-CH",
+        "linux": "0.5",
+        "decimal-from-windows": "0.5",
+        "group-from-windows": "0.5",
+        "both-from-windows": "0.5"
+      },
+      {
+        "version": "1.0.0",
+        "culture": "ar-SA",
+        "linux": "format-error",
+        "decimal-from-windows": "0.5",
+        "group-from-windows": "format-error",
+        "both-from-windows": "0.5"
+      },
+      {
+        "version": "1.0.0",
+        "culture": "fa-IR",
+        "linux": "format-error",
+        "decimal-from-windows": "format-error",
+        "group-from-windows": "format-error",
+        "both-from-windows": "format-error"
+      },
+      {
+        "version": "1.2.1.1",
+        "culture": "fr-FR",
+        "linux": "0.5",
+        "decimal-from-windows": "0.5",
+        "group-from-windows": "0.5",
+        "both-from-windows": "0.5"
+      },
+      {
+        "version": "1.2.1.1",
+        "culture": "de-CH",
+        "linux": "format-error",
+        "decimal-from-windows": "format-error",
+        "group-from-windows": "format-error",
+        "both-from-windows": "format-error"
+      },
+      {
+        "version": "1.2.1.1",
+        "culture": "ar-SA",
+        "linux": "format-error",
+        "decimal-from-windows": "format-error",
+        "group-from-windows": "5",
+        "both-from-windows": "5"
+      },
+      {
+        "version": "1.2.1.1",
+        "culture": "fa-IR",
+        "linux": "format-error",
+        "decimal-from-windows": "format-error",
+        "group-from-windows": "5",
+        "both-from-windows": "5"
+      }
+    ]
+  },
+  "visits": {
+    "ordered_pairs": 16,
+    "policies": {
+      "visit_and_side": {
+        "same_point_unions": 4,
+        "different_point_unions": 0,
+        "different_point_and_full_state": 0
+      },
+      "visit_only": {
+        "same_point_unions": 4,
+        "different_point_unions": 4,
+        "different_point_and_full_state": 4
+      },
+      "side_only": {
+        "same_point_unions": 4,
+        "different_point_unions": 4,
+        "different_point_and_full_state": 4
+      },
+      "neither": {
+        "same_point_unions": 4,
+        "different_point_unions": 12,
+        "different_point_and_full_state": 10
+      }
+    }
+  },
+  "visits_waited_projection": {
+    "ordered_pairs": 16,
+    "policies": {
+      "visit_and_side": {
+        "same_point_unions": 4,
+        "different_point_unions": 0,
+        "different_point_and_full_state": 0
+      },
+      "visit_only": {
+        "same_point_unions": 4,
+        "different_point_unions": 0,
+        "different_point_and_full_state": 0
+      },
+      "side_only": {
+        "same_point_unions": 4,
+        "different_point_unions": 0,
+        "different_point_and_full_state": 0
+      },
+      "neither": {
+        "same_point_unions": 4,
+        "different_point_unions": 2,
+        "different_point_and_full_state": 0
+      }
+    }
+  },
+  "chr_consumer_roundtrips": {
+    "native": {
+      "engine": "5.8.16384",
+      "cases": 394,
+      "counts": [
+        {
+          "scope": "inner-conversion",
+          "policy": "explicit-type",
+          "same_character": true,
+          "positions": 63
+        },
+        {
+          "scope": "inner-conversion",
+          "policy": "numeric-literal",
+          "same_character": true,
+          "positions": 63
+        },
+        {
+          "scope": "whole-result",
+          "policy": "explicit-type",
+          "same_character": true,
+          "positions": 134
+        },
+        {
+          "scope": "whole-result",
+          "policy": "numeric-literal",
+          "same_character": true,
+          "positions": 134
+        }
+      ]
+    },
+    "wine": {
+      "engine": "5.8.16978",
+      "cases": 394,
+      "counts": [
+        {
+          "scope": "inner-conversion",
+          "policy": "explicit-type",
+          "same_character": true,
+          "positions": 63
+        },
+        {
+          "scope": "inner-conversion",
+          "policy": "numeric-literal",
+          "same_character": true,
+          "positions": 63
+        },
+        {
+          "scope": "whole-result",
+          "policy": "explicit-type",
+          "same_character": true,
+          "positions": 134
+        },
+        {
+          "scope": "whole-result",
+          "policy": "numeric-literal",
+          "same_character": true,
+          "positions": 134
+        }
+      ]
+    }
+  },
+  "verified_short_hex_operands": 2,
+  "substitution": [
+    {
+      "operation": "addition_or_subtraction",
+      "query": "bare_outer",
+      "same_number": "True",
+      "same_subtype": "False",
+      "positions": 44
+    },
+    {
+      "operation": "addition_or_subtraction",
+      "query": "bare_outer",
+      "same_number": "True",
+      "same_subtype": "True",
+      "positions": 90
+    },
+    {
+      "operation": "addition_or_subtraction",
+      "query": "inner",
+      "same_number": "True",
+      "same_subtype": "False",
+      "positions": 44
+    },
+    {
+      "operation": "addition_or_subtraction",
+      "query": "inner",
+      "same_number": "True",
+      "same_subtype": "True",
+      "positions": 90
+    },
+    {
+      "operation": "addition_or_subtraction",
+      "query": "typed_outer",
+      "same_number": "True",
+      "same_subtype": "True",
+      "positions": 134
+    },
+    {
+      "operation": "division",
+      "query": "bare_outer",
+      "same_number": "True",
+      "same_subtype": "True",
+      "positions": 54
+    },
+    {
+      "operation": "division",
+      "query": "inner",
+      "same_number": "True",
+      "same_subtype": "False",
+      "positions": 19
+    },
+    {
+      "operation": "division",
+      "query": "inner",
+      "same_number": "True",
+      "same_subtype": "True",
+      "positions": 35
+    },
+    {
+      "operation": "division",
+      "query": "typed_outer",
+      "same_number": "True",
+      "same_subtype": "True",
+      "positions": 54
+    }
+  ]
+}

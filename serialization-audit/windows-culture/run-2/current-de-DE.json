@@ -1,0 +1,50 @@
+{
+  "adapter": "VbSparkleSites",
+  "runtime": ".NET 8.0.34",
+  "os": "Microsoft Windows 10.0.20348",
+  "vbsparkle_assembly": "vbSparkle, Version=1.2.1.1, Culture=neutral, PublicKeyToken=null",
+  "vbsparkle_informational_version": "1.2.1.1+d342d4cc136286c4c81c389ff78b1361833bd601",
+  "vbsparkle_dll_sha256": "9a31446670cb62649e9bc46c19a0d900a543edc74de6182cc9a6bbfe70ae602b",
+  "results": [
+    {
+      "key": "initialization-and-update",
+      "mode": "public",
+      "text_sent": "waited = 0\r\nwaited = waited + 0.5",
+      "text_sent_sha256": "0283f8467279ad91e28e5a5a02e13819ca2a4c0b46df4d3fcbdc74c0dfb4b461",
+      "output": "waited = 0.0\r\nwaited = 0.5",
+      "stdout": "",
+      "stderr": "",
+      "exception_type": null,
+      "exception_message": null,
+      "syntax_errors": 0
+    },
+    {
+      "key": "update",
+      "mode": "public",
+      "text_sent": "waited = waited + 0.5",
+      "text_sent_sha256": "f6aedc09ab6ceb5d0f95e0d61253824298ab75841b97323f785808ab6cda5b4a",
+      "output": "waited = waited + 0.5",
+      "stdout": "",
+      "stderr": "",
+      "exception_type": null,
+      "exception_message": null,
+      "syntax_errors": 0
+    },
+    {
+      "key": "literal",
+      "mode": "visitor",
+      "text_sent": "0.5",
+      "text_sent_sha256": "d2cbad71ff333de67d07ec676e352ab7f38248eb69c942950157220607c55e84",
+      "output": "0.5",
+      "stdout": "",
+      "stderr": "",
+      "exception_type": null,
+      "exception_message": null,
+      "syntax_errors": 0,
+      "reached_eof": true
+    }
+  ],
+  "culture": "de-DE",
+  "decimal_separator": ",",
+  "group_separator": "."
+}

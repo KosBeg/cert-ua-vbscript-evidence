@@ -103,11 +103,14 @@ def read_timer(path):
     return table,hashlib.sha256(path.read_bytes()).hexdigest()
 
 
-def export_sarif(claims):
+def export_sarif(claims, *, legacy_order=False):
     artifacts=sorted({c.point.file_sha256 for c in claims})
+    version = (Path(__file__).resolve().parents[1] / "VERSION").read_text().strip()
     doc={"version":"2.1.0",
          "$schema":"https://docs.oasis-open.org/sarif/sarif/v2.1.0/errata01/os/schemas/sarif-schema-2.1.0.json",
-         "runs":[{"tool":{"driver":{"name":"Typed observation audit"}},
+         "runs":[{"tool":{"driver":{"name":"Typed observation audit","version":version,
+                  "informationUri":"https://github.com/KosBeg/cert-ua-vbscript-evidence",
+                  "rules":[{"id":"typed-observation","shortDescription":{"text":"Typed local state observation"}}]}},
                   "artifacts":[{"location":{"uri":"urn:sha256:"+x},"hashes":{"sha-256":x}} for x in artifacts],
                   "results":[]}]}
     def state(vals):
@@ -116,10 +119,14 @@ def export_sarif(claims):
         p=c.point
         loc={"physicalLocation":{"artifactLocation":{"index":artifacts.index(p.file_sha256)},
                                   "region":{"byteOffset":p.start,"byteLength":p.end-p.start}}}
-        flows=[{"location":loc,"state":state(c.inputs),"executionOrder":p.visit*2},
-               {"location":loc,"state":state(c.values),"executionOrder":p.visit*2+1}]
+        entry_order = p.visit * 2
+        observation_order = entry_order + 1
+        if not legacy_order and p.visit and p.side == "after":
+            observation_order += 1
+        flows=[{"location":loc,"state":state(c.inputs),"executionOrder":entry_order},
+               {"location":loc,"state":state(c.values),"executionOrder":observation_order}]
         doc["runs"][0]["results"].append(
-            {"level":"note","kind":"informational","message":{"text":c.producer},
+            {"ruleId":"typed-observation","ruleIndex":0,"level":"note","kind":"informational","message":{"text":c.producer},
              "locations":[loc],"codeFlows":[{"threadFlows":[{"locations":flows}]}],
              "properties":{"entry":c.key,"bulletin":p.bulletin,"mode":c.mode,"pointSide":p.side,
                            "profile":c.semantic_profile,"assumptions":list(c.assumptions),

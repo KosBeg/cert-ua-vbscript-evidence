@@ -1,0 +1,15 @@
+{
+  "expanded": 68,
+  "expanded_with_ascii_prefixes": 68,
+  "historical": 11,
+  "historical_with_ascii_prefixes": 11,
+  "files": 5,
+  "bulletins": 2,
+  "control_positions": 5,
+  "column_differences": [
+    9,
+    32
+  ],
+  "own_coordinate_matches": 12,
+  "copied_utf8_coordinate_mismatches": 7
+}

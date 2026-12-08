@@ -1,0 +1,248 @@
+{
+  "static_observations": [
+    {
+      "file": "9021d92a530bbb7b865d4842cc1b933e5b397d7a95c3f6a02db1c2512684222d",
+      "bulletin": "6318634",
+      "statement_site": "087981426061:5678-5690",
+      "statement_sha256": "b3c277b83c2dcdd3984d675650620187ca083d479ee23766aa1cf9c29fbad1ec",
+      "rhs_site": "087981426061:5688-5690",
+      "rhs_sha256": "624b60c58c9d8bfb6ff1886c2fd605d2adeb6ea4da576068201b6c6958ce93f4",
+      "statement_start": 5678,
+      "statement_end": 5690,
+      "rhs_start": 5688,
+      "rhs_end": 5690,
+      "label": "maxwait",
+      "value": "30",
+      "subtype": "Integer"
+    },
+    {
+      "file": "9021d92a530bbb7b865d4842cc1b933e5b397d7a95c3f6a02db1c2512684222d",
+      "bulletin": "6318634",
+      "statement_site": "087981426061:5697-5707",
+      "statement_sha256": "2ba0b34b7b31a898ecd23b350b70c7dbc6df407bdcb616c777f6fc169aab57a0",
+      "rhs_site": "087981426061:5706-5707",
+      "rhs_sha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+      "statement_start": 5697,
+      "statement_end": 5707,
+      "rhs_start": 5706,
+      "rhs_end": 5707,
+      "label": "waited",
+      "value": "0",
+      "subtype": "Integer"
+    },
+    {
+      "file": "3c6c0ed1ff12b5489a6838b7a9d4ab84bb8e2b5f0b46fb093b39b0f030b5ef16",
+      "bulletin": "6282902",
+      "statement_site": "687ec4159b78:4448-4472",
+      "statement_sha256": "95e4e0eb49f5c7ba4cd09d04ec556a5c039d6c1a5d26e8635328a9ea3ee6b6f4",
+      "rhs_site": "687ec4159b78:4462-4472",
+      "rhs_sha256": "02bfbb85ecfba2af2b10666975b823977df19167dcc946edfe22dd22feb8f547",
+      "statement_start": 4448,
+      "statement_end": 4472,
+      "rhs_start": 4462,
+      "rhs_end": 4472,
+      "label": "maxfilesize",
+      "value": "1073741824",
+      "subtype": "Long"
+    },
+    {
+      "file": "2e38f3413f88b38ac5f958de12e6fec37dd53de3f8fb1644172e112346e5ede2",
+      "bulletin": "6282902",
+      "statement_site": "aef0ff60a06a:4448-4472",
+      "statement_sha256": "95e4e0eb49f5c7ba4cd09d04ec556a5c039d6c1a5d26e8635328a9ea3ee6b6f4",
+      "rhs_site": "aef0ff60a06a:4462-4472",
+      "rhs_sha256": "02bfbb85ecfba2af2b10666975b823977df19167dcc946edfe22dd22feb8f547",
+      "statement_start": 4448,
+      "statement_end": 4472,
+      "rhs_start": 4462,
+      "rhs_end": 4472,
+      "label": "maxfilesize",
+      "value": "1073741824",
+      "subtype": "Long"
+    },
+    {
+      "file": "998b2d7d12aafe1aa99c17224cf157704b67853a58a0a6a00de776f2a2907b4a",
+      "bulletin": "37626",
+      "statement_site": "bc6932a04790:700-713",
+      "statement_sha256": "e552c2fd2ab993481725f59624cb8853b07f71240691a3818bc9dd20a0fa8aa4",
+      "rhs_site": "bc6932a04790:712-713",
+      "rhs_sha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+      "statement_start": 700,
+      "statement_end": 713,
+      "rhs_start": 712,
+      "rhs_end": 713,
+      "label": "ool0oo110o1",
+      "value": "0",
+      "subtype": "Integer"
+    },
+    {
+      "file": "9ff73802dfbfd20b78ab62ecc1a56bf739ecaf1475806a14ac6ccf02150adaa8",
+      "bulletin": "6318634",
+      "statement_site": "88af5d862489:5653-5665",
+      "statement_sha256": "b3c277b83c2dcdd3984d675650620187ca083d479ee23766aa1cf9c29fbad1ec",
+      "rhs_site": "88af5d862489:5663-5665",
+      "rhs_sha256": "624b60c58c9d8bfb6ff1886c2fd605d2adeb6ea4da576068201b6c6958ce93f4",
+      "statement_start": 5653,
+      "statement_end": 5665,
+      "rhs_start": 5663,
+      "rhs_end": 5665,
+      "label": "maxwait",
+      "value": "30",
+      "subtype": "Integer"
+    },
+    {
+      "file": "9ff73802dfbfd20b78ab62ecc1a56bf739ecaf1475806a14ac6ccf02150adaa8",
+      "bulletin": "6318634",
+      "statement_site": "88af5d862489:5672-5682",
+      "statement_sha256": "2ba0b34b7b31a898ecd23b350b70c7dbc6df407bdcb616c777f6fc169aab57a0",
+      "rhs_site": "88af5d862489:5681-5682",
+      "rhs_sha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+      "statement_start": 5672,
+      "statement_end": 5682,
+      "rhs_start": 5681,
+      "rhs_end": 5682,
+      "label": "waited",
+      "value": "0",
+      "subtype": "Integer"
+    },
+    {
+      "file": "3118b82c47b96140c7d6d51394a202ac0ad889f53431e2b7d11062260e691cc3",
+      "bulletin": "6318634",
+      "statement_site": "0aa3fda55678:5653-5665",
+      "statement_sha256": "b3c277b83c2dcdd3984d675650620187ca083d479ee23766aa1cf9c29fbad1ec",
+      "rhs_site": "0aa3fda55678:5663-5665",
+      "rhs_sha256": "624b60c58c9d8bfb6ff1886c2fd605d2adeb6ea4da576068201b6c6958ce93f4",
+      "statement_start": 5653,
+      "statement_end": 5665,
+      "rhs_start": 5663,
+      "rhs_end": 5665,
+      "label": "maxwait",
+      "value": "30",
+      "subtype": "Integer"
+    },
+    {
+      "file": "3118b82c47b96140c7d6d51394a202ac0ad889f53431e2b7d11062260e691cc3",
+      "bulletin": "6318634",
+      "statement_site": "0aa3fda55678:5672-5682",
+      "statement_sha256": "2ba0b34b7b31a898ecd23b350b70c7dbc6df407bdcb616c777f6fc169aab57a0",
+      "rhs_site": "0aa3fda55678:5681-5682",
+      "rhs_sha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+      "statement_start": 5672,
+      "statement_end": 5682,
+      "rhs_start": 5681,
+      "rhs_end": 5682,
+      "label": "waited",
+      "value": "0",
+      "subtype": "Integer"
+    }
+  ],
+  "conditional_positions_outside_static_denominator": [
+    "087981426061:5823-5844",
+    "88af5d862489:5798-5819",
+    "0aa3fda55678:5798-5819"
+  ],
+  "static_file_positions": {
+    "pairs": 36,
+    "equal_numbers": 10,
+    "equal_typed_numbers": 10,
+    "equal_named_typed_values": 7,
+    "different_files_equal_named_typed_values": 7,
+    "identical_rhs_regions": 0
+  },
+  "static_distinct_statement_bytes": {
+    "pairs": 6,
+    "equal_numbers": 1,
+    "equal_typed_numbers": 1,
+    "equal_named_typed_values": 0,
+    "different_files_equal_named_typed_values": 0,
+    "identical_rhs_regions": 0
+  },
+  "static_files": 6,
+  "static_bulletins": 3,
+  "distinct_statement_bytes": 4,
+  "independent_captures": [
+    {
+      "left": "C0",
+      "right": "C0",
+      "common": [
+        "waited"
+      ],
+      "value_and_type_equal_on_overlap": true,
+      "same_cut": true,
+      "same_instruction_region": true,
+      "admissible_union": true
+    },
+    {
+      "left": "S1.pre",
+      "right": "S1.pre",
+      "common": [
+        "waited"
+      ],
+      "value_and_type_equal_on_overlap": true,
+      "same_cut": true,
+      "same_instruction_region": true,
+      "admissible_union": true
+    },
+    {
+      "left": "S1.post",
+      "right": "S1.post",
+      "common": [
+        "waited"
+      ],
+      "value_and_type_equal_on_overlap": true,
+      "same_cut": true,
+      "same_instruction_region": true,
+      "admissible_union": true
+    },
+    {
+      "left": "S1.pre",
+      "right": "S1.post",
+      "common": [
+        "maxwait"
+      ],
+      "value_and_type_equal_on_overlap": true,
+      "same_cut": false,
+      "same_instruction_region": true,
+      "admissible_union": false,
+      "record_kind": "projection of the observed full state"
+    }
+  ],
+  "capture_sha256": [
+    "b79da689967cfa7d20e9ea4512e77978e7c8c97971a3aefd8ee470582886edbd",
+    "406cf9c9ec4c772f2581b3a20cb9e8fbd1869c3838d1a57b00e7a20e7259446d"
+  ],
+  "sarif_execution_order_comparison": [
+    {
+      "left": "C0/full",
+      "right": "C0/overlap",
+      "expected_from_capture": true,
+      "native_fields_original_order": true,
+      "native_fields_corrected_order": true,
+      "validated_claims": true
+    },
+    {
+      "left": "S1.pre/full",
+      "right": "S1.pre/overlap",
+      "expected_from_capture": true,
+      "native_fields_original_order": true,
+      "native_fields_corrected_order": true,
+      "validated_claims": true
+    },
+    {
+      "left": "S1.post/full",
+      "right": "S1.post/overlap",
+      "expected_from_capture": true,
+      "native_fields_original_order": true,
+      "native_fields_corrected_order": true,
+      "validated_claims": true
+    },
+    {
+      "left": "S1.pre/maxwait",
+      "right": "S1.post/maxwait",
+      "expected_from_capture": false,
+      "native_fields_original_order": true,
+      "native_fields_corrected_order": false,
+      "validated_claims": false
+    }
+  ]
+}

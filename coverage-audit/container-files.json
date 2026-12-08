@@ -1,0 +1,236 @@
+[
+  {
+    "report_id": "6276988",
+    "response_sha256": "e2c1678488c14fd936fe499ce3c98e4f6faf5282a7616a4781cd366886d0722d",
+    "official_url": "https://cert.gov.ua/article/6276988",
+    "title": "UAC-0184: Цільові атаки у відношенні українських військовослужбовців з використанням тематики рекрутингу до 3 ОШБр та ЦАХАЛ (CERT-UA#8386)",
+    "date": "06.01.2024",
+    "file_row": "34",
+    "name_as_published": "algo.hta",
+    "sha256": "57954ec0b9069cd82265d6d6dfa8da87cb5c96190ae9f7074d6f7a598fc4131c",
+    "md5": "7f5d66666298f35932a3eeb3a127fb1a",
+    "encoding": "8bit",
+    "format": "html",
+    "bytes": 56754,
+    "status": "verified",
+    "blocks": 1,
+    "markup": {
+      "accepted": 1
+    },
+    "counts": {
+      "statements": 2
+    },
+    "refusals": {
+      "chr_non_numeric": 3250
+    },
+    "structural_sha256": "b886cdf48c83ba8e239aff11ffc0898f7d95c605b31a217c1a0d4ce14db67001"
+  },
+  {
+    "report_id": "6276988",
+    "response_sha256": "e2c1678488c14fd936fe499ce3c98e4f6faf5282a7616a4781cd366886d0722d",
+    "official_url": "https://cert.gov.ua/article/6276988",
+    "title": "UAC-0184: Цільові атаки у відношенні українських військовослужбовців з використанням тематики рекрутингу до 3 ОШБр та ЦАХАЛ (CERT-UA#8386)",
+    "date": "06.01.2024",
+    "file_row": "36",
+    "name_as_published": "img2.hta",
+    "sha256": "91da2e363bda0f0ee453afb95cb908997c915c38b75d2ad3b4a92d8e001c462e",
+    "md5": "895c4252655b97ae8088b596b911cf91",
+    "encoding": "8bit",
+    "format": "html",
+    "bytes": 56665,
+    "status": "verified",
+    "blocks": 1,
+    "markup": {
+      "accepted": 1
+    },
+    "counts": {
+      "statements": 2
+    },
+    "refusals": {
+      "chr_non_numeric": 3225
+    },
+    "structural_sha256": "989c252c090f538988365352859432ff8efb9f973559858266766a21dd35bcac"
+  },
+  {
+    "report_id": "6276988",
+    "response_sha256": "e2c1678488c14fd936fe499ce3c98e4f6faf5282a7616a4781cd366886d0722d",
+    "official_url": "https://cert.gov.ua/article/6276988",
+    "title": "UAC-0184: Цільові атаки у відношенні українських військовослужбовців з використанням тематики рекрутингу до 3 ОШБр та ЦАХАЛ (CERT-UA#8386)",
+    "date": "06.01.2024",
+    "file_row": "37",
+    "name_as_published": "img3.hta",
+    "sha256": "0cea7d2fb0500acccdc53a33887f51f63ac2af96275e7b7090f3977e31626191",
+    "md5": "630e9c4728f909924e7dc05a08490594",
+    "encoding": "8bit",
+    "format": "html",
+    "bytes": 55802,
+    "status": "verified",
+    "blocks": 1,
+    "markup": {
+      "accepted": 1
+    },
+    "counts": {
+      "statements": 2
+    },
+    "refusals": {
+      "chr_non_numeric": 3195
+    },
+    "structural_sha256": "453ffdc73697ce717441e13c29362dc0d1bb7c0ae595c1bf065223d3e1b12f94"
+  },
+  {
+    "report_id": "6276988",
+    "response_sha256": "e2c1678488c14fd936fe499ce3c98e4f6faf5282a7616a4781cd366886d0722d",
+    "official_url": "https://cert.gov.ua/article/6276988",
+    "title": "UAC-0184: Цільові атаки у відношенні українських військовослужбовців з використанням тематики рекрутингу до 3 ОШБр та ЦАХАЛ (CERT-UA#8386)",
+    "date": "06.01.2024",
+    "file_row": "38",
+    "name_as_published": "img4.hta",
+    "sha256": "a103ec088ffbff8dee99f32a62e052170219b95fcf655734f7a29332428427de",
+    "md5": "fd763db6b8253349411116b75e63a636",
+    "encoding": "8bit",
+    "format": "html",
+    "bytes": 56041,
+    "status": "verified",
+    "blocks": 1,
+    "markup": {
+      "accepted": 1
+    },
+    "counts": {
+      "statements": 2
+    },
+    "refusals": {
+      "chr_non_numeric": 3220
+    },
+    "structural_sha256": "2a3fca965a2119c9eb0fd3f426917b035e387ff4d36c8345afd4bf495966b92e"
+  },
+  {
+    "report_id": "6276988",
+    "response_sha256": "e2c1678488c14fd936fe499ce3c98e4f6faf5282a7616a4781cd366886d0722d",
+    "official_url": "https://cert.gov.ua/article/6276988",
+    "title": "UAC-0184: Цільові атаки у відношенні українських військовослужбовців з використанням тематики рекрутингу до 3 ОШБр та ЦАХАЛ (CERT-UA#8386)",
+    "date": "06.01.2024",
+    "file_row": "39",
+    "name_as_published": "img5.hta",
+    "sha256": "9e9028eafe847837290a41f3e3bf73f603b915d26dafa5ba7fa47938463e4b00",
+    "md5": "734731fb57c9124655772e6f7ee580ac",
+    "encoding": "8bit",
+    "format": "html",
+    "bytes": 57020,
+    "status": "verified",
+    "blocks": 1,
+    "markup": {
+      "accepted": 1
+    },
+    "counts": {
+      "statements": 2
+    },
+    "refusals": {
+      "chr_non_numeric": 3230
+    },
+    "structural_sha256": "3e8ffdd5330273b6716b460422cdcfebcee51aa8a3c1b2e2fc20848654aafd35"
+  },
+  {
+    "report_id": "6276988",
+    "response_sha256": "e2c1678488c14fd936fe499ce3c98e4f6faf5282a7616a4781cd366886d0722d",
+    "official_url": "https://cert.gov.ua/article/6276988",
+    "title": "UAC-0184: Цільові атаки у відношенні українських військовослужбовців з використанням тематики рекрутингу до 3 ОШБр та ЦАХАЛ (CERT-UA#8386)",
+    "date": "06.01.2024",
+    "file_row": "40",
+    "name_as_published": "img6.hta",
+    "sha256": "6df3e07090795dfeb1980f4a1627f66981d4aaaafd820306d48788974fe5e6b2",
+    "md5": "c5a3a487f4e8d5a43ed6e2ac43125174",
+    "encoding": "8bit",
+    "format": "html",
+    "bytes": 55540,
+    "status": "verified",
+    "blocks": 1,
+    "markup": {
+      "accepted": 1
+    },
+    "counts": {
+      "statements": 2
+    },
+    "refusals": {
+      "chr_non_numeric": 3178
+    },
+    "structural_sha256": "b4e049377c23bc3ef7cec5a953205f925262457caee670ee9518057aa4a98ab0"
+  },
+  {
+    "report_id": "6276988",
+    "response_sha256": "e2c1678488c14fd936fe499ce3c98e4f6faf5282a7616a4781cd366886d0722d",
+    "official_url": "https://cert.gov.ua/article/6276988",
+    "title": "UAC-0184: Цільові атаки у відношенні українських військовослужбовців з використанням тематики рекрутингу до 3 ОШБр та ЦАХАЛ (CERT-UA#8386)",
+    "date": "06.01.2024",
+    "file_row": "41",
+    "name_as_published": "img7.hta",
+    "sha256": "1c8d8811adfbf6c756f3c3e306a1001648d2a160c8628f1644b5aa1ea96be329",
+    "md5": "18687ba07a3d3d84a2acc40f27e0f950",
+    "encoding": "8bit",
+    "format": "html",
+    "bytes": 56191,
+    "status": "verified",
+    "blocks": 1,
+    "markup": {
+      "accepted": 1
+    },
+    "counts": {
+      "statements": 2
+    },
+    "refusals": {
+      "chr_non_numeric": 3201
+    },
+    "structural_sha256": "7eb9642a7c85c1d21f4c174f318269560cdc15f9267c33ad11eee680cc13dcd8"
+  },
+  {
+    "report_id": "6276988",
+    "response_sha256": "e2c1678488c14fd936fe499ce3c98e4f6faf5282a7616a4781cd366886d0722d",
+    "official_url": "https://cert.gov.ua/article/6276988",
+    "title": "UAC-0184: Цільові атаки у відношенні українських військовослужбовців з використанням тематики рекрутингу до 3 ОШБр та ЦАХАЛ (CERT-UA#8386)",
+    "date": "06.01.2024",
+    "file_row": "42",
+    "name_as_published": "img8.hta",
+    "sha256": "4df0fff22e4b5bf69a71136c7cc4345eef38df9d60cca69baad41049b775eff3",
+    "md5": "9c74d18b149e1eed4633afcc0e957d5b",
+    "encoding": "8bit",
+    "format": "html",
+    "bytes": 58705,
+    "status": "verified",
+    "blocks": 1,
+    "markup": {
+      "accepted": 1
+    },
+    "counts": {
+      "statements": 2
+    },
+    "refusals": {
+      "chr_non_numeric": 3248
+    },
+    "structural_sha256": "85ddfffde11d619f72096ab8e0d549be605075eb1a1fee13bd233a5ac57a79a1"
+  },
+  {
+    "report_id": "6276988",
+    "response_sha256": "e2c1678488c14fd936fe499ce3c98e4f6faf5282a7616a4781cd366886d0722d",
+    "official_url": "https://cert.gov.ua/article/6276988",
+    "title": "UAC-0184: Цільові атаки у відношенні українських військовослужбовців з використанням тематики рекрутингу до 3 ОШБр та ЦАХАЛ (CERT-UA#8386)",
+    "date": "06.01.2024",
+    "file_row": "49",
+    "name_as_published": "6.hta",
+    "sha256": "8963e1c87200d0b900f558c1968428dc3a1f05748ddeff0150297aa33d14ff88",
+    "md5": "9b777d69b018701ec5ad19ae3f06553f",
+    "encoding": "8bit",
+    "format": "html",
+    "bytes": 55591,
+    "status": "verified",
+    "blocks": 1,
+    "markup": {
+      "accepted": 1
+    },
+    "counts": {
+      "statements": 2
+    },
+    "refusals": {
+      "chr_non_numeric": 3163
+    },
+    "structural_sha256": "2a5c5e843d7c98147626bd2479830fe9d6497b7085bdc17cffbed7c92a5194b9"
+  }
+]

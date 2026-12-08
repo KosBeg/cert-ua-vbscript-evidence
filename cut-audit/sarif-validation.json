@@ -1,0 +1,80 @@
+{
+  "tool": "SARIF Multitool 5.8.0+33e5e287d4136acf2b1358c6cee0671126d61e6c",
+  "configuration": "default",
+  "rule_kind": "Sarif",
+  "documents": {
+    "historical geometry": {
+      "document": "coordinate-audit/baseline/observations.sarif",
+      "exit": 0,
+      "diagnostics": [
+        {
+          "rule": "SARIF2005",
+          "level": "warning",
+          "count": 2
+        }
+      ]
+    },
+    "paired corrected regions": {
+      "document": "coordinate-audit/historical-byte-regions-verified.sarif",
+      "exit": 0,
+      "diagnostics": [
+        {
+          "rule": "SARIF2005",
+          "level": "warning",
+          "count": 2
+        }
+      ]
+    },
+    "corrected primary output": {
+      "document": "sites/observations.sarif",
+      "exit": 0,
+      "diagnostics": []
+    },
+    "historical order with controlled metadata": {
+      "document": "cut-audit/historical-order.sarif",
+      "exit": 0,
+      "diagnostics": []
+    },
+    "verified order": {
+      "document": "cut-audit/verified-order.sarif",
+      "exit": 0,
+      "diagnostics": []
+    },
+    "native state audit": {
+      "document": "state-audit/claims.sarif",
+      "exit": 0,
+      "diagnostics": []
+    },
+    "phase audit": {
+      "document": "phase/phase.sarif",
+      "exit": 0,
+      "diagnostics": []
+    },
+    "region audit": {
+      "document": "coordinate-audit/regions.sarif",
+      "exit": 0,
+      "diagnostics": []
+    },
+    "conditional relative regions": {
+      "document": "coordinate-audit/relative-repair/conditional.sarif",
+      "exit": 0,
+      "diagnostics": [
+        {
+          "rule": "SARIF2005",
+          "level": "warning",
+          "count": 2
+        }
+      ]
+    },
+    "independent codeFlow order": {
+      "document": "cut-audit/scope/local-order.sarif",
+      "exit": 0,
+      "diagnostics": []
+    },
+    "calibrated codeFlow order": {
+      "document": "cut-audit/scope/calibrated-order.sarif",
+      "exit": 0,
+      "diagnostics": []
+    }
+  }
+}

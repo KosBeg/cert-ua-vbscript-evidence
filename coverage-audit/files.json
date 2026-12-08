@@ -1,0 +1,102 @@
+[
+  {
+    "report_id": "5158006",
+    "response_sha256": "25606be02699faab7a4e249ba74985490a932b32f81fb021655a645c64a74d28",
+    "official_url": "https://cert.gov.ua/article/5158006",
+    "title": "Кібератака UAC-0006: розповсюдження SmokeLoader з використанням електронних листів і тематики \"рахунків\" (CERT-UA#6999)",
+    "date": "13.07.2023",
+    "status": "verified",
+    "md5": "bcf668ef90851c26d0413a3be51d7082",
+    "sha256": "7ce9d6aba2f689b9fe636f0bc29cd7202608d0f84730b49ab3a894e0eecb6334",
+    "size": 23423,
+    "encoding": "8bit",
+    "class": "code",
+    "blocks": 1,
+    "statements": 14,
+    "dup_spans": 0,
+    "stmt_starts_with_control": 3,
+    "structural_sha256": "02d3932674eb9010805c78e4e0c8a71dcfe740f7d97dcc4c9fb751786c6939b1",
+    "positions": 0,
+    "refusals": {
+      "non_numeric_rhs": 7,
+      "for_non_numeric": 2,
+      "chr_non_numeric": 1
+    },
+    "languages": "VBScript through authenticated text"
+  },
+  {
+    "report_id": "5158006",
+    "response_sha256": "25606be02699faab7a4e249ba74985490a932b32f81fb021655a645c64a74d28",
+    "official_url": "https://cert.gov.ua/article/5158006",
+    "title": "Кібератака UAC-0006: розповсюдження SmokeLoader з використанням електронних листів і тематики \"рахунків\" (CERT-UA#6999)",
+    "date": "13.07.2023",
+    "status": "verified",
+    "md5": "9a79863be1426df5171f84de924470ec",
+    "sha256": "da07c6e72b5dbab781d70013d066acbf5052f603534f6f084bb77578b0a51c39",
+    "size": 23545,
+    "encoding": "8bit",
+    "class": "code",
+    "blocks": 1,
+    "statements": 14,
+    "dup_spans": 0,
+    "stmt_starts_with_control": 3,
+    "structural_sha256": "02d3932674eb9010805c78e4e0c8a71dcfe740f7d97dcc4c9fb751786c6939b1",
+    "positions": 0,
+    "refusals": {
+      "non_numeric_rhs": 7,
+      "for_non_numeric": 2,
+      "chr_non_numeric": 1
+    },
+    "languages": "VBScript through authenticated text"
+  },
+  {
+    "report_id": "6281009",
+    "response_sha256": "e939dd52f8c9d7987a1e9358f1bf94874f16462016ac52e107bea04277cef286",
+    "official_url": "https://cert.gov.ua/article/6281009",
+    "title": "Тріада UAC-0050: кібершпигунство, фінансові злочини, інформаційно-психологічні операції",
+    "date": "15.10.2024",
+    "status": "verified",
+    "md5": "cf229a487670d264355f4511a3ce2886",
+    "sha256": "db2ebd4553854780e6f3d40204c4f57a975b8ee5693e7d36df01626810e34e91",
+    "size": 15495,
+    "encoding": "8bit",
+    "class": "code",
+    "blocks": 1,
+    "statements": 256,
+    "dup_spans": 0,
+    "stmt_starts_with_control": 4,
+    "local_simple_condition": 1,
+    "structural_sha256": "38b7466f36c39f2e89ca7a752600ebf58e2428427061788d3081473f5f60004f",
+    "positions": 0,
+    "refusals": {
+      "non_numeric_rhs": 65,
+      "chr_non_numeric": 2
+    },
+    "languages": "VBScript through authenticated text"
+  },
+  {
+    "report_id": "6281009",
+    "response_sha256": "e939dd52f8c9d7987a1e9358f1bf94874f16462016ac52e107bea04277cef286",
+    "official_url": "https://cert.gov.ua/article/6281009",
+    "title": "Тріада UAC-0050: кібершпигунство, фінансові злочини, інформаційно-психологічні операції",
+    "date": "15.10.2024",
+    "status": "verified",
+    "md5": "3ab49c12b0bfcbb323bb5a1d340107ff",
+    "sha256": "333773edb783ec93040e6cf60f1873095f59606ae6dd376128bf44111551fe36",
+    "size": 15428,
+    "encoding": "8bit",
+    "class": "code",
+    "blocks": 1,
+    "statements": 253,
+    "dup_spans": 0,
+    "stmt_starts_with_control": 4,
+    "local_simple_condition": 1,
+    "structural_sha256": "9178814e62de03ee21dd22ccef980afa2bdb30aeff5ce0b961d1aa00b4c62108",
+    "positions": 0,
+    "refusals": {
+      "non_numeric_rhs": 65,
+      "chr_non_numeric": 2
+    },
+    "languages": "VBScript through authenticated text"
+  }
+]

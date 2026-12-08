@@ -1,0 +1,6 @@
+ENV	5.812	VBScript	5.8.16384
+C0	maxWait	30	2	waited	0	2
+S1.pre	maxWait	30	2	waited	0	2
+S1.post	maxWait	30	2	waited	0.5	5
+S2.pre	maxWait	30	2	waited	0.5	5
+S2.post	maxWait	30	2	waited	1	5

@@ -1,0 +1,49 @@
+{
+  "exact_quotient": {
+    "integer": {
+      "positions": 54,
+      "different_from_host": 7
+    }
+  },
+  "integer_ratio_rounding": {
+    "equal": 47,
+    "below": 2,
+    "above": 5
+  },
+  "by_version": {
+    "1.0.0": {
+      "archived_outputs_repeated": 54,
+      "assemblies": [
+        {
+          "name": "vbSparkle",
+          "identity": "vbSparkle, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+          "informationalVersion": "1.0.0",
+          "sha256": "c81c3ef2e019027ce7f8f4e1c16e4b2cea68a315a61b515e45d82b85391e8da0"
+        },
+        {
+          "name": "MathNet.Symbolics",
+          "identity": "MathNet.Symbolics, Version=0.21.0.0, Culture=neutral, PublicKeyToken=null",
+          "informationalVersion": "0.21.0",
+          "sha256": "a994c5fdab0b987b783ecc51f533fe9c7ff72e447bbd3afc3d11f7b6a972fdf1"
+        }
+      ]
+    },
+    "1.2.1.1": {
+      "archived_outputs_repeated": 54,
+      "assemblies": [
+        {
+          "name": "vbSparkle",
+          "identity": "vbSparkle, Version=1.2.1.1, Culture=neutral, PublicKeyToken=null",
+          "informationalVersion": "1.2.1.1+d342d4cc136286c4c81c389ff78b1361833bd601",
+          "sha256": "9a31446670cb62649e9bc46c19a0d900a543edc74de6182cc9a6bbfe70ae602b"
+        },
+        {
+          "name": "MathNet.Symbolics",
+          "identity": "MathNet.Symbolics, Version=0.25.0.0, Culture=neutral, PublicKeyToken=null",
+          "informationalVersion": "0.25+895787993f107be007dd18fa705f77df9aeb563e",
+          "sha256": "52b02c4eb34d54638746f7089b26374cd17c7b9740b8482f5743b8b2a778dc95"
+        }
+      ]
+    }
+  }
+}

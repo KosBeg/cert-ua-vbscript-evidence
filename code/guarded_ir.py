@@ -29,13 +29,16 @@ class Instruction:
 
 
 class SourceParser(Parser):
-    """Preserve the textual argument to CLng until the conversion instruction."""
+    """Distinguish a bare hexadecimal literal from text converted with CLng."""
 
     def atom(self):
         token, digits = self.peek()
         if token == "hex":
             self.take()
             return ("hex_call", digits)
+        if token == "barehex":
+            _, value = super().atom()
+            return ("bare_hex", value)
         return super().atom()
 
 
@@ -100,6 +103,8 @@ def analyze(expr: str, bindings: Mapping[str, Val]) -> tuple[Val, tuple[Instruct
             raise Abstain("expression exceeds supported depth")
         if kind == "lit":
             return emit("literal", (), path, node[1])
+        if kind == "bare_hex":
+            return emit("literal.hex", (), path, node[1])
         if kind == "hex_call":
             text = emit("literal", (), path + (0,), HexText("&H" + node[1]))
             return emit("convert.hex", (text,), path)

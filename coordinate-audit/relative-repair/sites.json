@@ -1,0 +1,455 @@
+[
+  {
+    "region": {
+      "byteOffset": 5688,
+      "byteLength": 2,
+      "startLine": 68,
+      "startColumn": 16,
+      "endLine": 68,
+      "endColumn": 18
+    },
+    "scope": 0,
+    "file": "9021d92a530bbb7b865d4842cc1b933e5b397d7a95c3f6a02db1c2512684222d",
+    "span_sha256": "624b60c58c9d8bfb6ff1886c2fd605d2adeb6ea4da576068201b6c6958ce93f4",
+    "candidate_offsets": {
+      "utf-8": {
+        "text_begin": [
+          68,
+          16
+        ],
+        "text_end": [
+          68,
+          18
+        ],
+        "char_offset": 5656,
+        "char_length": 2
+      },
+      "latin-1": {
+        "text_begin": [
+          68,
+          16
+        ],
+        "text_end": [
+          68,
+          18
+        ],
+        "char_offset": 5688,
+        "char_length": 2
+      }
+    }
+  },
+  {
+    "region": {
+      "byteOffset": 5706,
+      "byteLength": 1,
+      "startLine": 69,
+      "startColumn": 15,
+      "endLine": 69,
+      "endColumn": 16
+    },
+    "scope": 1,
+    "file": "9021d92a530bbb7b865d4842cc1b933e5b397d7a95c3f6a02db1c2512684222d",
+    "span_sha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+    "candidate_offsets": {
+      "utf-8": {
+        "text_begin": [
+          69,
+          15
+        ],
+        "text_end": [
+          69,
+          16
+        ],
+        "char_offset": 5674,
+        "char_length": 1
+      },
+      "latin-1": {
+        "text_begin": [
+          69,
+          15
+        ],
+        "text_end": [
+          69,
+          16
+        ],
+        "char_offset": 5706,
+        "char_length": 1
+      }
+    }
+  },
+  {
+    "region": {
+      "byteOffset": 5832,
+      "byteLength": 12,
+      "startLine": 72,
+      "startColumn": 16,
+      "endLine": 72,
+      "endColumn": 28
+    },
+    "scope": 2,
+    "file": "9021d92a530bbb7b865d4842cc1b933e5b397d7a95c3f6a02db1c2512684222d",
+    "span_sha256": "0d9c71d32d52d29019ef37e1198caefb64a23dcf33eb925dbe9aae86923c76be",
+    "candidate_offsets": {
+      "utf-8": {
+        "text_begin": [
+          72,
+          16
+        ],
+        "text_end": [
+          72,
+          28
+        ],
+        "char_offset": 5800,
+        "char_length": 12
+      },
+      "latin-1": {
+        "text_begin": [
+          72,
+          16
+        ],
+        "text_end": [
+          72,
+          28
+        ],
+        "char_offset": 5832,
+        "char_length": 12
+      }
+    }
+  },
+  {
+    "region": {
+      "byteOffset": 5663,
+      "byteLength": 2,
+      "startLine": 68,
+      "startColumn": 16,
+      "endLine": 68,
+      "endColumn": 18
+    },
+    "scope": 3,
+    "file": "3118b82c47b96140c7d6d51394a202ac0ad889f53431e2b7d11062260e691cc3",
+    "span_sha256": "624b60c58c9d8bfb6ff1886c2fd605d2adeb6ea4da576068201b6c6958ce93f4",
+    "candidate_offsets": {
+      "utf-8": {
+        "text_begin": [
+          68,
+          16
+        ],
+        "text_end": [
+          68,
+          18
+        ],
+        "char_offset": 5646,
+        "char_length": 2
+      },
+      "latin-1": {
+        "text_begin": [
+          68,
+          16
+        ],
+        "text_end": [
+          68,
+          18
+        ],
+        "char_offset": 5663,
+        "char_length": 2
+      }
+    }
+  },
+  {
+    "region": {
+      "byteOffset": 5681,
+      "byteLength": 1,
+      "startLine": 69,
+      "startColumn": 15,
+      "endLine": 69,
+      "endColumn": 16
+    },
+    "scope": 4,
+    "file": "3118b82c47b96140c7d6d51394a202ac0ad889f53431e2b7d11062260e691cc3",
+    "span_sha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+    "candidate_offsets": {
+      "utf-8": {
+        "text_begin": [
+          69,
+          15
+        ],
+        "text_end": [
+          69,
+          16
+        ],
+        "char_offset": 5664,
+        "char_length": 1
+      },
+      "latin-1": {
+        "text_begin": [
+          69,
+          15
+        ],
+        "text_end": [
+          69,
+          16
+        ],
+        "char_offset": 5681,
+        "char_length": 1
+      }
+    }
+  },
+  {
+    "region": {
+      "byteOffset": 5807,
+      "byteLength": 12,
+      "startLine": 72,
+      "startColumn": 16,
+      "endLine": 72,
+      "endColumn": 28
+    },
+    "scope": 5,
+    "file": "3118b82c47b96140c7d6d51394a202ac0ad889f53431e2b7d11062260e691cc3",
+    "span_sha256": "0d9c71d32d52d29019ef37e1198caefb64a23dcf33eb925dbe9aae86923c76be",
+    "candidate_offsets": {
+      "utf-8": {
+        "text_begin": [
+          72,
+          16
+        ],
+        "text_end": [
+          72,
+          28
+        ],
+        "char_offset": 5790,
+        "char_length": 12
+      },
+      "latin-1": {
+        "text_begin": [
+          72,
+          16
+        ],
+        "text_end": [
+          72,
+          28
+        ],
+        "char_offset": 5807,
+        "char_length": 12
+      }
+    }
+  },
+  {
+    "region": {
+      "byteOffset": 4462,
+      "byteLength": 10,
+      "startLine": 118,
+      "startColumn": 15,
+      "endLine": 118,
+      "endColumn": 25
+    },
+    "scope": 6,
+    "file": "3c6c0ed1ff12b5489a6838b7a9d4ab84bb8e2b5f0b46fb093b39b0f030b5ef16",
+    "span_sha256": "02bfbb85ecfba2af2b10666975b823977df19167dcc946edfe22dd22feb8f547",
+    "candidate_offsets": {
+      "utf-8": {
+        "text_begin": [
+          118,
+          15
+        ],
+        "text_end": [
+          118,
+          25
+        ],
+        "char_offset": 4203,
+        "char_length": 10
+      },
+      "cp1251": {
+        "text_begin": [
+          118,
+          15
+        ],
+        "text_end": [
+          118,
+          25
+        ],
+        "char_offset": 4462,
+        "char_length": 10
+      },
+      "latin-1": {
+        "text_begin": [
+          118,
+          15
+        ],
+        "text_end": [
+          118,
+          25
+        ],
+        "char_offset": 4462,
+        "char_length": 10
+      }
+    }
+  },
+  {
+    "region": {
+      "byteOffset": 5663,
+      "byteLength": 2,
+      "startLine": 68,
+      "startColumn": 16,
+      "endLine": 68,
+      "endColumn": 18
+    },
+    "scope": 7,
+    "file": "9ff73802dfbfd20b78ab62ecc1a56bf739ecaf1475806a14ac6ccf02150adaa8",
+    "span_sha256": "624b60c58c9d8bfb6ff1886c2fd605d2adeb6ea4da576068201b6c6958ce93f4",
+    "candidate_offsets": {
+      "utf-8": {
+        "text_begin": [
+          68,
+          16
+        ],
+        "text_end": [
+          68,
+          18
+        ],
+        "char_offset": 5639,
+        "char_length": 2
+      },
+      "latin-1": {
+        "text_begin": [
+          68,
+          16
+        ],
+        "text_end": [
+          68,
+          18
+        ],
+        "char_offset": 5663,
+        "char_length": 2
+      }
+    }
+  },
+  {
+    "region": {
+      "byteOffset": 5681,
+      "byteLength": 1,
+      "startLine": 69,
+      "startColumn": 15,
+      "endLine": 69,
+      "endColumn": 16
+    },
+    "scope": 8,
+    "file": "9ff73802dfbfd20b78ab62ecc1a56bf739ecaf1475806a14ac6ccf02150adaa8",
+    "span_sha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+    "candidate_offsets": {
+      "utf-8": {
+        "text_begin": [
+          69,
+          15
+        ],
+        "text_end": [
+          69,
+          16
+        ],
+        "char_offset": 5657,
+        "char_length": 1
+      },
+      "latin-1": {
+        "text_begin": [
+          69,
+          15
+        ],
+        "text_end": [
+          69,
+          16
+        ],
+        "char_offset": 5681,
+        "char_length": 1
+      }
+    }
+  },
+  {
+    "region": {
+      "byteOffset": 5807,
+      "byteLength": 12,
+      "startLine": 72,
+      "startColumn": 16,
+      "endLine": 72,
+      "endColumn": 28
+    },
+    "scope": 9,
+    "file": "9ff73802dfbfd20b78ab62ecc1a56bf739ecaf1475806a14ac6ccf02150adaa8",
+    "span_sha256": "0d9c71d32d52d29019ef37e1198caefb64a23dcf33eb925dbe9aae86923c76be",
+    "candidate_offsets": {
+      "utf-8": {
+        "text_begin": [
+          72,
+          16
+        ],
+        "text_end": [
+          72,
+          28
+        ],
+        "char_offset": 5783,
+        "char_length": 12
+      },
+      "latin-1": {
+        "text_begin": [
+          72,
+          16
+        ],
+        "text_end": [
+          72,
+          28
+        ],
+        "char_offset": 5807,
+        "char_length": 12
+      }
+    }
+  },
+  {
+    "region": {
+      "byteOffset": 4462,
+      "byteLength": 10,
+      "startLine": 118,
+      "startColumn": 15,
+      "endLine": 118,
+      "endColumn": 25
+    },
+    "scope": 10,
+    "file": "2e38f3413f88b38ac5f958de12e6fec37dd53de3f8fb1644172e112346e5ede2",
+    "span_sha256": "02bfbb85ecfba2af2b10666975b823977df19167dcc946edfe22dd22feb8f547",
+    "candidate_offsets": {
+      "utf-8": {
+        "text_begin": [
+          118,
+          15
+        ],
+        "text_end": [
+          118,
+          25
+        ],
+        "char_offset": 4203,
+        "char_length": 10
+      },
+      "cp1251": {
+        "text_begin": [
+          118,
+          15
+        ],
+        "text_end": [
+          118,
+          25
+        ],
+        "char_offset": 4462,
+        "char_length": 10
+      },
+      "latin-1": {
+        "text_begin": [
+          118,
+          15
+        ],
+        "text_end": [
+          118,
+          25
+        ],
+        "char_offset": 4462,
+        "char_length": 10
+      }
+    }
+  }
+]

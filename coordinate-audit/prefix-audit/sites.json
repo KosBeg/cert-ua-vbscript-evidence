@@ -1,0 +1,224 @@
+{
+  "expanded": 68,
+  "expanded_with_ascii_prefixes": 68,
+  "historical": 11,
+  "historical_with_ascii_prefixes": 11,
+  "files": 5,
+  "bulletins": 2,
+  "controls": [
+    {
+      "source": "2e38f3413f88b38ac5f958de12e6fec37dd53de3f8fb1644172e112346e5ede2",
+      "bulletin": "6282902",
+      "byte_span": [
+        4548,
+        4549
+      ],
+      "span_sha256": "ba5ec51d07a4ac0e951608704431d59a02b21a4e951acc10505a8dc407c501ee",
+      "role": "punctuation after a multibyte prefix",
+      "alternatives": {
+        "utf-8": {
+          "text_begin": [
+            118,
+            69
+          ],
+          "text_end": [
+            118,
+            70
+          ],
+          "char_offset": 4257,
+          "char_length": 1
+        },
+        "cp1251": {
+          "text_begin": [
+            118,
+            101
+          ],
+          "text_end": [
+            118,
+            102
+          ],
+          "char_offset": 4548,
+          "char_length": 1
+        },
+        "latin-1": {
+          "text_begin": [
+            118,
+            101
+          ],
+          "text_end": [
+            118,
+            102
+          ],
+          "char_offset": 4548,
+          "char_length": 1
+        }
+      },
+      "relative_agreement": false,
+      "absolute_agreement": false
+    },
+    {
+      "source": "3118b82c47b96140c7d6d51394a202ac0ad889f53431e2b7d11062260e691cc3",
+      "bulletin": "6318634",
+      "byte_span": [
+        1113,
+        1114
+      ],
+      "span_sha256": "ba5ec51d07a4ac0e951608704431d59a02b21a4e951acc10505a8dc407c501ee",
+      "role": "punctuation after a multibyte prefix",
+      "alternatives": {
+        "utf-8": {
+          "text_begin": [
+            3,
+            1057
+          ],
+          "text_end": [
+            3,
+            1058
+          ],
+          "char_offset": 1104,
+          "char_length": 1
+        },
+        "latin-1": {
+          "text_begin": [
+            3,
+            1066
+          ],
+          "text_end": [
+            3,
+            1067
+          ],
+          "char_offset": 1113,
+          "char_length": 1
+        }
+      },
+      "relative_agreement": false,
+      "absolute_agreement": false
+    },
+    {
+      "source": "3c6c0ed1ff12b5489a6838b7a9d4ab84bb8e2b5f0b46fb093b39b0f030b5ef16",
+      "bulletin": "6282902",
+      "byte_span": [
+        4548,
+        4549
+      ],
+      "span_sha256": "ba5ec51d07a4ac0e951608704431d59a02b21a4e951acc10505a8dc407c501ee",
+      "role": "punctuation after a multibyte prefix",
+      "alternatives": {
+        "utf-8": {
+          "text_begin": [
+            118,
+            69
+          ],
+          "text_end": [
+            118,
+            70
+          ],
+          "char_offset": 4257,
+          "char_length": 1
+        },
+        "cp1251": {
+          "text_begin": [
+            118,
+            101
+          ],
+          "text_end": [
+            118,
+            102
+          ],
+          "char_offset": 4548,
+          "char_length": 1
+        },
+        "latin-1": {
+          "text_begin": [
+            118,
+            101
+          ],
+          "text_end": [
+            118,
+            102
+          ],
+          "char_offset": 4548,
+          "char_length": 1
+        }
+      },
+      "relative_agreement": false,
+      "absolute_agreement": false
+    },
+    {
+      "source": "9021d92a530bbb7b865d4842cc1b933e5b397d7a95c3f6a02db1c2512684222d",
+      "bulletin": "6318634",
+      "byte_span": [
+        1113,
+        1114
+      ],
+      "span_sha256": "ba5ec51d07a4ac0e951608704431d59a02b21a4e951acc10505a8dc407c501ee",
+      "role": "punctuation after a multibyte prefix",
+      "alternatives": {
+        "utf-8": {
+          "text_begin": [
+            3,
+            1057
+          ],
+          "text_end": [
+            3,
+            1058
+          ],
+          "char_offset": 1104,
+          "char_length": 1
+        },
+        "latin-1": {
+          "text_begin": [
+            3,
+            1066
+          ],
+          "text_end": [
+            3,
+            1067
+          ],
+          "char_offset": 1113,
+          "char_length": 1
+        }
+      },
+      "relative_agreement": false,
+      "absolute_agreement": false
+    },
+    {
+      "source": "9ff73802dfbfd20b78ab62ecc1a56bf739ecaf1475806a14ac6ccf02150adaa8",
+      "bulletin": "6318634",
+      "byte_span": [
+        1113,
+        1114
+      ],
+      "span_sha256": "ba5ec51d07a4ac0e951608704431d59a02b21a4e951acc10505a8dc407c501ee",
+      "role": "punctuation after a multibyte prefix",
+      "alternatives": {
+        "utf-8": {
+          "text_begin": [
+            3,
+            1057
+          ],
+          "text_end": [
+            3,
+            1058
+          ],
+          "char_offset": 1104,
+          "char_length": 1
+        },
+        "latin-1": {
+          "text_begin": [
+            3,
+            1066
+          ],
+          "text_end": [
+            3,
+            1067
+          ],
+          "char_offset": 1113,
+          "char_length": 1
+        }
+      },
+      "relative_agreement": false,
+      "absolute_agreement": false
+    }
+  ]
+}

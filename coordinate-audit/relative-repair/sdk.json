@@ -1,0 +1,222 @@
+{
+  "sdkVersion": "5.8.0\u002B33e5e287d4136acf2b1358c6cee0671126d61e6c",
+  "sdkSha256": "30575bb72af54b22dc72d9964a3954648fd11ba0bce268c7f512d47bedfbe025",
+  "cases": [
+    {
+      "id": 0,
+      "group": "relative-repair",
+      "sdkReturnedInput": true,
+      "byteDigestMatches": true,
+      "textByteStart": 5688,
+      "textByteEnd": 5690,
+      "textAndByteAgree": true
+    },
+    {
+      "id": 1,
+      "group": "relative-repair",
+      "sdkReturnedInput": true,
+      "byteDigestMatches": true,
+      "textByteStart": 5688,
+      "textByteEnd": 5690,
+      "textAndByteAgree": true
+    },
+    {
+      "id": 2,
+      "group": "relative-repair",
+      "sdkReturnedInput": true,
+      "byteDigestMatches": true,
+      "textByteStart": 5706,
+      "textByteEnd": 5707,
+      "textAndByteAgree": true
+    },
+    {
+      "id": 3,
+      "group": "relative-repair",
+      "sdkReturnedInput": true,
+      "byteDigestMatches": true,
+      "textByteStart": 5706,
+      "textByteEnd": 5707,
+      "textAndByteAgree": true
+    },
+    {
+      "id": 4,
+      "group": "relative-repair",
+      "sdkReturnedInput": true,
+      "byteDigestMatches": true,
+      "textByteStart": 5832,
+      "textByteEnd": 5844,
+      "textAndByteAgree": true
+    },
+    {
+      "id": 5,
+      "group": "relative-repair",
+      "sdkReturnedInput": true,
+      "byteDigestMatches": true,
+      "textByteStart": 5832,
+      "textByteEnd": 5844,
+      "textAndByteAgree": true
+    },
+    {
+      "id": 6,
+      "group": "relative-repair",
+      "sdkReturnedInput": true,
+      "byteDigestMatches": true,
+      "textByteStart": 5663,
+      "textByteEnd": 5665,
+      "textAndByteAgree": true
+    },
+    {
+      "id": 7,
+      "group": "relative-repair",
+      "sdkReturnedInput": true,
+      "byteDigestMatches": true,
+      "textByteStart": 5663,
+      "textByteEnd": 5665,
+      "textAndByteAgree": true
+    },
+    {
+      "id": 8,
+      "group": "relative-repair",
+      "sdkReturnedInput": true,
+      "byteDigestMatches": true,
+      "textByteStart": 5681,
+      "textByteEnd": 5682,
+      "textAndByteAgree": true
+    },
+    {
+      "id": 9,
+      "group": "relative-repair",
+      "sdkReturnedInput": true,
+      "byteDigestMatches": true,
+      "textByteStart": 5681,
+      "textByteEnd": 5682,
+      "textAndByteAgree": true
+    },
+    {
+      "id": 10,
+      "group": "relative-repair",
+      "sdkReturnedInput": true,
+      "byteDigestMatches": true,
+      "textByteStart": 5807,
+      "textByteEnd": 5819,
+      "textAndByteAgree": true
+    },
+    {
+      "id": 11,
+      "group": "relative-repair",
+      "sdkReturnedInput": true,
+      "byteDigestMatches": true,
+      "textByteStart": 5807,
+      "textByteEnd": 5819,
+      "textAndByteAgree": true
+    },
+    {
+      "id": 12,
+      "group": "relative-repair",
+      "sdkReturnedInput": true,
+      "byteDigestMatches": true,
+      "textByteStart": 4462,
+      "textByteEnd": 4472,
+      "textAndByteAgree": true
+    },
+    {
+      "id": 13,
+      "group": "relative-repair",
+      "sdkReturnedInput": true,
+      "byteDigestMatches": true,
+      "textByteStart": 4462,
+      "textByteEnd": 4472,
+      "textAndByteAgree": true
+    },
+    {
+      "id": 14,
+      "group": "relative-repair",
+      "sdkReturnedInput": true,
+      "byteDigestMatches": true,
+      "textByteStart": 4462,
+      "textByteEnd": 4472,
+      "textAndByteAgree": true
+    },
+    {
+      "id": 15,
+      "group": "relative-repair",
+      "sdkReturnedInput": true,
+      "byteDigestMatches": true,
+      "textByteStart": 5663,
+      "textByteEnd": 5665,
+      "textAndByteAgree": true
+    },
+    {
+      "id": 16,
+      "group": "relative-repair",
+      "sdkReturnedInput": true,
+      "byteDigestMatches": true,
+      "textByteStart": 5663,
+      "textByteEnd": 5665,
+      "textAndByteAgree": true
+    },
+    {
+      "id": 17,
+      "group": "relative-repair",
+      "sdkReturnedInput": true,
+      "byteDigestMatches": true,
+      "textByteStart": 5681,
+      "textByteEnd": 5682,
+      "textAndByteAgree": true
+    },
+    {
+      "id": 18,
+      "group": "relative-repair",
+      "sdkReturnedInput": true,
+      "byteDigestMatches": true,
+      "textByteStart": 5681,
+      "textByteEnd": 5682,
+      "textAndByteAgree": true
+    },
+    {
+      "id": 19,
+      "group": "relative-repair",
+      "sdkReturnedInput": true,
+      "byteDigestMatches": true,
+      "textByteStart": 5807,
+      "textByteEnd": 5819,
+      "textAndByteAgree": true
+    },
+    {
+      "id": 20,
+      "group": "relative-repair",
+      "sdkReturnedInput": true,
+      "byteDigestMatches": true,
+      "textByteStart": 5807,
+      "textByteEnd": 5819,
+      "textAndByteAgree": true
+    },
+    {
+      "id": 21,
+      "group": "relative-repair",
+      "sdkReturnedInput": true,
+      "byteDigestMatches": true,
+      "textByteStart": 4462,
+      "textByteEnd": 4472,
+      "textAndByteAgree": true
+    },
+    {
+      "id": 22,
+      "group": "relative-repair",
+      "sdkReturnedInput": true,
+      "byteDigestMatches": true,
+      "textByteStart": 4462,
+      "textByteEnd": 4472,
+      "textAndByteAgree": true
+    },
+    {
+      "id": 23,
+      "group": "relative-repair",
+      "sdkReturnedInput": true,
+      "byteDigestMatches": true,
+      "textByteStart": 4462,
+      "textByteEnd": 4472,
+      "textAndByteAgree": true
+    }
+  ]
+}

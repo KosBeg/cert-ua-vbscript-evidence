@@ -1,0 +1,15 @@
+-- method-reference audit (before): MathNet.Symbolics.SymbolicExpression MathNet.Symbolics.SymbolicExpression::op_Division(MathNet.Symbolics.SymbolicExpression,MathNet.Symbolics.SymbolicExpression)
+   ldfld     MathNet.Symbolics.Expression MathNet.Symbolics.SymbolicExpression::expression
+   ldfld     MathNet.Symbolics.Expression MathNet.Symbolics.SymbolicExpression::expression
+   call      MathNet.Symbolics.Expression MathNet.Symbolics.Operators::invert(MathNet.Symbolics.Expression)
+   call      MathNet.Symbolics.Expression MathNet.Symbolics.Operators::multiply(MathNet.Symbolics.Expression,MathNet.Symbolics.Expression)
+   newobj    System.Void MathNet.Symbolics.SymbolicExpression::.ctor(MathNet.Symbolics.Expression)
+-- method-reference audit (after): MathNet.Symbolics.SymbolicExpression MathNet.Symbolics.SymbolicExpression::op_Division(MathNet.Symbolics.SymbolicExpression,MathNet.Symbolics.SymbolicExpression)
+   ldsfld    System.Int32 MathNet.Symbolics.SymbolicExpression::__entryCount
+   stsfld    System.Int32 MathNet.Symbolics.SymbolicExpression::__entryCount
+   ldfld     MathNet.Symbolics.Expression MathNet.Symbolics.SymbolicExpression::expression
+   ldfld     MathNet.Symbolics.Expression MathNet.Symbolics.SymbolicExpression::expression
+   call      MathNet.Symbolics.Expression MathNet.Symbolics.Operators::invert(MathNet.Symbolics.Expression)
+   call      MathNet.Symbolics.Expression MathNet.Symbolics.Operators::multiply(MathNet.Symbolics.Expression,MathNet.Symbolics.Expression)
+   newobj    System.Void MathNet.Symbolics.SymbolicExpression::.ctor(MathNet.Symbolics.Expression)
+mode=control input_sha256=52b02c4eb34d54638746f7089b26374cd17c7b9740b8482f5743b8b2a778dc95

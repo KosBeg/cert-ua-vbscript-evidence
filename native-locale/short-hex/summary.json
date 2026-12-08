@@ -1,0 +1,135 @@
+{
+  "observations": [
+    {
+      "original_query": "v001",
+      "literal_query": "l001",
+      "source": {
+        "report": "6276988",
+        "file_sha256": "0cea7d2fb0500acccdc53a33887f51f63ac2af96275e7b7090f3977e31626191",
+        "md5": "630e9c4728f909924e7dc05a08490594",
+        "line": 84,
+        "from_byte": 988,
+        "to_byte": 999,
+        "span_sha256": "cdc68cac19bfddd32ebd620bcd8544203cf6264359d51dc0f48a594f193c91cf",
+        "width": 3,
+        "expression": "710-(&H280)",
+        "decimal": "710",
+        "hex_literal": "&H280",
+        "encoding": "8bit"
+      },
+      "candidate": "CInt(70)",
+      "value": 70,
+      "subtype": "Integer",
+      "operand_value": 640,
+      "operand_subtype": "Integer",
+      "instructions": [
+        {
+          "slot": 0,
+          "operator": "literal",
+          "operands": [],
+          "sort": "Integer",
+          "value": 710,
+          "ast_path": [
+            0
+          ]
+        },
+        {
+          "slot": 1,
+          "operator": "literal.hex",
+          "operands": [],
+          "sort": "Integer",
+          "value": 640,
+          "ast_path": [
+            1
+          ]
+        },
+        {
+          "slot": 2,
+          "operator": "-",
+          "operands": [
+            0,
+            1
+          ],
+          "sort": "Integer",
+          "value": 70,
+          "ast_path": []
+        }
+      ]
+    },
+    {
+      "original_query": "v002",
+      "literal_query": "l002",
+      "source": {
+        "report": "6276988",
+        "file_sha256": "0cea7d2fb0500acccdc53a33887f51f63ac2af96275e7b7090f3977e31626191",
+        "md5": "630e9c4728f909924e7dc05a08490594",
+        "line": 84,
+        "from_byte": 1039,
+        "to_byte": 1049,
+        "span_sha256": "7367aeb927b4aee88a5f0d173a63cab843260ee9305f7468005995d2dd599c5a",
+        "width": 2,
+        "expression": "325-(&HE2)",
+        "decimal": "325",
+        "hex_literal": "&HE2",
+        "encoding": "8bit"
+      },
+      "candidate": "CInt(99)",
+      "value": 99,
+      "subtype": "Integer",
+      "operand_value": 226,
+      "operand_subtype": "Integer",
+      "instructions": [
+        {
+          "slot": 0,
+          "operator": "literal",
+          "operands": [],
+          "sort": "Integer",
+          "value": 325,
+          "ast_path": [
+            0
+          ]
+        },
+        {
+          "slot": 1,
+          "operator": "literal.hex",
+          "operands": [],
+          "sort": "Integer",
+          "value": 226,
+          "ast_path": [
+            1
+          ]
+        },
+        {
+          "slot": 2,
+          "operator": "-",
+          "operands": [
+            0,
+            1
+          ],
+          "sort": "Integer",
+          "value": 99,
+          "ast_path": []
+        }
+      ]
+    }
+  ],
+  "hosts": [
+    {
+      "engine": "VBScript 5.8.16384",
+      "host": "X:\\windows\\system32\\cscript.exe 5.812"
+    },
+    {
+      "engine": "VBScript 5.8.16384",
+      "host": "X:\\windows\\system32\\cscript.exe 5.812"
+    },
+    {
+      "engine": "VBScript 5.8.16978",
+      "host": "C:\\windows\\system32\\cscript.exe 5.8"
+    },
+    {
+      "engine": "VBScript 5.8.16978",
+      "host": "C:\\windows\\system32\\cscript.exe 5.8"
+    }
+  ],
+  "probe_sha256": "6dcf5861da865d894f324412528c3a03b099ab317e42e06b80b20cd605dca43c"
+}

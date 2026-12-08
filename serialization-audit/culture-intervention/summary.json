@@ -1,0 +1,71 @@
+{
+  "distinct_conditions": 24,
+  "matched_settings": 8,
+  "changed_outcomes": 3,
+  "per_setting": [
+    {
+      "version": "1.0.0",
+      "culture": "fr-FR",
+      "linux": "format-error",
+      "decimal-from-windows": "format-error",
+      "group-from-windows": "format-error",
+      "both-from-windows": "format-error"
+    },
+    {
+      "version": "1.0.0",
+      "culture": "de-CH",
+      "linux": "0.5",
+      "decimal-from-windows": "0.5",
+      "group-from-windows": "0.5",
+      "both-from-windows": "0.5"
+    },
+    {
+      "version": "1.0.0",
+      "culture": "ar-SA",
+      "linux": "format-error",
+      "decimal-from-windows": "0.5",
+      "group-from-windows": "format-error",
+      "both-from-windows": "0.5"
+    },
+    {
+      "version": "1.0.0",
+      "culture": "fa-IR",
+      "linux": "format-error",
+      "decimal-from-windows": "format-error",
+      "group-from-windows": "format-error",
+      "both-from-windows": "format-error"
+    },
+    {
+      "version": "1.2.1.1",
+      "culture": "fr-FR",
+      "linux": "0.5",
+      "decimal-from-windows": "0.5",
+      "group-from-windows": "0.5",
+      "both-from-windows": "0.5"
+    },
+    {
+      "version": "1.2.1.1",
+      "culture": "de-CH",
+      "linux": "format-error",
+      "decimal-from-windows": "format-error",
+      "group-from-windows": "format-error",
+      "both-from-windows": "format-error"
+    },
+    {
+      "version": "1.2.1.1",
+      "culture": "ar-SA",
+      "linux": "format-error",
+      "decimal-from-windows": "format-error",
+      "group-from-windows": "5",
+      "both-from-windows": "5"
+    },
+    {
+      "version": "1.2.1.1",
+      "culture": "fa-IR",
+      "linux": "format-error",
+      "decimal-from-windows": "format-error",
+      "group-from-windows": "5",
+      "both-from-windows": "5"
+    }
+  ]
+}

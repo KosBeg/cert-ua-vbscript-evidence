@@ -71,6 +71,7 @@ class Val:
 # ---------------------------------------------------------------- reference evaluator
 TOKEN = re.compile(
     r'\s*(?:(?P<hex>CLng\("&H(?P<hd>[0-9A-Fa-f]{1,8})"\))'
+    r'|(?P<barehex>&H(?P<bhd>[0-9A-Fa-f]{1,8}))(?![\w&])'
     r'|(?P<num>\d+\.\d+|\.\d+|\d+)|(?P<id>[A-Za-z_]\w*)|(?P<op>[-+*/()]))', re.I)
 
 
@@ -82,9 +83,9 @@ def tokenize(s: str) -> list[tuple[str, str]]:
             if s[pos:].strip():
                 raise Abstain(f"unrecognized syntax at offset {pos}")
             return toks
-        kind = "hex" if m.group("hex") else ("num" if m.group("num") else
-                                              ("id" if m.group("id") else "op"))
-        toks.append((kind, m.group("hd") if kind == "hex" else m.group(kind)))
+        kind = m.lastgroup
+        digits = {"hex": "hd", "barehex": "bhd"}.get(kind, kind)
+        toks.append((kind, m.group(digits)))
         pos = m.end()
 
 
@@ -139,6 +140,10 @@ class Parser:
             if u > I32_MAX:
                 raise Abstain(f"hex &H{text} above 0x7FFFFFFF")
             return ("hexlit", Val(LNG, u))
+        if kind == "barehex":
+            if len(text) not in (2, 3):
+                raise Abstain("width outside the measured bare hexadecimal literal profile")
+            return ("lit", Val(INT, int(text, 16)))
         if kind == "id":
             return ("id", text)
         if text == "(":

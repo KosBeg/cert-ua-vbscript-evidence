@@ -1,0 +1,34 @@
+{
+  "scope": "Public official bulletin figures; newly confirmed excerpts only.",
+  "ocr_engine": "Tesseract 5.5.4 English OCR, original pixel inspection for acceptance",
+  "groups": [
+    {
+      "criterion": "Bulletin text mentions VBScript or a VBS file",
+      "reports": 30,
+      "figures": 64,
+      "tiled_figures": 3,
+      "tiles": 30
+    },
+    {
+      "criterion": "Additional HTA, VBE or scripting-host mentions excluding the first group",
+      "reports": 22,
+      "figures": 54,
+      "tiled_figures": 0,
+      "tiles": 0
+    }
+  ],
+  "figures_screened": 118,
+  "reports_screened": 52,
+  "confirmed_new_figure": {
+    "bulletin": "3192088",
+    "figure": 1,
+    "published_scalar_regions": 3
+  },
+  "additional_candidate": {
+    "bulletin": "5160737",
+    "figure": 12,
+    "lexical_condition_confirmed": true,
+    "accepted": false,
+    "reason": "A visible condition and a literal COM class name do not distinguish VBScript from other Visual Basic dialects in that region."
+  }
+}

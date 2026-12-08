@@ -1,0 +1,296 @@
+{
+  "version": "2.1.0",
+  "$schema": "https://docs.oasis-open.org/sarif/sarif/v2.1.0/errata01/os/schemas/sarif-schema-2.1.0.json",
+  "runs": [
+    {
+      "tool": {
+        "driver": {
+          "name": "Typed observation audit",
+          "version": "2026.12.08.3",
+          "informationUri": "https://github.com/KosBeg/cert-ua-vbscript-evidence",
+          "rules": [
+            {
+              "id": "verified-observation",
+              "shortDescription": {
+                "text": "Verified local observation"
+              }
+            }
+          ]
+        }
+      },
+      "artifacts": [
+        {
+          "location": {
+            "uri": "urn:sha256:3118b82c47b96140c7d6d51394a202ac0ad889f53431e2b7d11062260e691cc3"
+          },
+          "hashes": {
+            "sha-256": "3118b82c47b96140c7d6d51394a202ac0ad889f53431e2b7d11062260e691cc3"
+          }
+        }
+      ],
+      "results": [
+        {
+          "ruleId": "verified-observation",
+          "ruleIndex": 0,
+          "level": "note",
+          "kind": "informational",
+          "message": {
+            "text": "Full native record"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 0
+                },
+                "region": {
+                  "byteOffset": 5798,
+                  "byteLength": 21
+                }
+              }
+            }
+          ],
+          "codeFlows": [
+            {
+              "threadFlows": [
+                {
+                  "id": "Full native record",
+                  "initialState": {
+                    "waited": {
+                      "text": "Integer 0"
+                    }
+                  },
+                  "immutableState": {
+                    "maxwait": {
+                      "text": "Integer 30"
+                    }
+                  },
+                  "locations": [
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "index": 0
+                          },
+                          "region": {
+                            "byteOffset": 5653,
+                            "byteLength": 29
+                          }
+                        }
+                      },
+                      "state": {
+                        "maxwait": {
+                          "text": "Integer 30"
+                        },
+                        "waited": {
+                          "text": "Integer 0"
+                        }
+                      },
+                      "executionOrder": 0
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "index": 0
+                          },
+                          "region": {
+                            "byteOffset": 5798,
+                            "byteLength": 21
+                          }
+                        }
+                      },
+                      "state": {
+                        "maxwait": {
+                          "text": "Integer 30"
+                        },
+                        "waited": {
+                          "text": "Integer 0"
+                        }
+                      },
+                      "executionOrder": 1
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "index": 0
+                          },
+                          "region": {
+                            "byteOffset": 5798,
+                            "byteLength": 21
+                          }
+                        }
+                      },
+                      "state": {
+                        "maxwait": {
+                          "text": "Integer 30"
+                        },
+                        "waited": {
+                          "text": "Double 0.5"
+                        }
+                      },
+                      "executionOrder": 2
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "index": 0
+                          },
+                          "region": {
+                            "byteOffset": 5798,
+                            "byteLength": 21
+                          }
+                        }
+                      },
+                      "state": {
+                        "maxwait": {
+                          "text": "Integer 30"
+                        },
+                        "waited": {
+                          "text": "Double 0.5"
+                        }
+                      },
+                      "executionOrder": 3
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "index": 0
+                          },
+                          "region": {
+                            "byteOffset": 5798,
+                            "byteLength": 21
+                          }
+                        }
+                      },
+                      "state": {
+                        "maxwait": {
+                          "text": "Integer 30"
+                        },
+                        "waited": {
+                          "text": "Double 1"
+                        }
+                      },
+                      "executionOrder": 4
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "properties": {
+            "nativeCaptureSha256": "3fac1deb0acf4fddb5f624c1f0dc7a9baec408924615307453bf0f389131035b",
+            "profile": "Native VBScript 5.8.16384; two isolated authentic updates"
+          }
+        },
+        {
+          "ruleId": "verified-observation",
+          "ruleIndex": 0,
+          "level": "note",
+          "kind": "informational",
+          "message": {
+            "text": "Projection of the second visit"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 0
+                },
+                "region": {
+                  "byteOffset": 5798,
+                  "byteLength": 21
+                }
+              }
+            }
+          ],
+          "codeFlows": [
+            {
+              "threadFlows": [
+                {
+                  "id": "Projection of the second visit",
+                  "initialState": {
+                    "waited": {
+                      "text": "Integer 0"
+                    }
+                  },
+                  "immutableState": {
+                    "maxwait": {
+                      "text": "Integer 30"
+                    }
+                  },
+                  "locations": [
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "index": 0
+                          },
+                          "region": {
+                            "byteOffset": 5653,
+                            "byteLength": 29
+                          }
+                        }
+                      },
+                      "state": {
+                        "maxwait": {
+                          "text": "Integer 30"
+                        }
+                      },
+                      "executionOrder": 0
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "index": 0
+                          },
+                          "region": {
+                            "byteOffset": 5798,
+                            "byteLength": 21
+                          }
+                        }
+                      },
+                      "state": {
+                        "maxwait": {
+                          "text": "Integer 30"
+                        }
+                      },
+                      "executionOrder": 3
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "index": 0
+                          },
+                          "region": {
+                            "byteOffset": 5798,
+                            "byteLength": 21
+                          }
+                        }
+                      },
+                      "state": {
+                        "maxwait": {
+                          "text": "Integer 30"
+                        }
+                      },
+                      "executionOrder": 4
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "properties": {
+            "nativeCaptureSha256": "06a481eca569bcb9348d67809aa153d0a506f738a931b2bbdf69106f0c1fbdfb",
+            "profile": "Native VBScript 5.8.16384; two isolated authentic updates"
+          }
+        }
+      ]
+    }
+  ]
+}

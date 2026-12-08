@@ -1,0 +1,38 @@
+{
+  "runtime": ".NET 8.0.34",
+  "vbSparkle": {
+    "version": "1.2.1.1",
+    "informational_version": "1.2.1.1+d342d4cc136286c4c81c389ff78b1361833bd601",
+    "package": "https://www.nuget.org/packages/vbSparkle/1.2.1.1",
+    "member": "lib/net8.0/vbSparkle.dll",
+    "sha256": "9a31446670cb62649e9bc46c19a0d900a543edc74de6182cc9a6bbfe70ae602b",
+    "sites": [
+      "vbSparkle.VbLtDouble::.ctor",
+      "vbSparkle.Operation::DoOperation"
+    ]
+  },
+  "MathNet.Symbolics": {
+    "version": "0.25.0",
+    "package": "https://www.nuget.org/packages/MathNet.Symbolics/0.25.0",
+    "member": "lib/net8.0/MathNet.Symbolics.dll",
+    "sha256": "52b02c4eb34d54638746f7089b26374cd17c7b9740b8482f5743b8b2a778dc95",
+    "sites": [
+      "MathNet.Symbolics.Operators::divide",
+      "MathNet.Symbolics.Operators::invert"
+    ]
+  },
+  "il_inspection": "ILSpyCmd 9.1.0.7988",
+  "legacy_vbSparkle": {
+    "version": "1.0.0",
+    "package": "https://www.nuget.org/packages/vbSparkle/1.0.0",
+    "member": "lib/netstandard2.0/vbSparkle.dll",
+    "sha256": "c81c3ef2e019027ce7f8f4e1c16e4b2cea68a315a61b515e45d82b85391e8da0"
+  },
+  "legacy_MathNet.Symbolics": {
+    "version": "0.21.0",
+    "package": "https://www.nuget.org/packages/MathNet.Symbolics/0.21.0",
+    "member": "lib/netstandard2.0/MathNet.Symbolics.dll",
+    "sha256": "a994c5fdab0b987b783ecc51f533fe9c7ff72e447bbd3afc3d11f7b6a972fdf1",
+    "site": "MathNet.Symbolics.Operators::divide"
+  }
+}

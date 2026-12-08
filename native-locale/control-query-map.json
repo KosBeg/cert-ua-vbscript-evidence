@@ -1,0 +1,65 @@
+[
+  {
+    "source": "compound.png",
+    "source_kind": "crop",
+    "digest": "35f868b20a29ffd57e5dc4df62c4245a2cae04567317dde3ae2410506bd50acd",
+    "report": "3192088",
+    "ordinal": 1,
+    "expression": "48",
+    "query": "g001"
+  },
+  {
+    "source": "compound.png",
+    "source_kind": "crop",
+    "digest": "35f868b20a29ffd57e5dc4df62c4245a2cae04567317dde3ae2410506bd50acd",
+    "report": "3192088",
+    "ordinal": 2,
+    "expression": "57",
+    "query": "g002"
+  },
+  {
+    "source": "for-header.png",
+    "source_kind": "crop",
+    "digest": "8a6354a98f1ca22e7514e9713a287a4e1a6d8d2ff2a1096692a806685db95c7f",
+    "report": "3192088",
+    "ordinal": 1,
+    "expression": "0",
+    "query": "g003"
+  },
+  {
+    "source": "for-header.png",
+    "source_kind": "crop",
+    "digest": "8a6354a98f1ca22e7514e9713a287a4e1a6d8d2ff2a1096692a806685db95c7f",
+    "report": "3192088",
+    "ordinal": 2,
+    "expression": "255",
+    "query": "g004"
+  },
+  {
+    "source": "one-condition.png",
+    "source_kind": "crop",
+    "digest": "09b911ba8152246ec5bab172fbff9a6ec4b5ecf82c3ee83ea3aa8b0f6f46bbff",
+    "report": "3192088",
+    "ordinal": 1,
+    "expression": "1",
+    "query": "g005"
+  },
+  {
+    "source": "cf229a487670:14984-14987",
+    "source_kind": "byte region",
+    "digest": "9556b82499cc0aaf86aee7f0d253e17c61b7ef73d48a295f37d98f08b04ffa7f",
+    "report": "6281009",
+    "ordinal": 1,
+    "expression": "255",
+    "query": "g006"
+  },
+  {
+    "source": "3ab49c12b0bf:14917-14920",
+    "source_kind": "byte region",
+    "digest": "9556b82499cc0aaf86aee7f0d253e17c61b7ef73d48a295f37d98f08b04ffa7f",
+    "report": "6281009",
+    "ordinal": 1,
+    "expression": "255",
+    "query": "g007"
+  }
+]

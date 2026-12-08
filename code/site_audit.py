@@ -29,21 +29,27 @@ def sarif(claims):
     artifacts = []
     indexes = {}
     results = []
+    version = (Path(__file__).resolve().parents[1] / "VERSION").read_text().strip()
     for c in claims:
         sha=c['sha']
         if sha not in indexes:
             indexes[sha] = len(artifacts)
             artifacts.append({'location':{'uri':'urn:sha256:'+sha}, 'hashes':{'sha-256':sha}, 'description':{'text':c['filename']}})
-        loc={'physicalLocation':{'artifactLocation':{'index':indexes[sha]},'region':{'startLine':c['line'],'byteOffset':c['start'],'byteLength':c['end']-c['start']}}}
+        loc = {'physicalLocation': {'artifactLocation': {'index':indexes[sha]},
+               'region': {'byteOffset':c['start'], 'byteLength':c['end']-c['start']}}}
         st={c['name']:{'text':c['type']+' '+c['value']}}
         for name, value in c['assumptions']:
             st['input.'+name]={'text':value}
         thread={'locations':[{'location':loc,'executionOrder':1,'state':st}]}
         results.append({'ruleId':'scalar-observation','level':'note','message':{'text':'Local modeled value of '+c['name']},'locations':[loc],
             'codeFlows':[{'message':{'text':'Isolated local evaluation; program reachability not measured'},'threadFlows':[thread]}],
-            'properties':{'report':c['report'],'semanticModelId':c['model'],'mode':c['mode'],'status':c['status'],'inputAssumptions':dict(c['assumptions'])}})
+            'properties':{'report':c['report'],'sourceLine':c['line'],'semanticModelId':c['model'],
+                          'mode':c['mode'],'status':c['status'],'inputAssumptions':dict(c['assumptions'])}})
     return {'version':'2.1.0','$schema':'https://docs.oasis-open.org/sarif/sarif/v2.1.0/errata01/os/schemas/sarif-schema-2.1.0.json',
-            'runs':[{'tool':{'driver':{'name':'Scalar observation audit','rules':[{'id':'scalar-observation','shortDescription':{'text':'Typed local scalar observation'}}]}},'artifacts':artifacts,'results':results}]}
+            'runs':[{'tool':{'driver':{'name':'Scalar observation audit','version':version,
+                    'informationUri':'https://github.com/KosBeg/cert-ua-vbscript-evidence',
+                    'rules':[{'id':'scalar-observation','shortDescription':{'text':'Typed local scalar observation'}}]}},
+                     'artifacts':artifacts,'results':results}]}
 
 def main():
     parser=argparse.ArgumentParser(description=__doc__)

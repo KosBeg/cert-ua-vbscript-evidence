@@ -7,6 +7,7 @@
         "driver": {
           "name": "phase.py",
           "version": "1.0.0",
+          "informationUri": "https://github.com/KosBeg/cert-ua-vbscript-evidence",
           "rules": [
             {
               "id": "PHASE001",

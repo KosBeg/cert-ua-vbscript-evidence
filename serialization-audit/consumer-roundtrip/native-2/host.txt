@@ -1,0 +1,24 @@
+
+Microsoft Windows [Version 10.0.20348.587]
+systemroot=X:\windows 
+architecture=AMD64 
+
+HKEY_LOCAL_MACHINE\Software\Microsoft\Windows NT\CurrentVersion
+    BuildLabEx    REG_SZ    20348.1.amd64fre.fe_release.210507-1500
+
+ Volume in drive X is Boot
+ Volume Serial Number is D60A-0DC2
+
+ Directory of X:\windows\system32
+
+03/02/2022  08:30 PM           614,400 vbscript.dll
+               1 File(s)        614,400 bytes
+               0 Dir(s)     534,409,216 bytes free
+ Volume in drive X is Boot
+ Volume Serial Number is D60A-0DC2
+
+ Directory of X:\windows\system32
+
+05/08/2021  12:53 AM           167,936 cscript.exe
+               1 File(s)        167,936 bytes
+               0 Dir(s)     534,409,216 bytes free

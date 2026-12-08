@@ -12,6 +12,7 @@
 // The caller (vbs_differential.py) has already restricted every text to the reviewed allowlist.
 using System;
 using System.Collections.Generic;
+using System.Globalization;
 using System.IO;
 using System.Linq;
 using System.Reflection;
@@ -99,7 +100,17 @@ namespace VbSparkleSites
 
         public static int Main(string[] args)
         {
-            if (args.Length != 2) { Console.Error.WriteLine("usage: VbSparkleSites <work.json> <out.json>"); return 2; }
+            if (args.Length < 2 || args.Length > 3)
+            {
+                Console.Error.WriteLine("usage: VbSparkleSites <work.json> <out.json> [culture|invariant]");
+                return 2;
+            }
+            if (args.Length == 3)
+            {
+                var culture = args[2] == "invariant" ? CultureInfo.InvariantCulture : CultureInfo.GetCultureInfo(args[2]);
+                CultureInfo.CurrentCulture = culture;
+                CultureInfo.CurrentUICulture = culture;
+            }
             var asm = typeof(VbPartialEvaluator).Assembly;
             string dll = asm.Location;
             var work = JsonDocument.Parse(File.ReadAllText(args[0], Encoding.UTF8)).RootElement;
@@ -136,6 +147,13 @@ namespace VbSparkleSites
                 ["vbsparkle_dll_sha256"] = File.Exists(dll) ? Sha256Hex(File.ReadAllBytes(dll)) : null,
                 ["results"] = results,
             };
+            if (args.Length == 3)
+            {
+                var culture = CultureInfo.CurrentCulture;
+                report["culture"] = culture.Name;
+                report["decimal_separator"] = culture.NumberFormat.NumberDecimalSeparator;
+                report["group_separator"] = culture.NumberFormat.NumberGroupSeparator;
+            }
             File.WriteAllText(args[1], JsonSerializer.Serialize(report, new JsonSerializerOptions { WriteIndented = true, Encoder = JavaScriptEncoder.UnsafeRelaxedJsonEscaping }) + "\n", new UTF8Encoding(false));
             return 0;
         }

@@ -1,0 +1,8 @@
+E	VBScript 5.8.16384	X:\windows\system32\cscript.exe 5.812
+R	g001	0	48	48	2	Integer	0		0	0	Empty	False	False
+R	g002	0	57	57	2	Integer	0		0	0	Empty	False	False
+R	g003	0	0	0	2	Integer	0		0	0	Empty	True	False
+R	g004	0	255	255	2	Integer	0		0	0	Empty	False	False
+R	g005	0	1	1	2	Integer	0		0	0	Empty	False	False
+R	g006	0	255	255	2	Integer	0		0	0	Empty	False	False
+R	g007	0	255	255	2	Integer	0		0	0	Empty	False	False

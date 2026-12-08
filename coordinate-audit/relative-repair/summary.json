@@ -1,0 +1,16 @@
+{
+  "unknown_encoding_sites": 11,
+  "strict_candidate_round_trips": 24,
+  "candidates_per_site": {
+    "2": 9,
+    "3": 2
+  },
+  "sites_with_stable_absolute_offsets": 0,
+  "selectable_charsets": [
+    "utf-8",
+    "cp1251",
+    "cp1252",
+    "latin-1"
+  ],
+  "successfully_resolved": 24
+}

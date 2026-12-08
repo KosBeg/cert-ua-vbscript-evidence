@@ -1,0 +1,57 @@
+{
+  "native_text_to_long": {
+    "0x8000 to 0xffff": 65,
+    "above 0xffff": 60,
+    "at most 0x7fff": 63
+  },
+  "legacy_observer": {
+    "accepted": 107,
+    "conditional expression outside legacy profile": 3,
+    "unsupported expression in legacy syntax": 54,
+    "legacy guard for hexadecimal text conversion": 43
+  },
+  "native_numeric_operator_vs_decimal_display": [
+    {
+      "role": "assign_rhs",
+      "host_operator_equal": true,
+      "same_display": true,
+      "pairs": 9
+    },
+    {
+      "role": "chr_arg",
+      "host_operator_equal": false,
+      "same_display": true,
+      "pairs": 7
+    },
+    {
+      "role": "chr_arg",
+      "host_operator_equal": true,
+      "same_display": true,
+      "pairs": 364
+    },
+    {
+      "role": "for_lower",
+      "host_operator_equal": true,
+      "same_display": true,
+      "pairs": 3
+    },
+    {
+      "role": "for_upper",
+      "host_operator_equal": true,
+      "same_display": true,
+      "pairs": 2
+    },
+    {
+      "role": "increment_known",
+      "host_operator_equal": false,
+      "same_display": false,
+      "pairs": 3
+    },
+    {
+      "role": "increment_known",
+      "host_operator_equal": true,
+      "same_display": true,
+      "pairs": 3
+    }
+  ]
+}

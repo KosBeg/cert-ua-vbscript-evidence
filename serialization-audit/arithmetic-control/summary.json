@@ -1,0 +1,31 @@
+{
+  "positions": 54,
+  "distinct_operand_pairs": 54,
+  "distinct_mismatching_operand_pairs": 7,
+  "by_version": {
+    "1.0.0": {
+      "control": {
+        "operator_entries": 54,
+        "host_mismatches": 7,
+        "loaded_arithmetic_sha256": "b45078acad9bba2eccee3b41654c7860a20cba1819b487940ca0791c411f8f44"
+      },
+      "direct": {
+        "operator_entries": 54,
+        "host_mismatches": 0,
+        "loaded_arithmetic_sha256": "b78cf63a613d3da0ce1463ee1dc96f07f9d033d1bc7bb35fe73f02e4709b9ef1"
+      }
+    },
+    "1.2.1.1": {
+      "control": {
+        "operator_entries": 54,
+        "host_mismatches": 7,
+        "loaded_arithmetic_sha256": "c565b24982c9a1b737d2749c53dbbcf55327f8e05ed49af26961131486658207"
+      },
+      "direct": {
+        "operator_entries": 54,
+        "host_mismatches": 0,
+        "loaded_arithmetic_sha256": "e0e0d55d105f75c25636d925f30ffe1e445d8b04c437f9400271f2e54a0a4c47"
+      }
+    }
+  }
+}

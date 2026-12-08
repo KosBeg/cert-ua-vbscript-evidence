@@ -1,0 +1,53 @@
+{
+  "files_checked": 17,
+  "files_with_positions": 14,
+  "positions": 267,
+  "published_region_count": 77,
+  "aggregate_only_region_count": 190,
+  "by_role_encoding_and_coordinate": [
+    {
+      "role": "comparison",
+      "encoding": "byte-only",
+      "mapping": "unavailable",
+      "positions": 48
+    },
+    {
+      "role": "coordinate-control",
+      "encoding": "ascii",
+      "mapping": "same-unit",
+      "positions": 6
+    },
+    {
+      "role": "coordinate-control",
+      "encoding": "byte-only",
+      "mapping": "unavailable",
+      "positions": 5
+    },
+    {
+      "role": "coordinate-control",
+      "encoding": "utf-16-le",
+      "mapping": "different-unit",
+      "positions": 1
+    },
+    {
+      "role": "scalar",
+      "encoding": "ascii",
+      "mapping": "same-unit",
+      "positions": 192
+    },
+    {
+      "role": "scalar",
+      "encoding": "byte-only",
+      "mapping": "unavailable",
+      "positions": 15
+    }
+  ],
+  "historical_locator_comparison": {
+    "regions": 12,
+    "inconsistent_locations": 12,
+    "byte_span_scalar_admissions": 12,
+    "line_span_scalar_admissions": 0,
+    "verified_combined_locations": 1,
+    "verified_byte_only_locations": 11
+  }
+}

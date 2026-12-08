@@ -1,0 +1,260 @@
+[
+  {
+    "sha256": "9021d92a530bbb7b865d4842cc1b933e5b397d7a95c3f6a02db1c2512684222d",
+    "bulletin": "6318634",
+    "line": 68,
+    "published_byte_span": [
+      5688,
+      5690
+    ],
+    "line_defaults_imply_byte_span": [
+      5673,
+      5690
+    ],
+    "consistent": false,
+    "byte_span_admitted_by_scalar_gate": true,
+    "line_span_admitted_by_scalar_gate": false,
+    "semantic_region": {
+      "byteOffset": 5688,
+      "byteLength": 2
+    },
+    "span_sha256": "624b60c58c9d8bfb6ff1886c2fd605d2adeb6ea4da576068201b6c6958ce93f4"
+  },
+  {
+    "sha256": "9021d92a530bbb7b865d4842cc1b933e5b397d7a95c3f6a02db1c2512684222d",
+    "bulletin": "6318634",
+    "line": 69,
+    "published_byte_span": [
+      5706,
+      5707
+    ],
+    "line_defaults_imply_byte_span": [
+      5692,
+      5707
+    ],
+    "consistent": false,
+    "byte_span_admitted_by_scalar_gate": true,
+    "line_span_admitted_by_scalar_gate": false,
+    "semantic_region": {
+      "byteOffset": 5706,
+      "byteLength": 1
+    },
+    "span_sha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+  },
+  {
+    "sha256": "9021d92a530bbb7b865d4842cc1b933e5b397d7a95c3f6a02db1c2512684222d",
+    "bulletin": "6318634",
+    "line": 72,
+    "published_byte_span": [
+      5832,
+      5844
+    ],
+    "line_defaults_imply_byte_span": [
+      5817,
+      5844
+    ],
+    "consistent": false,
+    "byte_span_admitted_by_scalar_gate": true,
+    "line_span_admitted_by_scalar_gate": false,
+    "semantic_region": {
+      "byteOffset": 5832,
+      "byteLength": 12
+    },
+    "span_sha256": "0d9c71d32d52d29019ef37e1198caefb64a23dcf33eb925dbe9aae86923c76be"
+  },
+  {
+    "sha256": "3118b82c47b96140c7d6d51394a202ac0ad889f53431e2b7d11062260e691cc3",
+    "bulletin": "6318634",
+    "line": 68,
+    "published_byte_span": [
+      5663,
+      5665
+    ],
+    "line_defaults_imply_byte_span": [
+      5648,
+      5665
+    ],
+    "consistent": false,
+    "byte_span_admitted_by_scalar_gate": true,
+    "line_span_admitted_by_scalar_gate": false,
+    "semantic_region": {
+      "byteOffset": 5663,
+      "byteLength": 2
+    },
+    "span_sha256": "624b60c58c9d8bfb6ff1886c2fd605d2adeb6ea4da576068201b6c6958ce93f4"
+  },
+  {
+    "sha256": "3118b82c47b96140c7d6d51394a202ac0ad889f53431e2b7d11062260e691cc3",
+    "bulletin": "6318634",
+    "line": 69,
+    "published_byte_span": [
+      5681,
+      5682
+    ],
+    "line_defaults_imply_byte_span": [
+      5667,
+      5682
+    ],
+    "consistent": false,
+    "byte_span_admitted_by_scalar_gate": true,
+    "line_span_admitted_by_scalar_gate": false,
+    "semantic_region": {
+      "byteOffset": 5681,
+      "byteLength": 1
+    },
+    "span_sha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+  },
+  {
+    "sha256": "3118b82c47b96140c7d6d51394a202ac0ad889f53431e2b7d11062260e691cc3",
+    "bulletin": "6318634",
+    "line": 72,
+    "published_byte_span": [
+      5807,
+      5819
+    ],
+    "line_defaults_imply_byte_span": [
+      5792,
+      5819
+    ],
+    "consistent": false,
+    "byte_span_admitted_by_scalar_gate": true,
+    "line_span_admitted_by_scalar_gate": false,
+    "semantic_region": {
+      "byteOffset": 5807,
+      "byteLength": 12
+    },
+    "span_sha256": "0d9c71d32d52d29019ef37e1198caefb64a23dcf33eb925dbe9aae86923c76be"
+  },
+  {
+    "sha256": "3c6c0ed1ff12b5489a6838b7a9d4ab84bb8e2b5f0b46fb093b39b0f030b5ef16",
+    "bulletin": "6282902",
+    "line": 118,
+    "published_byte_span": [
+      4462,
+      4472
+    ],
+    "line_defaults_imply_byte_span": [
+      4448,
+      4549
+    ],
+    "consistent": false,
+    "byte_span_admitted_by_scalar_gate": true,
+    "line_span_admitted_by_scalar_gate": false,
+    "semantic_region": {
+      "byteOffset": 4462,
+      "byteLength": 10
+    },
+    "span_sha256": "02bfbb85ecfba2af2b10666975b823977df19167dcc946edfe22dd22feb8f547"
+  },
+  {
+    "sha256": "9ff73802dfbfd20b78ab62ecc1a56bf739ecaf1475806a14ac6ccf02150adaa8",
+    "bulletin": "6318634",
+    "line": 68,
+    "published_byte_span": [
+      5663,
+      5665
+    ],
+    "line_defaults_imply_byte_span": [
+      5648,
+      5665
+    ],
+    "consistent": false,
+    "byte_span_admitted_by_scalar_gate": true,
+    "line_span_admitted_by_scalar_gate": false,
+    "semantic_region": {
+      "byteOffset": 5663,
+      "byteLength": 2
+    },
+    "span_sha256": "624b60c58c9d8bfb6ff1886c2fd605d2adeb6ea4da576068201b6c6958ce93f4"
+  },
+  {
+    "sha256": "9ff73802dfbfd20b78ab62ecc1a56bf739ecaf1475806a14ac6ccf02150adaa8",
+    "bulletin": "6318634",
+    "line": 69,
+    "published_byte_span": [
+      5681,
+      5682
+    ],
+    "line_defaults_imply_byte_span": [
+      5667,
+      5682
+    ],
+    "consistent": false,
+    "byte_span_admitted_by_scalar_gate": true,
+    "line_span_admitted_by_scalar_gate": false,
+    "semantic_region": {
+      "byteOffset": 5681,
+      "byteLength": 1
+    },
+    "span_sha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+  },
+  {
+    "sha256": "9ff73802dfbfd20b78ab62ecc1a56bf739ecaf1475806a14ac6ccf02150adaa8",
+    "bulletin": "6318634",
+    "line": 72,
+    "published_byte_span": [
+      5807,
+      5819
+    ],
+    "line_defaults_imply_byte_span": [
+      5792,
+      5819
+    ],
+    "consistent": false,
+    "byte_span_admitted_by_scalar_gate": true,
+    "line_span_admitted_by_scalar_gate": false,
+    "semantic_region": {
+      "byteOffset": 5807,
+      "byteLength": 12
+    },
+    "span_sha256": "0d9c71d32d52d29019ef37e1198caefb64a23dcf33eb925dbe9aae86923c76be"
+  },
+  {
+    "sha256": "2e38f3413f88b38ac5f958de12e6fec37dd53de3f8fb1644172e112346e5ede2",
+    "bulletin": "6282902",
+    "line": 118,
+    "published_byte_span": [
+      4462,
+      4472
+    ],
+    "line_defaults_imply_byte_span": [
+      4448,
+      4549
+    ],
+    "consistent": false,
+    "byte_span_admitted_by_scalar_gate": true,
+    "line_span_admitted_by_scalar_gate": false,
+    "semantic_region": {
+      "byteOffset": 4462,
+      "byteLength": 10
+    },
+    "span_sha256": "02bfbb85ecfba2af2b10666975b823977df19167dcc946edfe22dd22feb8f547"
+  },
+  {
+    "sha256": "998b2d7d12aafe1aa99c17224cf157704b67853a58a0a6a00de776f2a2907b4a",
+    "bulletin": "37626",
+    "line": 24,
+    "published_byte_span": [
+      712,
+      713
+    ],
+    "line_defaults_imply_byte_span": [
+      699,
+      713
+    ],
+    "consistent": false,
+    "byte_span_admitted_by_scalar_gate": true,
+    "line_span_admitted_by_scalar_gate": false,
+    "semantic_region": {
+      "byteOffset": 712,
+      "byteLength": 1,
+      "startLine": 24,
+      "startColumn": 14,
+      "endLine": 24,
+      "endColumn": 15,
+      "charOffset": 712,
+      "charLength": 1
+    },
+    "span_sha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+  }
+]

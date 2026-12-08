@@ -1,0 +1,14 @@
+[
+  {
+    "name": "vbSparkle",
+    "identity": "vbSparkle, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null",
+    "informationalVersion": "1.0.0",
+    "sha256": "c81c3ef2e019027ce7f8f4e1c16e4b2cea68a315a61b515e45d82b85391e8da0"
+  },
+  {
+    "name": "MathNet.Symbolics",
+    "identity": "MathNet.Symbolics, Version=0.21.0.0, Culture=neutral, PublicKeyToken=null",
+    "informationalVersion": "0.21.0",
+    "sha256": "b45078acad9bba2eccee3b41654c7860a20cba1819b487940ca0791c411f8f44"
+  }
+]

@@ -1,0 +1,838 @@
+{
+  "version": "2.1.0",
+  "$schema": "https://docs.oasis-open.org/sarif/sarif/v2.1.0/errata01/os/schemas/sarif-schema-2.1.0.json",
+  "runs": [
+    {
+      "tool": {
+        "driver": {
+          "name": "Scalar observation audit",
+          "rules": [
+            {
+              "id": "scalar-observation",
+              "shortDescription": {
+                "text": "Typed local scalar observation"
+              }
+            }
+          ]
+        }
+      },
+      "artifacts": [
+        {
+          "location": {
+            "uri": "urn:sha256:9021d92a530bbb7b865d4842cc1b933e5b397d7a95c3f6a02db1c2512684222d"
+          },
+          "hashes": {
+            "sha-256": "9021d92a530bbb7b865d4842cc1b933e5b397d7a95c3f6a02db1c2512684222d"
+          },
+          "description": {
+            "text": "Заводський район.pdf .vbs"
+          }
+        },
+        {
+          "location": {
+            "uri": "urn:sha256:3118b82c47b96140c7d6d51394a202ac0ad889f53431e2b7d11062260e691cc3"
+          },
+          "hashes": {
+            "sha-256": "3118b82c47b96140c7d6d51394a202ac0ad889f53431e2b7d11062260e691cc3"
+          },
+          "description": {
+            "text": "9206.docx .vbs"
+          }
+        },
+        {
+          "location": {
+            "uri": "urn:sha256:3c6c0ed1ff12b5489a6838b7a9d4ab84bb8e2b5f0b46fb093b39b0f030b5ef16"
+          },
+          "hashes": {
+            "sha-256": "3c6c0ed1ff12b5489a6838b7a9d4ab84bb8e2b5f0b46fb093b39b0f030b5ef16"
+          },
+          "description": {
+            "text": "AppFinalDesktop.vbs"
+          }
+        },
+        {
+          "location": {
+            "uri": "urn:sha256:9ff73802dfbfd20b78ab62ecc1a56bf739ecaf1475806a14ac6ccf02150adaa8"
+          },
+          "hashes": {
+            "sha-256": "9ff73802dfbfd20b78ab62ecc1a56bf739ecaf1475806a14ac6ccf02150adaa8"
+          },
+          "description": {
+            "text": "Додаток 7.pdf .vbs"
+          }
+        },
+        {
+          "location": {
+            "uri": "urn:sha256:2e38f3413f88b38ac5f958de12e6fec37dd53de3f8fb1644172e112346e5ede2"
+          },
+          "hashes": {
+            "sha-256": "2e38f3413f88b38ac5f958de12e6fec37dd53de3f8fb1644172e112346e5ede2"
+          },
+          "description": {
+            "text": "AppFinalDesktop.vbs"
+          }
+        },
+        {
+          "location": {
+            "uri": "urn:sha256:998b2d7d12aafe1aa99c17224cf157704b67853a58a0a6a00de776f2a2907b4a"
+          },
+          "hashes": {
+            "sha-256": "998b2d7d12aafe1aa99c17224cf157704b67853a58a0a6a00de776f2a2907b4a"
+          },
+          "description": {
+            "text": "file.htm"
+          }
+        }
+      ],
+      "results": [
+        {
+          "ruleId": "scalar-observation",
+          "level": "note",
+          "message": {
+            "text": "Local modeled value of maxWait"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 0
+                },
+                "region": {
+                  "startLine": 68,
+                  "byteOffset": 5688,
+                  "byteLength": 2
+                }
+              }
+            }
+          ],
+          "codeFlows": [
+            {
+              "message": {
+                "text": "Isolated local evaluation; program reachability not measured"
+              },
+              "threadFlows": [
+                {
+                  "locations": [
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "index": 0
+                          },
+                          "region": {
+                            "startLine": 68,
+                            "byteOffset": 5688,
+                            "byteLength": 2
+                          }
+                        }
+                      },
+                      "executionOrder": 1,
+                      "state": {
+                        "maxWait": {
+                          "text": "Integer 30"
+                        }
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "properties": {
+            "report": "6318634",
+            "semanticModelId": "typed-ast-sha256:3b26ccb21b6ed5cb0acfbd6f774645eb39b116c86711cf58eac19001d7f574e2",
+            "mode": "typed-ast",
+            "status": "ok",
+            "inputAssumptions": {}
+          }
+        },
+        {
+          "ruleId": "scalar-observation",
+          "level": "note",
+          "message": {
+            "text": "Local modeled value of waited"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 0
+                },
+                "region": {
+                  "startLine": 69,
+                  "byteOffset": 5706,
+                  "byteLength": 1
+                }
+              }
+            }
+          ],
+          "codeFlows": [
+            {
+              "message": {
+                "text": "Isolated local evaluation; program reachability not measured"
+              },
+              "threadFlows": [
+                {
+                  "locations": [
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "index": 0
+                          },
+                          "region": {
+                            "startLine": 69,
+                            "byteOffset": 5706,
+                            "byteLength": 1
+                          }
+                        }
+                      },
+                      "executionOrder": 1,
+                      "state": {
+                        "waited": {
+                          "text": "Integer 0"
+                        }
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "properties": {
+            "report": "6318634",
+            "semanticModelId": "typed-ast-sha256:3b26ccb21b6ed5cb0acfbd6f774645eb39b116c86711cf58eac19001d7f574e2",
+            "mode": "typed-ast",
+            "status": "ok",
+            "inputAssumptions": {}
+          }
+        },
+        {
+          "ruleId": "scalar-observation",
+          "level": "note",
+          "message": {
+            "text": "Local modeled value of waited"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 0
+                },
+                "region": {
+                  "startLine": 72,
+                  "byteOffset": 5832,
+                  "byteLength": 12
+                }
+              }
+            }
+          ],
+          "codeFlows": [
+            {
+              "message": {
+                "text": "Isolated local evaluation; program reachability not measured"
+              },
+              "threadFlows": [
+                {
+                  "locations": [
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "index": 0
+                          },
+                          "region": {
+                            "startLine": 72,
+                            "byteOffset": 5832,
+                            "byteLength": 12
+                          }
+                        }
+                      },
+                      "executionOrder": 1,
+                      "state": {
+                        "waited": {
+                          "text": "Double 0.5"
+                        },
+                        "input.waited": {
+                          "text": "Integer 0"
+                        }
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "properties": {
+            "report": "6318634",
+            "semanticModelId": "typed-ast-sha256:3b26ccb21b6ed5cb0acfbd6f774645eb39b116c86711cf58eac19001d7f574e2",
+            "mode": "typed-ast",
+            "status": "ok",
+            "inputAssumptions": {
+              "waited": "Integer 0"
+            }
+          }
+        },
+        {
+          "ruleId": "scalar-observation",
+          "level": "note",
+          "message": {
+            "text": "Local modeled value of maxWait"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 1
+                },
+                "region": {
+                  "startLine": 68,
+                  "byteOffset": 5663,
+                  "byteLength": 2
+                }
+              }
+            }
+          ],
+          "codeFlows": [
+            {
+              "message": {
+                "text": "Isolated local evaluation; program reachability not measured"
+              },
+              "threadFlows": [
+                {
+                  "locations": [
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "index": 1
+                          },
+                          "region": {
+                            "startLine": 68,
+                            "byteOffset": 5663,
+                            "byteLength": 2
+                          }
+                        }
+                      },
+                      "executionOrder": 1,
+                      "state": {
+                        "maxWait": {
+                          "text": "Integer 30"
+                        }
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "properties": {
+            "report": "6318634",
+            "semanticModelId": "typed-ast-sha256:3b26ccb21b6ed5cb0acfbd6f774645eb39b116c86711cf58eac19001d7f574e2",
+            "mode": "typed-ast",
+            "status": "ok",
+            "inputAssumptions": {}
+          }
+        },
+        {
+          "ruleId": "scalar-observation",
+          "level": "note",
+          "message": {
+            "text": "Local modeled value of waited"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 1
+                },
+                "region": {
+                  "startLine": 69,
+                  "byteOffset": 5681,
+                  "byteLength": 1
+                }
+              }
+            }
+          ],
+          "codeFlows": [
+            {
+              "message": {
+                "text": "Isolated local evaluation; program reachability not measured"
+              },
+              "threadFlows": [
+                {
+                  "locations": [
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "index": 1
+                          },
+                          "region": {
+                            "startLine": 69,
+                            "byteOffset": 5681,
+                            "byteLength": 1
+                          }
+                        }
+                      },
+                      "executionOrder": 1,
+                      "state": {
+                        "waited": {
+                          "text": "Integer 0"
+                        }
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "properties": {
+            "report": "6318634",
+            "semanticModelId": "typed-ast-sha256:3b26ccb21b6ed5cb0acfbd6f774645eb39b116c86711cf58eac19001d7f574e2",
+            "mode": "typed-ast",
+            "status": "ok",
+            "inputAssumptions": {}
+          }
+        },
+        {
+          "ruleId": "scalar-observation",
+          "level": "note",
+          "message": {
+            "text": "Local modeled value of waited"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 1
+                },
+                "region": {
+                  "startLine": 72,
+                  "byteOffset": 5807,
+                  "byteLength": 12
+                }
+              }
+            }
+          ],
+          "codeFlows": [
+            {
+              "message": {
+                "text": "Isolated local evaluation; program reachability not measured"
+              },
+              "threadFlows": [
+                {
+                  "locations": [
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "index": 1
+                          },
+                          "region": {
+                            "startLine": 72,
+                            "byteOffset": 5807,
+                            "byteLength": 12
+                          }
+                        }
+                      },
+                      "executionOrder": 1,
+                      "state": {
+                        "waited": {
+                          "text": "Double 0.5"
+                        },
+                        "input.waited": {
+                          "text": "Integer 0"
+                        }
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "properties": {
+            "report": "6318634",
+            "semanticModelId": "typed-ast-sha256:3b26ccb21b6ed5cb0acfbd6f774645eb39b116c86711cf58eac19001d7f574e2",
+            "mode": "typed-ast",
+            "status": "ok",
+            "inputAssumptions": {
+              "waited": "Integer 0"
+            }
+          }
+        },
+        {
+          "ruleId": "scalar-observation",
+          "level": "note",
+          "message": {
+            "text": "Local modeled value of maxFileSize"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 2
+                },
+                "region": {
+                  "startLine": 118,
+                  "byteOffset": 4462,
+                  "byteLength": 10
+                }
+              }
+            }
+          ],
+          "codeFlows": [
+            {
+              "message": {
+                "text": "Isolated local evaluation; program reachability not measured"
+              },
+              "threadFlows": [
+                {
+                  "locations": [
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "index": 2
+                          },
+                          "region": {
+                            "startLine": 118,
+                            "byteOffset": 4462,
+                            "byteLength": 10
+                          }
+                        }
+                      },
+                      "executionOrder": 1,
+                      "state": {
+                        "maxFileSize": {
+                          "text": "Long 1073741824"
+                        }
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "properties": {
+            "report": "6282902",
+            "semanticModelId": "typed-ast-sha256:3b26ccb21b6ed5cb0acfbd6f774645eb39b116c86711cf58eac19001d7f574e2",
+            "mode": "typed-ast",
+            "status": "ok",
+            "inputAssumptions": {}
+          }
+        },
+        {
+          "ruleId": "scalar-observation",
+          "level": "note",
+          "message": {
+            "text": "Local modeled value of maxWait"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 3
+                },
+                "region": {
+                  "startLine": 68,
+                  "byteOffset": 5663,
+                  "byteLength": 2
+                }
+              }
+            }
+          ],
+          "codeFlows": [
+            {
+              "message": {
+                "text": "Isolated local evaluation; program reachability not measured"
+              },
+              "threadFlows": [
+                {
+                  "locations": [
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "index": 3
+                          },
+                          "region": {
+                            "startLine": 68,
+                            "byteOffset": 5663,
+                            "byteLength": 2
+                          }
+                        }
+                      },
+                      "executionOrder": 1,
+                      "state": {
+                        "maxWait": {
+                          "text": "Integer 30"
+                        }
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "properties": {
+            "report": "6318634",
+            "semanticModelId": "typed-ast-sha256:3b26ccb21b6ed5cb0acfbd6f774645eb39b116c86711cf58eac19001d7f574e2",
+            "mode": "typed-ast",
+            "status": "ok",
+            "inputAssumptions": {}
+          }
+        },
+        {
+          "ruleId": "scalar-observation",
+          "level": "note",
+          "message": {
+            "text": "Local modeled value of waited"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 3
+                },
+                "region": {
+                  "startLine": 69,
+                  "byteOffset": 5681,
+                  "byteLength": 1
+                }
+              }
+            }
+          ],
+          "codeFlows": [
+            {
+              "message": {
+                "text": "Isolated local evaluation; program reachability not measured"
+              },
+              "threadFlows": [
+                {
+                  "locations": [
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "index": 3
+                          },
+                          "region": {
+                            "startLine": 69,
+                            "byteOffset": 5681,
+                            "byteLength": 1
+                          }
+                        }
+                      },
+                      "executionOrder": 1,
+                      "state": {
+                        "waited": {
+                          "text": "Integer 0"
+                        }
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "properties": {
+            "report": "6318634",
+            "semanticModelId": "typed-ast-sha256:3b26ccb21b6ed5cb0acfbd6f774645eb39b116c86711cf58eac19001d7f574e2",
+            "mode": "typed-ast",
+            "status": "ok",
+            "inputAssumptions": {}
+          }
+        },
+        {
+          "ruleId": "scalar-observation",
+          "level": "note",
+          "message": {
+            "text": "Local modeled value of waited"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 3
+                },
+                "region": {
+                  "startLine": 72,
+                  "byteOffset": 5807,
+                  "byteLength": 12
+                }
+              }
+            }
+          ],
+          "codeFlows": [
+            {
+              "message": {
+                "text": "Isolated local evaluation; program reachability not measured"
+              },
+              "threadFlows": [
+                {
+                  "locations": [
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "index": 3
+                          },
+                          "region": {
+                            "startLine": 72,
+                            "byteOffset": 5807,
+                            "byteLength": 12
+                          }
+                        }
+                      },
+                      "executionOrder": 1,
+                      "state": {
+                        "waited": {
+                          "text": "Double 0.5"
+                        },
+                        "input.waited": {
+                          "text": "Integer 0"
+                        }
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "properties": {
+            "report": "6318634",
+            "semanticModelId": "typed-ast-sha256:3b26ccb21b6ed5cb0acfbd6f774645eb39b116c86711cf58eac19001d7f574e2",
+            "mode": "typed-ast",
+            "status": "ok",
+            "inputAssumptions": {
+              "waited": "Integer 0"
+            }
+          }
+        },
+        {
+          "ruleId": "scalar-observation",
+          "level": "note",
+          "message": {
+            "text": "Local modeled value of maxFileSize"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 4
+                },
+                "region": {
+                  "startLine": 118,
+                  "byteOffset": 4462,
+                  "byteLength": 10
+                }
+              }
+            }
+          ],
+          "codeFlows": [
+            {
+              "message": {
+                "text": "Isolated local evaluation; program reachability not measured"
+              },
+              "threadFlows": [
+                {
+                  "locations": [
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "index": 4
+                          },
+                          "region": {
+                            "startLine": 118,
+                            "byteOffset": 4462,
+                            "byteLength": 10
+                          }
+                        }
+                      },
+                      "executionOrder": 1,
+                      "state": {
+                        "maxFileSize": {
+                          "text": "Long 1073741824"
+                        }
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "properties": {
+            "report": "6282902",
+            "semanticModelId": "typed-ast-sha256:3b26ccb21b6ed5cb0acfbd6f774645eb39b116c86711cf58eac19001d7f574e2",
+            "mode": "typed-ast",
+            "status": "ok",
+            "inputAssumptions": {}
+          }
+        },
+        {
+          "ruleId": "scalar-observation",
+          "level": "note",
+          "message": {
+            "text": "Local modeled value of ool0oo110o1"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 5
+                },
+                "region": {
+                  "startLine": 24,
+                  "byteOffset": 712,
+                  "byteLength": 1
+                }
+              }
+            }
+          ],
+          "codeFlows": [
+            {
+              "message": {
+                "text": "Isolated local evaluation; program reachability not measured"
+              },
+              "threadFlows": [
+                {
+                  "locations": [
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "index": 5
+                          },
+                          "region": {
+                            "startLine": 24,
+                            "byteOffset": 712,
+                            "byteLength": 1
+                          }
+                        }
+                      },
+                      "executionOrder": 1,
+                      "state": {
+                        "ool0oo110o1": {
+                          "text": "Integer 0"
+                        }
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "properties": {
+            "report": "37626",
+            "semanticModelId": "typed-ast-sha256:3b26ccb21b6ed5cb0acfbd6f774645eb39b116c86711cf58eac19001d7f574e2",
+            "mode": "typed-ast",
+            "status": "ok",
+            "inputAssumptions": {}
+          }
+        }
+      ]
+    }
+  ]
+}

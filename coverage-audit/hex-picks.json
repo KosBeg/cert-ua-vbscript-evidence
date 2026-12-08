@@ -1,0 +1,30 @@
+[
+  {
+    "report": "6276988",
+    "file_sha256": "0cea7d2fb0500acccdc53a33887f51f63ac2af96275e7b7090f3977e31626191",
+    "md5": "630e9c4728f909924e7dc05a08490594",
+    "line": 84,
+    "from_byte": 988,
+    "to_byte": 999,
+    "span_sha256": "cdc68cac19bfddd32ebd620bcd8544203cf6264359d51dc0f48a594f193c91cf",
+    "width": 3,
+    "expression": "710-(&H280)",
+    "decimal": "710",
+    "hex_literal": "&H280",
+    "encoding": "8bit"
+  },
+  {
+    "report": "6276988",
+    "file_sha256": "0cea7d2fb0500acccdc53a33887f51f63ac2af96275e7b7090f3977e31626191",
+    "md5": "630e9c4728f909924e7dc05a08490594",
+    "line": 84,
+    "from_byte": 1039,
+    "to_byte": 1049,
+    "span_sha256": "7367aeb927b4aee88a5f0d173a63cab843260ee9305f7468005995d2dd599c5a",
+    "width": 2,
+    "expression": "325-(&HE2)",
+    "decimal": "325",
+    "hex_literal": "&HE2",
+    "encoding": "8bit"
+  }
+]

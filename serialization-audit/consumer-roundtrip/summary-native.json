@@ -1,0 +1,30 @@
+{
+  "engine": "5.8.16384",
+  "cases": 394,
+  "counts": [
+    {
+      "scope": "inner-conversion",
+      "policy": "explicit-type",
+      "same_character": true,
+      "positions": 63
+    },
+    {
+      "scope": "inner-conversion",
+      "policy": "numeric-literal",
+      "same_character": true,
+      "positions": 63
+    },
+    {
+      "scope": "whole-result",
+      "policy": "explicit-type",
+      "same_character": true,
+      "positions": 134
+    },
+    {
+      "scope": "whole-result",
+      "policy": "numeric-literal",
+      "same_character": true,
+      "positions": 134
+    }
+  ]
+}

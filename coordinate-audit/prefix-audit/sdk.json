@@ -1,0 +1,177 @@
+{
+  "sdkVersion": "5.8.0\u002B33e5e287d4136acf2b1358c6cee0671126d61e6c",
+  "sdkSha256": "30575bb72af54b22dc72d9964a3954648fd11ba0bce268c7f512d47bedfbe025",
+  "cases": [
+    {
+      "id": 0,
+      "group": "own-coordinate",
+      "sdkReturnedInput": true,
+      "byteDigestMatches": true,
+      "textByteStart": 4548,
+      "textByteEnd": 4549,
+      "textAndByteAgree": true
+    },
+    {
+      "id": 1,
+      "group": "own-coordinate",
+      "sdkReturnedInput": true,
+      "byteDigestMatches": true,
+      "textByteStart": 4548,
+      "textByteEnd": 4549,
+      "textAndByteAgree": true
+    },
+    {
+      "id": 2,
+      "group": "copied-utf8-coordinate",
+      "sdkReturnedInput": true,
+      "byteDigestMatches": true,
+      "textByteStart": 4516,
+      "textByteEnd": 4517,
+      "textAndByteAgree": false
+    },
+    {
+      "id": 3,
+      "group": "own-coordinate",
+      "sdkReturnedInput": true,
+      "byteDigestMatches": true,
+      "textByteStart": 4548,
+      "textByteEnd": 4549,
+      "textAndByteAgree": true
+    },
+    {
+      "id": 4,
+      "group": "copied-utf8-coordinate",
+      "sdkReturnedInput": true,
+      "byteDigestMatches": true,
+      "textByteStart": 4516,
+      "textByteEnd": 4517,
+      "textAndByteAgree": false
+    },
+    {
+      "id": 5,
+      "group": "own-coordinate",
+      "sdkReturnedInput": true,
+      "byteDigestMatches": true,
+      "textByteStart": 1113,
+      "textByteEnd": 1114,
+      "textAndByteAgree": true
+    },
+    {
+      "id": 6,
+      "group": "own-coordinate",
+      "sdkReturnedInput": true,
+      "byteDigestMatches": true,
+      "textByteStart": 1113,
+      "textByteEnd": 1114,
+      "textAndByteAgree": true
+    },
+    {
+      "id": 7,
+      "group": "copied-utf8-coordinate",
+      "sdkReturnedInput": true,
+      "byteDigestMatches": true,
+      "textByteStart": 1104,
+      "textByteEnd": 1105,
+      "textAndByteAgree": false
+    },
+    {
+      "id": 8,
+      "group": "own-coordinate",
+      "sdkReturnedInput": true,
+      "byteDigestMatches": true,
+      "textByteStart": 4548,
+      "textByteEnd": 4549,
+      "textAndByteAgree": true
+    },
+    {
+      "id": 9,
+      "group": "own-coordinate",
+      "sdkReturnedInput": true,
+      "byteDigestMatches": true,
+      "textByteStart": 4548,
+      "textByteEnd": 4549,
+      "textAndByteAgree": true
+    },
+    {
+      "id": 10,
+      "group": "copied-utf8-coordinate",
+      "sdkReturnedInput": true,
+      "byteDigestMatches": true,
+      "textByteStart": 4516,
+      "textByteEnd": 4517,
+      "textAndByteAgree": false
+    },
+    {
+      "id": 11,
+      "group": "own-coordinate",
+      "sdkReturnedInput": true,
+      "byteDigestMatches": true,
+      "textByteStart": 4548,
+      "textByteEnd": 4549,
+      "textAndByteAgree": true
+    },
+    {
+      "id": 12,
+      "group": "copied-utf8-coordinate",
+      "sdkReturnedInput": true,
+      "byteDigestMatches": true,
+      "textByteStart": 4516,
+      "textByteEnd": 4517,
+      "textAndByteAgree": false
+    },
+    {
+      "id": 13,
+      "group": "own-coordinate",
+      "sdkReturnedInput": true,
+      "byteDigestMatches": true,
+      "textByteStart": 1113,
+      "textByteEnd": 1114,
+      "textAndByteAgree": true
+    },
+    {
+      "id": 14,
+      "group": "own-coordinate",
+      "sdkReturnedInput": true,
+      "byteDigestMatches": true,
+      "textByteStart": 1113,
+      "textByteEnd": 1114,
+      "textAndByteAgree": true
+    },
+    {
+      "id": 15,
+      "group": "copied-utf8-coordinate",
+      "sdkReturnedInput": true,
+      "byteDigestMatches": true,
+      "textByteStart": 1104,
+      "textByteEnd": 1105,
+      "textAndByteAgree": false
+    },
+    {
+      "id": 16,
+      "group": "own-coordinate",
+      "sdkReturnedInput": true,
+      "byteDigestMatches": true,
+      "textByteStart": 1113,
+      "textByteEnd": 1114,
+      "textAndByteAgree": true
+    },
+    {
+      "id": 17,
+      "group": "own-coordinate",
+      "sdkReturnedInput": true,
+      "byteDigestMatches": true,
+      "textByteStart": 1113,
+      "textByteEnd": 1114,
+      "textAndByteAgree": true
+    },
+    {
+      "id": 18,
+      "group": "copied-utf8-coordinate",
+      "sdkReturnedInput": true,
+      "byteDigestMatches": true,
+      "textByteStart": 1104,
+      "textByteEnd": 1105,
+      "textAndByteAgree": false
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+[
+  {
+    "label": "if ch>=48 And ch<=57",
+    "source_layer": "official figure crop",
+    "certificate_url": "https://cert.gov.ua/article/3192088",
+    "report": "3192088",
+    "date": "08.12.2022",
+    "retrieved_response_sha256": "e00ddce6d2c144f374e3b8c37fc4a7aa780376dfec381cd706dd3498f3608836",
+    "figure_sha256": "7757fde84e5074d3a276ff687d82219b614db77bf43520727c2879ea4503751e",
+    "figure_index": 1,
+    "original_dimensions": [
+      2836,
+      1820
+    ],
+    "xyxy": [
+      2253,
+      599,
+      2448,
+      617
+    ],
+    "cropped_image_sha256": "35f868b20a29ffd57e5dc4df62c4245a2cae04567317dde3ae2410506bd50acd",
+    "file": "compound.png"
+  },
+  {
+    "label": "For i=0 To 255",
+    "source_layer": "official figure crop",
+    "certificate_url": "https://cert.gov.ua/article/3192088",
+    "report": "3192088",
+    "date": "08.12.2022",
+    "retrieved_response_sha256": "e00ddce6d2c144f374e3b8c37fc4a7aa780376dfec381cd706dd3498f3608836",
+    "figure_sha256": "7757fde84e5074d3a276ff687d82219b614db77bf43520727c2879ea4503751e",
+    "figure_index": 1,
+    "original_dimensions": [
+      2836,
+      1820
+    ],
+    "xyxy": [
+      1435,
+      1379,
+      1575,
+      1396
+    ],
+    "cropped_image_sha256": "8a6354a98f1ca22e7514e9713a287a4e1a6d8d2ff2a1096692a806685db95c7f",
+    "file": "for-header.png"
+  },
+  {
+    "label": "if nDot>1",
+    "source_layer": "official figure crop",
+    "certificate_url": "https://cert.gov.ua/article/3192088",
+    "report": "3192088",
+    "date": "08.12.2022",
+    "retrieved_response_sha256": "e00ddce6d2c144f374e3b8c37fc4a7aa780376dfec381cd706dd3498f3608836",
+    "figure_sha256": "7757fde84e5074d3a276ff687d82219b614db77bf43520727c2879ea4503751e",
+    "figure_index": 1,
+    "original_dimensions": [
+      2836,
+      1820
+    ],
+    "xyxy": [
+      2227,
+      1576,
+      2310,
+      1593
+    ],
+    "cropped_image_sha256": "09b911ba8152246ec5bab172fbff9a6ec4b5ecf82c3ee83ea3aa8b0f6f46bbff",
+    "file": "one-condition.png"
+  }
+]

@@ -1,0 +1,730 @@
+{
+  "version": "2.1.0",
+  "$schema": "https://docs.oasis-open.org/sarif/sarif/v2.1.0/errata01/os/schemas/sarif-schema-2.1.0.json",
+  "runs": [
+    {
+      "tool": {
+        "driver": {
+          "name": "Typed observation audit",
+          "version": "2026.12.08.3",
+          "informationUri": "https://github.com/KosBeg/cert-ua-vbscript-evidence",
+          "rules": [
+            {
+              "id": "typed-observation",
+              "shortDescription": {
+                "text": "Typed local state observation"
+              }
+            }
+          ]
+        }
+      },
+      "artifacts": [
+        {
+          "location": {
+            "uri": "urn:sha256:3118b82c47b96140c7d6d51394a202ac0ad889f53431e2b7d11062260e691cc3"
+          },
+          "hashes": {
+            "sha-256": "3118b82c47b96140c7d6d51394a202ac0ad889f53431e2b7d11062260e691cc3"
+          }
+        }
+      ],
+      "results": [
+        {
+          "ruleId": "typed-observation",
+          "ruleIndex": 0,
+          "level": "note",
+          "kind": "informational",
+          "message": {
+            "text": "full native probe"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 0
+                },
+                "region": {
+                  "byteOffset": 5653,
+                  "byteLength": 29
+                }
+              }
+            }
+          ],
+          "codeFlows": [
+            {
+              "threadFlows": [
+                {
+                  "locations": [
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "index": 0
+                          },
+                          "region": {
+                            "byteOffset": 5653,
+                            "byteLength": 29
+                          }
+                        }
+                      },
+                      "state": {
+                        "maxwait": {
+                          "text": "Integer 30"
+                        },
+                        "waited": {
+                          "text": "Integer 0"
+                        }
+                      },
+                      "executionOrder": 0
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "index": 0
+                          },
+                          "region": {
+                            "byteOffset": 5653,
+                            "byteLength": 29
+                          }
+                        }
+                      },
+                      "state": {
+                        "maxwait": {
+                          "text": "Integer 30"
+                        },
+                        "waited": {
+                          "text": "Integer 0"
+                        }
+                      },
+                      "executionOrder": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "properties": {
+            "entry": "C0/full",
+            "bulletin": "6318634",
+            "mode": "isolated observation",
+            "pointSide": "after",
+            "profile": "native VBScript 5.8.16384",
+            "assumptions": [
+              "original initializers in isolation"
+            ],
+            "producerLogSha256": "b79da689967cfa7d20e9ea4512e77978e7c8c97971a3aefd8ee470582886edbd",
+            "cutSha256": "720a1b4ed207776538c0a00d706e448b29c7c4aa974b67a7f3a52b0161743301"
+          }
+        },
+        {
+          "ruleId": "typed-observation",
+          "ruleIndex": 0,
+          "level": "note",
+          "kind": "informational",
+          "message": {
+            "text": "independent projected native probe"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 0
+                },
+                "region": {
+                  "byteOffset": 5653,
+                  "byteLength": 29
+                }
+              }
+            }
+          ],
+          "codeFlows": [
+            {
+              "threadFlows": [
+                {
+                  "locations": [
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "index": 0
+                          },
+                          "region": {
+                            "byteOffset": 5653,
+                            "byteLength": 29
+                          }
+                        }
+                      },
+                      "state": {
+                        "maxwait": {
+                          "text": "Integer 30"
+                        },
+                        "waited": {
+                          "text": "Integer 0"
+                        }
+                      },
+                      "executionOrder": 0
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "index": 0
+                          },
+                          "region": {
+                            "byteOffset": 5653,
+                            "byteLength": 29
+                          }
+                        }
+                      },
+                      "state": {
+                        "waited": {
+                          "text": "Integer 0"
+                        }
+                      },
+                      "executionOrder": 1
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "properties": {
+            "entry": "C0/overlap",
+            "bulletin": "6318634",
+            "mode": "isolated observation",
+            "pointSide": "after",
+            "profile": "native VBScript 5.8.16384",
+            "assumptions": [
+              "original initializers in isolation"
+            ],
+            "producerLogSha256": "406cf9c9ec4c772f2581b3a20cb9e8fbd1869c3838d1a57b00e7a20e7259446d",
+            "cutSha256": "720a1b4ed207776538c0a00d706e448b29c7c4aa974b67a7f3a52b0161743301"
+          }
+        },
+        {
+          "ruleId": "typed-observation",
+          "ruleIndex": 0,
+          "level": "note",
+          "kind": "informational",
+          "message": {
+            "text": "full native probe"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 0
+                },
+                "region": {
+                  "byteOffset": 5798,
+                  "byteLength": 21
+                }
+              }
+            }
+          ],
+          "codeFlows": [
+            {
+              "threadFlows": [
+                {
+                  "locations": [
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "index": 0
+                          },
+                          "region": {
+                            "byteOffset": 5798,
+                            "byteLength": 21
+                          }
+                        }
+                      },
+                      "state": {
+                        "maxwait": {
+                          "text": "Integer 30"
+                        },
+                        "waited": {
+                          "text": "Integer 0"
+                        }
+                      },
+                      "executionOrder": 2
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "index": 0
+                          },
+                          "region": {
+                            "byteOffset": 5798,
+                            "byteLength": 21
+                          }
+                        }
+                      },
+                      "state": {
+                        "maxwait": {
+                          "text": "Integer 30"
+                        },
+                        "waited": {
+                          "text": "Integer 0"
+                        }
+                      },
+                      "executionOrder": 3
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "properties": {
+            "entry": "S1.pre/full",
+            "bulletin": "6318634",
+            "mode": "isolated observation",
+            "pointSide": "before",
+            "profile": "native VBScript 5.8.16384",
+            "assumptions": [
+              "original initializers in isolation",
+              "one local update assumed to be reached"
+            ],
+            "producerLogSha256": "b79da689967cfa7d20e9ea4512e77978e7c8c97971a3aefd8ee470582886edbd",
+            "cutSha256": "1472a38d184d2f3a1e7a23b6bf30c3a18999e34cbd415d815e89aade8eb7d835"
+          }
+        },
+        {
+          "ruleId": "typed-observation",
+          "ruleIndex": 0,
+          "level": "note",
+          "kind": "informational",
+          "message": {
+            "text": "independent projected native probe"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 0
+                },
+                "region": {
+                  "byteOffset": 5798,
+                  "byteLength": 21
+                }
+              }
+            }
+          ],
+          "codeFlows": [
+            {
+              "threadFlows": [
+                {
+                  "locations": [
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "index": 0
+                          },
+                          "region": {
+                            "byteOffset": 5798,
+                            "byteLength": 21
+                          }
+                        }
+                      },
+                      "state": {
+                        "maxwait": {
+                          "text": "Integer 30"
+                        },
+                        "waited": {
+                          "text": "Integer 0"
+                        }
+                      },
+                      "executionOrder": 2
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "index": 0
+                          },
+                          "region": {
+                            "byteOffset": 5798,
+                            "byteLength": 21
+                          }
+                        }
+                      },
+                      "state": {
+                        "waited": {
+                          "text": "Integer 0"
+                        }
+                      },
+                      "executionOrder": 3
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "properties": {
+            "entry": "S1.pre/overlap",
+            "bulletin": "6318634",
+            "mode": "isolated observation",
+            "pointSide": "before",
+            "profile": "native VBScript 5.8.16384",
+            "assumptions": [
+              "original initializers in isolation",
+              "one local update assumed to be reached"
+            ],
+            "producerLogSha256": "406cf9c9ec4c772f2581b3a20cb9e8fbd1869c3838d1a57b00e7a20e7259446d",
+            "cutSha256": "1472a38d184d2f3a1e7a23b6bf30c3a18999e34cbd415d815e89aade8eb7d835"
+          }
+        },
+        {
+          "ruleId": "typed-observation",
+          "ruleIndex": 0,
+          "level": "note",
+          "kind": "informational",
+          "message": {
+            "text": "full native probe"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 0
+                },
+                "region": {
+                  "byteOffset": 5798,
+                  "byteLength": 21
+                }
+              }
+            }
+          ],
+          "codeFlows": [
+            {
+              "threadFlows": [
+                {
+                  "locations": [
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "index": 0
+                          },
+                          "region": {
+                            "byteOffset": 5798,
+                            "byteLength": 21
+                          }
+                        }
+                      },
+                      "state": {
+                        "maxwait": {
+                          "text": "Integer 30"
+                        },
+                        "waited": {
+                          "text": "Integer 0"
+                        }
+                      },
+                      "executionOrder": 2
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "index": 0
+                          },
+                          "region": {
+                            "byteOffset": 5798,
+                            "byteLength": 21
+                          }
+                        }
+                      },
+                      "state": {
+                        "maxwait": {
+                          "text": "Integer 30"
+                        },
+                        "waited": {
+                          "text": "Double 0.5"
+                        }
+                      },
+                      "executionOrder": 3
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "properties": {
+            "entry": "S1.post/full",
+            "bulletin": "6318634",
+            "mode": "isolated observation",
+            "pointSide": "after",
+            "profile": "native VBScript 5.8.16384",
+            "assumptions": [
+              "original initializers in isolation",
+              "one local update assumed to be reached"
+            ],
+            "producerLogSha256": "b79da689967cfa7d20e9ea4512e77978e7c8c97971a3aefd8ee470582886edbd",
+            "cutSha256": "32f446a437a4aaf1ad1d4e4580b10bbc96c7b1973f11bb5b2e5a52193390d831"
+          }
+        },
+        {
+          "ruleId": "typed-observation",
+          "ruleIndex": 0,
+          "level": "note",
+          "kind": "informational",
+          "message": {
+            "text": "independent projected native probe"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 0
+                },
+                "region": {
+                  "byteOffset": 5798,
+                  "byteLength": 21
+                }
+              }
+            }
+          ],
+          "codeFlows": [
+            {
+              "threadFlows": [
+                {
+                  "locations": [
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "index": 0
+                          },
+                          "region": {
+                            "byteOffset": 5798,
+                            "byteLength": 21
+                          }
+                        }
+                      },
+                      "state": {
+                        "maxwait": {
+                          "text": "Integer 30"
+                        },
+                        "waited": {
+                          "text": "Integer 0"
+                        }
+                      },
+                      "executionOrder": 2
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "index": 0
+                          },
+                          "region": {
+                            "byteOffset": 5798,
+                            "byteLength": 21
+                          }
+                        }
+                      },
+                      "state": {
+                        "waited": {
+                          "text": "Double 0.5"
+                        }
+                      },
+                      "executionOrder": 3
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "properties": {
+            "entry": "S1.post/overlap",
+            "bulletin": "6318634",
+            "mode": "isolated observation",
+            "pointSide": "after",
+            "profile": "native VBScript 5.8.16384",
+            "assumptions": [
+              "original initializers in isolation",
+              "one local update assumed to be reached"
+            ],
+            "producerLogSha256": "406cf9c9ec4c772f2581b3a20cb9e8fbd1869c3838d1a57b00e7a20e7259446d",
+            "cutSha256": "32f446a437a4aaf1ad1d4e4580b10bbc96c7b1973f11bb5b2e5a52193390d831"
+          }
+        },
+        {
+          "ruleId": "typed-observation",
+          "ruleIndex": 0,
+          "level": "note",
+          "kind": "informational",
+          "message": {
+            "text": "projection of the observed full state"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 0
+                },
+                "region": {
+                  "byteOffset": 5798,
+                  "byteLength": 21
+                }
+              }
+            }
+          ],
+          "codeFlows": [
+            {
+              "threadFlows": [
+                {
+                  "locations": [
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "index": 0
+                          },
+                          "region": {
+                            "byteOffset": 5798,
+                            "byteLength": 21
+                          }
+                        }
+                      },
+                      "state": {
+                        "maxwait": {
+                          "text": "Integer 30"
+                        },
+                        "waited": {
+                          "text": "Integer 0"
+                        }
+                      },
+                      "executionOrder": 2
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "index": 0
+                          },
+                          "region": {
+                            "byteOffset": 5798,
+                            "byteLength": 21
+                          }
+                        }
+                      },
+                      "state": {
+                        "maxwait": {
+                          "text": "Integer 30"
+                        }
+                      },
+                      "executionOrder": 3
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "properties": {
+            "entry": "S1.pre/maxwait",
+            "bulletin": "6318634",
+            "mode": "isolated observation",
+            "pointSide": "before",
+            "profile": "native VBScript 5.8.16384",
+            "assumptions": [
+              "original initializers in isolation",
+              "one local update assumed to be reached"
+            ],
+            "producerLogSha256": "b79da689967cfa7d20e9ea4512e77978e7c8c97971a3aefd8ee470582886edbd",
+            "cutSha256": "1472a38d184d2f3a1e7a23b6bf30c3a18999e34cbd415d815e89aade8eb7d835"
+          }
+        },
+        {
+          "ruleId": "typed-observation",
+          "ruleIndex": 0,
+          "level": "note",
+          "kind": "informational",
+          "message": {
+            "text": "projection of the observed full state"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 0
+                },
+                "region": {
+                  "byteOffset": 5798,
+                  "byteLength": 21
+                }
+              }
+            }
+          ],
+          "codeFlows": [
+            {
+              "threadFlows": [
+                {
+                  "locations": [
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "index": 0
+                          },
+                          "region": {
+                            "byteOffset": 5798,
+                            "byteLength": 21
+                          }
+                        }
+                      },
+                      "state": {
+                        "maxwait": {
+                          "text": "Integer 30"
+                        },
+                        "waited": {
+                          "text": "Integer 0"
+                        }
+                      },
+                      "executionOrder": 2
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "index": 0
+                          },
+                          "region": {
+                            "byteOffset": 5798,
+                            "byteLength": 21
+                          }
+                        }
+                      },
+                      "state": {
+                        "maxwait": {
+                          "text": "Integer 30"
+                        }
+                      },
+                      "executionOrder": 3
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "properties": {
+            "entry": "S1.post/maxwait",
+            "bulletin": "6318634",
+            "mode": "isolated observation",
+            "pointSide": "after",
+            "profile": "native VBScript 5.8.16384",
+            "assumptions": [
+              "original initializers in isolation",
+              "one local update assumed to be reached"
+            ],
+            "producerLogSha256": "b79da689967cfa7d20e9ea4512e77978e7c8c97971a3aefd8ee470582886edbd",
+            "cutSha256": "32f446a437a4aaf1ad1d4e4580b10bbc96c7b1973f11bb5b2e5a52193390d831"
+          }
+        }
+      ]
+    }
+  ]
+}
