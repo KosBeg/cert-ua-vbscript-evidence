@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="490" viewBox="0 0 1440 490">
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7.3" refY="3.5" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L8,3.5 L0,7 z" fill="#33495b"/></marker></defs>
+<rect width="1440" height="490" fill="white"/>
+<g font-family="Noto Sans, sans-serif" fill="#132633"><text x="720" y="49" font-size="33" font-weight="700" text-anchor="middle">Виділений вираз із матеріалів CERT-UA</text>
+<path d="M 720 67 V 80 H 255 V 104" fill="none" stroke="#33495b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M 255 80 H 25 V 377 H 55" fill="none" stroke="#33495b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 8" marker-end="url(#arrow)"/>
+<path d="M 450 179 H 520" fill="none" stroke="#33495b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M 915 179 H 985" fill="none" stroke="#33495b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M 1185 250 V 322" fill="none" stroke="#33495b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M 450 377 H 600" fill="none" stroke="#33495b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="55" y="108" width="395" height="142" rx="13" fill="#f5f7f9" stroke="#63798a" stroke-width="3"/>
+<text x="252.5" y="156" font-size="33" font-weight="700" text-anchor="middle">1. Читання</text>
+<text x="252.5" y="192" font-size="25" font-weight="400" text-anchor="middle">Значення й підтип літерала</text>
+<rect x="520" y="108" width="395" height="142" rx="13" fill="#f5f7f9" stroke="#63798a" stroke-width="3"/>
+<text x="717.5" y="156" font-size="33" font-weight="700" text-anchor="middle">2. Обчислення</text>
+<text x="717.5" y="192" font-size="25" font-weight="400" text-anchor="middle">Значення й підтип результату</text>
+<rect x="985" y="108" width="400" height="142" rx="13" fill="#f5f7f9" stroke="#63798a" stroke-width="3"/>
+<text x="1185.0" y="156" font-size="33" font-weight="700" text-anchor="middle">3. Серіалізація</text>
+<text x="1185.0" y="192" font-size="25" font-weight="400" text-anchor="middle">Друк і повторне читання</text>
+<rect x="55" y="326" width="395" height="120" rx="13" fill="#f5f7f9" stroke="#63798a" stroke-width="3"/>
+<text x="252.5" y="369" font-size="33" font-weight="700" text-anchor="middle">Вихідний вираз</text>
+<text x="252.5" y="405" font-size="25" font-weight="400" text-anchor="middle">Оракул WSH і Wine</text>
+<rect x="600" y="326" width="785" height="120" rx="13" fill="#e5f2f6" stroke="#215b73" stroke-width="3"/>
+<text x="992.5" y="369" font-size="33" font-weight="700" text-anchor="middle">Зіставлення спостережень</text>
+<text x="992.5" y="405" font-size="25" font-weight="400" text-anchor="middle">Число, підтип, результат Chr або умови</text></g></svg>
