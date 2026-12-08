@@ -1,0 +1,55 @@
+{
+  "packageId": "Sarif.Sdk",
+  "packageVersion": "5.9.0",
+  "sdkVersion": "5.9.0+96b1b74f2f1d68530d0530845404d35338655f8d",
+  "sdkSha256": "3897a49ca7c047b15fa790e7b7e066deac46ef36af366648e8b649fc1b35becf",
+  "packageSha256": "1ad0339f3204fa8c5a7caf3e60d3550a61d321513043c538093056a2247febd5",
+  "adapterSha256": "e3682a23818455860c0892303a7946d332c51cef3e79caa89ba16e3978a12408",
+  "decoder": "ISO-8859-1",
+  "newlineSequences": {
+    "default": [
+      "\r\n",
+      "\n"
+    ],
+    "nel": [
+      "\r\n",
+      "\n",
+      "\u0085"
+    ]
+  },
+  "authenticSites": 68,
+  "sources": 5,
+  "calls": 136,
+  "counts": {
+    "default": {
+      "same_bytes": 68
+    },
+    "nel": {
+      "same_bytes": 54,
+      "different_bytes": 12,
+      "line_out_of_range": 2
+    }
+  },
+  "changedFrom5_8_0": [],
+  "mismatchesWithFixedIndexPrediction": [],
+  "archivedRegions": {
+    "calls": 291,
+    "counts": {
+      "historical": {
+        "different_bytes": 12,
+        "sdk_returned_input": 12
+      },
+      "corrected": {
+        "no_text": 11,
+        "sdk_returned_input": 12,
+        "same_bytes": 1
+      },
+      "expanded": {
+        "same_bytes": 199,
+        "sdk_returned_input": 267,
+        "no_text": 68
+      }
+    },
+    "changedFrom5_8_0": []
+  }
+}
