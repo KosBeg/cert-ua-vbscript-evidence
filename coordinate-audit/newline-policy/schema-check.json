@@ -1,0 +1,23 @@
+{
+  "validated_files": [
+    "coordinate-audit/baseline/observations.sarif",
+    "coordinate-audit/historical-byte-regions-verified.sarif",
+    "coordinate-audit/newline-policy/default.sarif",
+    "coordinate-audit/newline-policy/nel.sarif",
+    "coordinate-audit/regions.sarif",
+    "coordinate-audit/relative-repair/conditional.sarif",
+    "cut-audit/historical-order.sarif",
+    "cut-audit/loop-observations/loop-flows.sarif",
+    "cut-audit/scope/calibrated-order.sarif",
+    "cut-audit/scope/local-order.sarif",
+    "cut-audit/verified-order.sarif",
+    "phase/phase.sarif",
+    "sites/observations.sarif",
+    "state-audit/claims.sarif"
+  ],
+  "validator_version": "4.25.1",
+  "validated_original_as": "2.1.0",
+  "metadata_only_projection_as": "2.2 CSD01",
+  "csd01_schema_sha256": "2744898c92e9b3933cb3ceffaca303870a1b72b71ed780de4f7697f200e35878",
+  "errors": 0
+}

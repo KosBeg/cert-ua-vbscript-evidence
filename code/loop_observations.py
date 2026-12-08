@@ -8,6 +8,9 @@ import json
 from pathlib import Path
 
 
+EXPORTER_VERSION = "2026.12.08.4"
+
+
 def read_json(path):
     return json.loads(path.read_text(encoding="utf-8"))
 
@@ -106,7 +109,7 @@ def exported_flow(root, source, captures):
                         "message": {"text": f"{label.capitalize()} observation of the local loop index"},
                         "locations": [location], "codeFlows": [{"threadFlows": [{"id": label, "locations": points}]}]})
     return {"version": "2.1.0", "$schema": "https://docs.oasis-open.org/sarif/sarif/v2.1.0/errata01/os/schemas/sarif-schema-2.1.0.json",
-            "runs": [{"tool": {"driver": {"name": "Loop index observation", "version": (root / "VERSION").read_text().strip(),
+            "runs": [{"tool": {"driver": {"name": "Loop index observation", "version": EXPORTER_VERSION,
                       "informationUri": "https://github.com/KosBeg/cert-ua-vbscript-evidence",
                       "rules": [{"id": "loop-index", "shortDescription": {"text": "Observed local loop index"}}]}},
                       "artifacts": [{"location": {"uri": "urn:sha256:" + reference}, "hashes": {"sha-256": reference}}],

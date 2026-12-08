@@ -1,0 +1,1985 @@
+{
+  "$schema": "https://docs.oasis-open.org/sarif/sarif/v2.1.0/os/schemas/sarif-schema-2.1.0.json",
+  "version": "2.1.0",
+  "runs": [
+    {
+      "tool": {
+        "driver": {
+          "name": "VBScript newline-policy comparison",
+          "version": "2026.12.08.5",
+          "informationUri": "https://github.com/KosBeg/cert-ua-vbscript-evidence",
+          "rules": [
+            {
+              "id": "source-region",
+              "shortDescription": {
+                "text": "Verified source region"
+              }
+            }
+          ]
+        }
+      },
+      "columnKind": "utf16CodeUnits",
+      "newlineSequences": [
+        "\r\n",
+        "\n"
+      ],
+      "artifacts": [
+        {
+          "location": {
+            "uri": "urn:sha256:9021d92a530bbb7b865d4842cc1b933e5b397d7a95c3f6a02db1c2512684222d"
+          },
+          "hashes": {
+            "sha-256": "9021d92a530bbb7b865d4842cc1b933e5b397d7a95c3f6a02db1c2512684222d"
+          },
+          "encoding": "ISO-8859-1"
+        },
+        {
+          "location": {
+            "uri": "urn:sha256:3c6c0ed1ff12b5489a6838b7a9d4ab84bb8e2b5f0b46fb093b39b0f030b5ef16"
+          },
+          "hashes": {
+            "sha-256": "3c6c0ed1ff12b5489a6838b7a9d4ab84bb8e2b5f0b46fb093b39b0f030b5ef16"
+          },
+          "encoding": "ISO-8859-1"
+        },
+        {
+          "location": {
+            "uri": "urn:sha256:2e38f3413f88b38ac5f958de12e6fec37dd53de3f8fb1644172e112346e5ede2"
+          },
+          "hashes": {
+            "sha-256": "2e38f3413f88b38ac5f958de12e6fec37dd53de3f8fb1644172e112346e5ede2"
+          },
+          "encoding": "ISO-8859-1"
+        },
+        {
+          "location": {
+            "uri": "urn:sha256:9ff73802dfbfd20b78ab62ecc1a56bf739ecaf1475806a14ac6ccf02150adaa8"
+          },
+          "hashes": {
+            "sha-256": "9ff73802dfbfd20b78ab62ecc1a56bf739ecaf1475806a14ac6ccf02150adaa8"
+          },
+          "encoding": "ISO-8859-1"
+        },
+        {
+          "location": {
+            "uri": "urn:sha256:3118b82c47b96140c7d6d51394a202ac0ad889f53431e2b7d11062260e691cc3"
+          },
+          "hashes": {
+            "sha-256": "3118b82c47b96140c7d6d51394a202ac0ad889f53431e2b7d11062260e691cc3"
+          },
+          "encoding": "ISO-8859-1"
+        }
+      ],
+      "results": [
+        {
+          "ruleId": "source-region",
+          "level": "note",
+          "message": {
+            "text": "Region in the ISO-8859-1 comparison"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 0
+                },
+                "region": {
+                  "byteOffset": 5688,
+                  "byteLength": 2,
+                  "startLine": 68,
+                  "startColumn": 16,
+                  "endLine": 68,
+                  "endColumn": 18
+                }
+              }
+            }
+          ],
+          "properties": {
+            "spanSha256": "624b60c58c9d8bfb6ff1886c2fd605d2adeb6ea4da576068201b6c6958ce93f4",
+            "bulletin": "6318634"
+          }
+        },
+        {
+          "ruleId": "source-region",
+          "level": "note",
+          "message": {
+            "text": "Region in the ISO-8859-1 comparison"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 0
+                },
+                "region": {
+                  "byteOffset": 5706,
+                  "byteLength": 1,
+                  "startLine": 69,
+                  "startColumn": 15,
+                  "endLine": 69,
+                  "endColumn": 16
+                }
+              }
+            }
+          ],
+          "properties": {
+            "spanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+            "bulletin": "6318634"
+          }
+        },
+        {
+          "ruleId": "source-region",
+          "level": "note",
+          "message": {
+            "text": "Region in the ISO-8859-1 comparison"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 0
+                },
+                "region": {
+                  "byteOffset": 5832,
+                  "byteLength": 12,
+                  "startLine": 72,
+                  "startColumn": 16,
+                  "endLine": 72,
+                  "endColumn": 28
+                }
+              }
+            }
+          ],
+          "properties": {
+            "spanSha256": "0d9c71d32d52d29019ef37e1198caefb64a23dcf33eb925dbe9aae86923c76be",
+            "bulletin": "6318634"
+          }
+        },
+        {
+          "ruleId": "source-region",
+          "level": "note",
+          "message": {
+            "text": "Region in the ISO-8859-1 comparison"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 0
+                },
+                "region": {
+                  "byteOffset": 4047,
+                  "byteLength": 21,
+                  "startLine": 32,
+                  "startColumn": 4,
+                  "endLine": 32,
+                  "endColumn": 25
+                }
+              }
+            }
+          ],
+          "properties": {
+            "spanSha256": "f6a170f163eb0d59d8e583c3e6079922af0b36f4236f5f0fa7a1aac4b4b3966e",
+            "bulletin": "6318634"
+          }
+        },
+        {
+          "ruleId": "source-region",
+          "level": "note",
+          "message": {
+            "text": "Region in the ISO-8859-1 comparison"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 0
+                },
+                "region": {
+                  "byteOffset": 5723,
+                  "byteLength": 46,
+                  "startLine": 70,
+                  "startColumn": 15,
+                  "endLine": 70,
+                  "endColumn": 61
+                }
+              }
+            }
+          ],
+          "properties": {
+            "spanSha256": "40a5356ae0d16d470628ed8cd75055398a2fc01426651ef6228f1f035f8dd447",
+            "bulletin": "6318634"
+          }
+        },
+        {
+          "ruleId": "source-region",
+          "level": "note",
+          "message": {
+            "text": "Region in the ISO-8859-1 comparison"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 0
+                },
+                "region": {
+                  "byteOffset": 5774,
+                  "byteLength": 16,
+                  "startLine": 70,
+                  "startColumn": 66,
+                  "endLine": 70,
+                  "endColumn": 82
+                }
+              }
+            }
+          ],
+          "properties": {
+            "spanSha256": "9c30653d37ce5d092d29b075c46c696d5a80ee09558ae9bcd7709b0bddf4904e",
+            "bulletin": "6318634"
+          }
+        },
+        {
+          "ruleId": "source-region",
+          "level": "note",
+          "message": {
+            "text": "Region in the ISO-8859-1 comparison"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 0
+                },
+                "region": {
+                  "byteOffset": 6625,
+                  "byteLength": 15,
+                  "startLine": 101,
+                  "startColumn": 5,
+                  "endLine": 101,
+                  "endColumn": 20
+                }
+              }
+            }
+          ],
+          "properties": {
+            "spanSha256": "cd8f80ea9414c97710b92abb32c74de438a19f50a8015b7e5b0fe93272cd68b7",
+            "bulletin": "6318634"
+          }
+        },
+        {
+          "ruleId": "source-region",
+          "level": "note",
+          "message": {
+            "text": "Region in the ISO-8859-1 comparison"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 0
+                },
+                "region": {
+                  "byteOffset": 6788,
+                  "byteLength": 15,
+                  "startLine": 107,
+                  "startColumn": 5,
+                  "endLine": 107,
+                  "endColumn": 20
+                }
+              }
+            }
+          ],
+          "properties": {
+            "spanSha256": "cd8f80ea9414c97710b92abb32c74de438a19f50a8015b7e5b0fe93272cd68b7",
+            "bulletin": "6318634"
+          }
+        },
+        {
+          "ruleId": "source-region",
+          "level": "note",
+          "message": {
+            "text": "Region in the ISO-8859-1 comparison"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 0
+                },
+                "region": {
+                  "byteOffset": 6934,
+                  "byteLength": 15,
+                  "startLine": 113,
+                  "startColumn": 6,
+                  "endLine": 113,
+                  "endColumn": 21
+                }
+              }
+            }
+          ],
+          "properties": {
+            "spanSha256": "cd8f80ea9414c97710b92abb32c74de438a19f50a8015b7e5b0fe93272cd68b7",
+            "bulletin": "6318634"
+          }
+        },
+        {
+          "ruleId": "source-region",
+          "level": "note",
+          "message": {
+            "text": "Region in the ISO-8859-1 comparison"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 0
+                },
+                "region": {
+                  "byteOffset": 8693,
+                  "byteLength": 15,
+                  "startLine": 154,
+                  "startColumn": 8,
+                  "endLine": 154,
+                  "endColumn": 23
+                }
+              }
+            }
+          ],
+          "properties": {
+            "spanSha256": "cd8f80ea9414c97710b92abb32c74de438a19f50a8015b7e5b0fe93272cd68b7",
+            "bulletin": "6318634"
+          }
+        },
+        {
+          "ruleId": "source-region",
+          "level": "note",
+          "message": {
+            "text": "Region in the ISO-8859-1 comparison"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 0
+                },
+                "region": {
+                  "byteOffset": 8820,
+                  "byteLength": 15,
+                  "startLine": 159,
+                  "startColumn": 8,
+                  "endLine": 159,
+                  "endColumn": 23
+                }
+              }
+            }
+          ],
+          "properties": {
+            "spanSha256": "cd8f80ea9414c97710b92abb32c74de438a19f50a8015b7e5b0fe93272cd68b7",
+            "bulletin": "6318634"
+          }
+        },
+        {
+          "ruleId": "source-region",
+          "level": "note",
+          "message": {
+            "text": "Region in the ISO-8859-1 comparison"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 0
+                },
+                "region": {
+                  "byteOffset": 8929,
+                  "byteLength": 15,
+                  "startLine": 164,
+                  "startColumn": 8,
+                  "endLine": 164,
+                  "endColumn": 23
+                }
+              }
+            }
+          ],
+          "properties": {
+            "spanSha256": "cd8f80ea9414c97710b92abb32c74de438a19f50a8015b7e5b0fe93272cd68b7",
+            "bulletin": "6318634"
+          }
+        },
+        {
+          "ruleId": "source-region",
+          "level": "note",
+          "message": {
+            "text": "Region in the ISO-8859-1 comparison"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 0
+                },
+                "region": {
+                  "byteOffset": 9023,
+                  "byteLength": 18,
+                  "startLine": 168,
+                  "startColumn": 8,
+                  "endLine": 168,
+                  "endColumn": 26
+                }
+              }
+            }
+          ],
+          "properties": {
+            "spanSha256": "66c2f0ae731c25444792197f7e2f06036067d3c74287c8b825d60110122d2187",
+            "bulletin": "6318634"
+          }
+        },
+        {
+          "ruleId": "source-region",
+          "level": "note",
+          "message": {
+            "text": "Region in the ISO-8859-1 comparison"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 0
+                },
+                "region": {
+                  "byteOffset": 9167,
+                  "byteLength": 15,
+                  "startLine": 173,
+                  "startColumn": 8,
+                  "endLine": 173,
+                  "endColumn": 23
+                }
+              }
+            }
+          ],
+          "properties": {
+            "spanSha256": "cd8f80ea9414c97710b92abb32c74de438a19f50a8015b7e5b0fe93272cd68b7",
+            "bulletin": "6318634"
+          }
+        },
+        {
+          "ruleId": "source-region",
+          "level": "note",
+          "message": {
+            "text": "Region in the ISO-8859-1 comparison"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 0
+                },
+                "region": {
+                  "byteOffset": 9335,
+                  "byteLength": 15,
+                  "startLine": 180,
+                  "startColumn": 8,
+                  "endLine": 180,
+                  "endColumn": 23
+                }
+              }
+            }
+          ],
+          "properties": {
+            "spanSha256": "cd8f80ea9414c97710b92abb32c74de438a19f50a8015b7e5b0fe93272cd68b7",
+            "bulletin": "6318634"
+          }
+        },
+        {
+          "ruleId": "source-region",
+          "level": "note",
+          "message": {
+            "text": "Region in the ISO-8859-1 comparison"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 0
+                },
+                "region": {
+                  "byteOffset": 9464,
+                  "byteLength": 15,
+                  "startLine": 185,
+                  "startColumn": 8,
+                  "endLine": 185,
+                  "endColumn": 23
+                }
+              }
+            }
+          ],
+          "properties": {
+            "spanSha256": "cd8f80ea9414c97710b92abb32c74de438a19f50a8015b7e5b0fe93272cd68b7",
+            "bulletin": "6318634"
+          }
+        },
+        {
+          "ruleId": "source-region",
+          "level": "note",
+          "message": {
+            "text": "Region in the ISO-8859-1 comparison"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 0
+                },
+                "region": {
+                  "byteOffset": 9818,
+                  "byteLength": 8,
+                  "startLine": 199,
+                  "startColumn": 5,
+                  "endLine": 199,
+                  "endColumn": 13
+                }
+              }
+            }
+          ],
+          "properties": {
+            "spanSha256": "c485965f29bb8f068521b4d200f3cde6b4a185d02b41da25a3719e0695d172ad",
+            "bulletin": "6318634"
+          }
+        },
+        {
+          "ruleId": "source-region",
+          "level": "note",
+          "message": {
+            "text": "Region in the ISO-8859-1 comparison"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 0
+                },
+                "region": {
+                  "byteOffset": 3765,
+                  "byteLength": 3,
+                  "startLine": 22,
+                  "startColumn": 1,
+                  "endLine": 22,
+                  "endColumn": 4
+                }
+              }
+            }
+          ],
+          "properties": {
+            "spanSha256": "ea53b1cb304d7da0226fc28849e38beec99a47e96fee2e19acc1ae17ceeae0f4",
+            "bulletin": "6318634"
+          }
+        },
+        {
+          "ruleId": "source-region",
+          "level": "note",
+          "message": {
+            "text": "Region in the ISO-8859-1 comparison"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 1
+                },
+                "region": {
+                  "byteOffset": 4462,
+                  "byteLength": 10,
+                  "startLine": 118,
+                  "startColumn": 15,
+                  "endLine": 118,
+                  "endColumn": 25
+                }
+              }
+            }
+          ],
+          "properties": {
+            "spanSha256": "02bfbb85ecfba2af2b10666975b823977df19167dcc946edfe22dd22feb8f547",
+            "bulletin": "6282902"
+          }
+        },
+        {
+          "ruleId": "source-region",
+          "level": "note",
+          "message": {
+            "text": "Region in the ISO-8859-1 comparison"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 1
+                },
+                "region": {
+                  "byteOffset": 6051,
+                  "byteLength": 1,
+                  "startLine": 147,
+                  "startColumn": 9,
+                  "endLine": 147,
+                  "endColumn": 10
+                }
+              }
+            }
+          ],
+          "properties": {
+            "spanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b",
+            "bulletin": "6282902"
+          }
+        },
+        {
+          "ruleId": "source-region",
+          "level": "note",
+          "message": {
+            "text": "Region in the ISO-8859-1 comparison"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 1
+                },
+                "region": {
+                  "byteOffset": 6056,
+                  "byteLength": 1,
+                  "startLine": 147,
+                  "startColumn": 14,
+                  "endLine": 147,
+                  "endColumn": 15
+                }
+              }
+            }
+          ],
+          "properties": {
+            "spanSha256": "ef2d127de37b942baad06145e54b0c619a1f22327b2ebbcfbec78f5564afe39d",
+            "bulletin": "6282902"
+          }
+        },
+        {
+          "ruleId": "source-region",
+          "level": "note",
+          "message": {
+            "text": "Region in the ISO-8859-1 comparison"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 1
+                },
+                "region": {
+                  "byteOffset": 622,
+                  "byteLength": 17,
+                  "startLine": 15,
+                  "startColumn": 8,
+                  "endLine": 15,
+                  "endColumn": 25
+                }
+              }
+            }
+          ],
+          "properties": {
+            "spanSha256": "72b62c2352f768d5202ccba3f533030793b6fc3e60347cccb0d6e94f253212ac",
+            "bulletin": "6282902"
+          }
+        },
+        {
+          "ruleId": "source-region",
+          "level": "note",
+          "message": {
+            "text": "Region in the ISO-8859-1 comparison"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 1
+                },
+                "region": {
+                  "byteOffset": 5168,
+                  "byteLength": 24,
+                  "startLine": 131,
+                  "startColumn": 16,
+                  "endLine": 131,
+                  "endColumn": 40
+                }
+              }
+            }
+          ],
+          "properties": {
+            "spanSha256": "9e77ed782d81fe82e4f71290b7931b39f3f6348337447ca53f46a321ab3d65bd",
+            "bulletin": "6282902"
+          }
+        },
+        {
+          "ruleId": "source-region",
+          "level": "note",
+          "message": {
+            "text": "Region in the ISO-8859-1 comparison"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 1
+                },
+                "region": {
+                  "byteOffset": 7727,
+                  "byteLength": 5,
+                  "startLine": 180,
+                  "startColumn": 8,
+                  "endLine": 180,
+                  "endColumn": 13
+                }
+              }
+            }
+          ],
+          "properties": {
+            "spanSha256": "421d89772125e9af801bdf6c4dedf15f0d9ef7a9e02437459c86da2fc5675694",
+            "bulletin": "6282902"
+          }
+        },
+        {
+          "ruleId": "source-region",
+          "level": "note",
+          "message": {
+            "text": "Region in the ISO-8859-1 comparison"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 1
+                },
+                "region": {
+                  "byteOffset": 463,
+                  "byteLength": 8,
+                  "startLine": 11,
+                  "startColumn": 1,
+                  "endLine": 11,
+                  "endColumn": 9
+                }
+              }
+            }
+          ],
+          "properties": {
+            "spanSha256": "c803710302d5769d8fcd51958c516ff27f2a3c5ad9373c348d1d180c04a74624",
+            "bulletin": "6282902"
+          }
+        },
+        {
+          "ruleId": "source-region",
+          "level": "note",
+          "message": {
+            "text": "Region in the ISO-8859-1 comparison"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 2
+                },
+                "region": {
+                  "byteOffset": 4462,
+                  "byteLength": 10,
+                  "startLine": 118,
+                  "startColumn": 15,
+                  "endLine": 118,
+                  "endColumn": 25
+                }
+              }
+            }
+          ],
+          "properties": {
+            "spanSha256": "02bfbb85ecfba2af2b10666975b823977df19167dcc946edfe22dd22feb8f547",
+            "bulletin": "6282902"
+          }
+        },
+        {
+          "ruleId": "source-region",
+          "level": "note",
+          "message": {
+            "text": "Region in the ISO-8859-1 comparison"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 2
+                },
+                "region": {
+                  "byteOffset": 6051,
+                  "byteLength": 1,
+                  "startLine": 147,
+                  "startColumn": 9,
+                  "endLine": 147,
+                  "endColumn": 10
+                }
+              }
+            }
+          ],
+          "properties": {
+            "spanSha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b",
+            "bulletin": "6282902"
+          }
+        },
+        {
+          "ruleId": "source-region",
+          "level": "note",
+          "message": {
+            "text": "Region in the ISO-8859-1 comparison"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 2
+                },
+                "region": {
+                  "byteOffset": 6056,
+                  "byteLength": 1,
+                  "startLine": 147,
+                  "startColumn": 14,
+                  "endLine": 147,
+                  "endColumn": 15
+                }
+              }
+            }
+          ],
+          "properties": {
+            "spanSha256": "ef2d127de37b942baad06145e54b0c619a1f22327b2ebbcfbec78f5564afe39d",
+            "bulletin": "6282902"
+          }
+        },
+        {
+          "ruleId": "source-region",
+          "level": "note",
+          "message": {
+            "text": "Region in the ISO-8859-1 comparison"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 2
+                },
+                "region": {
+                  "byteOffset": 622,
+                  "byteLength": 17,
+                  "startLine": 15,
+                  "startColumn": 8,
+                  "endLine": 15,
+                  "endColumn": 25
+                }
+              }
+            }
+          ],
+          "properties": {
+            "spanSha256": "72b62c2352f768d5202ccba3f533030793b6fc3e60347cccb0d6e94f253212ac",
+            "bulletin": "6282902"
+          }
+        },
+        {
+          "ruleId": "source-region",
+          "level": "note",
+          "message": {
+            "text": "Region in the ISO-8859-1 comparison"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 2
+                },
+                "region": {
+                  "byteOffset": 5168,
+                  "byteLength": 24,
+                  "startLine": 131,
+                  "startColumn": 16,
+                  "endLine": 131,
+                  "endColumn": 40
+                }
+              }
+            }
+          ],
+          "properties": {
+            "spanSha256": "9e77ed782d81fe82e4f71290b7931b39f3f6348337447ca53f46a321ab3d65bd",
+            "bulletin": "6282902"
+          }
+        },
+        {
+          "ruleId": "source-region",
+          "level": "note",
+          "message": {
+            "text": "Region in the ISO-8859-1 comparison"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 2
+                },
+                "region": {
+                  "byteOffset": 7727,
+                  "byteLength": 5,
+                  "startLine": 180,
+                  "startColumn": 8,
+                  "endLine": 180,
+                  "endColumn": 13
+                }
+              }
+            }
+          ],
+          "properties": {
+            "spanSha256": "421d89772125e9af801bdf6c4dedf15f0d9ef7a9e02437459c86da2fc5675694",
+            "bulletin": "6282902"
+          }
+        },
+        {
+          "ruleId": "source-region",
+          "level": "note",
+          "message": {
+            "text": "Region in the ISO-8859-1 comparison"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 2
+                },
+                "region": {
+                  "byteOffset": 463,
+                  "byteLength": 8,
+                  "startLine": 11,
+                  "startColumn": 1,
+                  "endLine": 11,
+                  "endColumn": 9
+                }
+              }
+            }
+          ],
+          "properties": {
+            "spanSha256": "c803710302d5769d8fcd51958c516ff27f2a3c5ad9373c348d1d180c04a74624",
+            "bulletin": "6282902"
+          }
+        },
+        {
+          "ruleId": "source-region",
+          "level": "note",
+          "message": {
+            "text": "Region in the ISO-8859-1 comparison"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 3
+                },
+                "region": {
+                  "byteOffset": 5663,
+                  "byteLength": 2,
+                  "startLine": 68,
+                  "startColumn": 16,
+                  "endLine": 68,
+                  "endColumn": 18
+                }
+              }
+            }
+          ],
+          "properties": {
+            "spanSha256": "624b60c58c9d8bfb6ff1886c2fd605d2adeb6ea4da576068201b6c6958ce93f4",
+            "bulletin": "6318634"
+          }
+        },
+        {
+          "ruleId": "source-region",
+          "level": "note",
+          "message": {
+            "text": "Region in the ISO-8859-1 comparison"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 3
+                },
+                "region": {
+                  "byteOffset": 5681,
+                  "byteLength": 1,
+                  "startLine": 69,
+                  "startColumn": 15,
+                  "endLine": 69,
+                  "endColumn": 16
+                }
+              }
+            }
+          ],
+          "properties": {
+            "spanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+            "bulletin": "6318634"
+          }
+        },
+        {
+          "ruleId": "source-region",
+          "level": "note",
+          "message": {
+            "text": "Region in the ISO-8859-1 comparison"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 3
+                },
+                "region": {
+                  "byteOffset": 5807,
+                  "byteLength": 12,
+                  "startLine": 72,
+                  "startColumn": 16,
+                  "endLine": 72,
+                  "endColumn": 28
+                }
+              }
+            }
+          ],
+          "properties": {
+            "spanSha256": "0d9c71d32d52d29019ef37e1198caefb64a23dcf33eb925dbe9aae86923c76be",
+            "bulletin": "6318634"
+          }
+        },
+        {
+          "ruleId": "source-region",
+          "level": "note",
+          "message": {
+            "text": "Region in the ISO-8859-1 comparison"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 3
+                },
+                "region": {
+                  "byteOffset": 4057,
+                  "byteLength": 21,
+                  "startLine": 32,
+                  "startColumn": 4,
+                  "endLine": 32,
+                  "endColumn": 25
+                }
+              }
+            }
+          ],
+          "properties": {
+            "spanSha256": "f6a170f163eb0d59d8e583c3e6079922af0b36f4236f5f0fa7a1aac4b4b3966e",
+            "bulletin": "6318634"
+          }
+        },
+        {
+          "ruleId": "source-region",
+          "level": "note",
+          "message": {
+            "text": "Region in the ISO-8859-1 comparison"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 3
+                },
+                "region": {
+                  "byteOffset": 5698,
+                  "byteLength": 46,
+                  "startLine": 70,
+                  "startColumn": 15,
+                  "endLine": 70,
+                  "endColumn": 61
+                }
+              }
+            }
+          ],
+          "properties": {
+            "spanSha256": "40a5356ae0d16d470628ed8cd75055398a2fc01426651ef6228f1f035f8dd447",
+            "bulletin": "6318634"
+          }
+        },
+        {
+          "ruleId": "source-region",
+          "level": "note",
+          "message": {
+            "text": "Region in the ISO-8859-1 comparison"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 3
+                },
+                "region": {
+                  "byteOffset": 5749,
+                  "byteLength": 16,
+                  "startLine": 70,
+                  "startColumn": 66,
+                  "endLine": 70,
+                  "endColumn": 82
+                }
+              }
+            }
+          ],
+          "properties": {
+            "spanSha256": "9c30653d37ce5d092d29b075c46c696d5a80ee09558ae9bcd7709b0bddf4904e",
+            "bulletin": "6318634"
+          }
+        },
+        {
+          "ruleId": "source-region",
+          "level": "note",
+          "message": {
+            "text": "Region in the ISO-8859-1 comparison"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 3
+                },
+                "region": {
+                  "byteOffset": 6600,
+                  "byteLength": 15,
+                  "startLine": 101,
+                  "startColumn": 5,
+                  "endLine": 101,
+                  "endColumn": 20
+                }
+              }
+            }
+          ],
+          "properties": {
+            "spanSha256": "cd8f80ea9414c97710b92abb32c74de438a19f50a8015b7e5b0fe93272cd68b7",
+            "bulletin": "6318634"
+          }
+        },
+        {
+          "ruleId": "source-region",
+          "level": "note",
+          "message": {
+            "text": "Region in the ISO-8859-1 comparison"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 3
+                },
+                "region": {
+                  "byteOffset": 6763,
+                  "byteLength": 15,
+                  "startLine": 107,
+                  "startColumn": 5,
+                  "endLine": 107,
+                  "endColumn": 20
+                }
+              }
+            }
+          ],
+          "properties": {
+            "spanSha256": "cd8f80ea9414c97710b92abb32c74de438a19f50a8015b7e5b0fe93272cd68b7",
+            "bulletin": "6318634"
+          }
+        },
+        {
+          "ruleId": "source-region",
+          "level": "note",
+          "message": {
+            "text": "Region in the ISO-8859-1 comparison"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 3
+                },
+                "region": {
+                  "byteOffset": 6909,
+                  "byteLength": 15,
+                  "startLine": 113,
+                  "startColumn": 6,
+                  "endLine": 113,
+                  "endColumn": 21
+                }
+              }
+            }
+          ],
+          "properties": {
+            "spanSha256": "cd8f80ea9414c97710b92abb32c74de438a19f50a8015b7e5b0fe93272cd68b7",
+            "bulletin": "6318634"
+          }
+        },
+        {
+          "ruleId": "source-region",
+          "level": "note",
+          "message": {
+            "text": "Region in the ISO-8859-1 comparison"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 3
+                },
+                "region": {
+                  "byteOffset": 8668,
+                  "byteLength": 15,
+                  "startLine": 154,
+                  "startColumn": 8,
+                  "endLine": 154,
+                  "endColumn": 23
+                }
+              }
+            }
+          ],
+          "properties": {
+            "spanSha256": "cd8f80ea9414c97710b92abb32c74de438a19f50a8015b7e5b0fe93272cd68b7",
+            "bulletin": "6318634"
+          }
+        },
+        {
+          "ruleId": "source-region",
+          "level": "note",
+          "message": {
+            "text": "Region in the ISO-8859-1 comparison"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 3
+                },
+                "region": {
+                  "byteOffset": 8795,
+                  "byteLength": 15,
+                  "startLine": 159,
+                  "startColumn": 8,
+                  "endLine": 159,
+                  "endColumn": 23
+                }
+              }
+            }
+          ],
+          "properties": {
+            "spanSha256": "cd8f80ea9414c97710b92abb32c74de438a19f50a8015b7e5b0fe93272cd68b7",
+            "bulletin": "6318634"
+          }
+        },
+        {
+          "ruleId": "source-region",
+          "level": "note",
+          "message": {
+            "text": "Region in the ISO-8859-1 comparison"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 3
+                },
+                "region": {
+                  "byteOffset": 8904,
+                  "byteLength": 15,
+                  "startLine": 164,
+                  "startColumn": 8,
+                  "endLine": 164,
+                  "endColumn": 23
+                }
+              }
+            }
+          ],
+          "properties": {
+            "spanSha256": "cd8f80ea9414c97710b92abb32c74de438a19f50a8015b7e5b0fe93272cd68b7",
+            "bulletin": "6318634"
+          }
+        },
+        {
+          "ruleId": "source-region",
+          "level": "note",
+          "message": {
+            "text": "Region in the ISO-8859-1 comparison"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 3
+                },
+                "region": {
+                  "byteOffset": 8998,
+                  "byteLength": 18,
+                  "startLine": 168,
+                  "startColumn": 8,
+                  "endLine": 168,
+                  "endColumn": 26
+                }
+              }
+            }
+          ],
+          "properties": {
+            "spanSha256": "66c2f0ae731c25444792197f7e2f06036067d3c74287c8b825d60110122d2187",
+            "bulletin": "6318634"
+          }
+        },
+        {
+          "ruleId": "source-region",
+          "level": "note",
+          "message": {
+            "text": "Region in the ISO-8859-1 comparison"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 3
+                },
+                "region": {
+                  "byteOffset": 9142,
+                  "byteLength": 15,
+                  "startLine": 173,
+                  "startColumn": 8,
+                  "endLine": 173,
+                  "endColumn": 23
+                }
+              }
+            }
+          ],
+          "properties": {
+            "spanSha256": "cd8f80ea9414c97710b92abb32c74de438a19f50a8015b7e5b0fe93272cd68b7",
+            "bulletin": "6318634"
+          }
+        },
+        {
+          "ruleId": "source-region",
+          "level": "note",
+          "message": {
+            "text": "Region in the ISO-8859-1 comparison"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 3
+                },
+                "region": {
+                  "byteOffset": 9310,
+                  "byteLength": 15,
+                  "startLine": 180,
+                  "startColumn": 8,
+                  "endLine": 180,
+                  "endColumn": 23
+                }
+              }
+            }
+          ],
+          "properties": {
+            "spanSha256": "cd8f80ea9414c97710b92abb32c74de438a19f50a8015b7e5b0fe93272cd68b7",
+            "bulletin": "6318634"
+          }
+        },
+        {
+          "ruleId": "source-region",
+          "level": "note",
+          "message": {
+            "text": "Region in the ISO-8859-1 comparison"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 3
+                },
+                "region": {
+                  "byteOffset": 9439,
+                  "byteLength": 15,
+                  "startLine": 185,
+                  "startColumn": 8,
+                  "endLine": 185,
+                  "endColumn": 23
+                }
+              }
+            }
+          ],
+          "properties": {
+            "spanSha256": "cd8f80ea9414c97710b92abb32c74de438a19f50a8015b7e5b0fe93272cd68b7",
+            "bulletin": "6318634"
+          }
+        },
+        {
+          "ruleId": "source-region",
+          "level": "note",
+          "message": {
+            "text": "Region in the ISO-8859-1 comparison"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 3
+                },
+                "region": {
+                  "byteOffset": 9793,
+                  "byteLength": 8,
+                  "startLine": 199,
+                  "startColumn": 5,
+                  "endLine": 199,
+                  "endColumn": 13
+                }
+              }
+            }
+          ],
+          "properties": {
+            "spanSha256": "c485965f29bb8f068521b4d200f3cde6b4a185d02b41da25a3719e0695d172ad",
+            "bulletin": "6318634"
+          }
+        },
+        {
+          "ruleId": "source-region",
+          "level": "note",
+          "message": {
+            "text": "Region in the ISO-8859-1 comparison"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 3
+                },
+                "region": {
+                  "byteOffset": 3775,
+                  "byteLength": 3,
+                  "startLine": 22,
+                  "startColumn": 1,
+                  "endLine": 22,
+                  "endColumn": 4
+                }
+              }
+            }
+          ],
+          "properties": {
+            "spanSha256": "ea53b1cb304d7da0226fc28849e38beec99a47e96fee2e19acc1ae17ceeae0f4",
+            "bulletin": "6318634"
+          }
+        },
+        {
+          "ruleId": "source-region",
+          "level": "note",
+          "message": {
+            "text": "Region in the ISO-8859-1 comparison"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 4
+                },
+                "region": {
+                  "byteOffset": 5663,
+                  "byteLength": 2,
+                  "startLine": 68,
+                  "startColumn": 16,
+                  "endLine": 68,
+                  "endColumn": 18
+                }
+              }
+            }
+          ],
+          "properties": {
+            "spanSha256": "624b60c58c9d8bfb6ff1886c2fd605d2adeb6ea4da576068201b6c6958ce93f4",
+            "bulletin": "6318634"
+          }
+        },
+        {
+          "ruleId": "source-region",
+          "level": "note",
+          "message": {
+            "text": "Region in the ISO-8859-1 comparison"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 4
+                },
+                "region": {
+                  "byteOffset": 5681,
+                  "byteLength": 1,
+                  "startLine": 69,
+                  "startColumn": 15,
+                  "endLine": 69,
+                  "endColumn": 16
+                }
+              }
+            }
+          ],
+          "properties": {
+            "spanSha256": "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9",
+            "bulletin": "6318634"
+          }
+        },
+        {
+          "ruleId": "source-region",
+          "level": "note",
+          "message": {
+            "text": "Region in the ISO-8859-1 comparison"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 4
+                },
+                "region": {
+                  "byteOffset": 5807,
+                  "byteLength": 12,
+                  "startLine": 72,
+                  "startColumn": 16,
+                  "endLine": 72,
+                  "endColumn": 28
+                }
+              }
+            }
+          ],
+          "properties": {
+            "spanSha256": "0d9c71d32d52d29019ef37e1198caefb64a23dcf33eb925dbe9aae86923c76be",
+            "bulletin": "6318634"
+          }
+        },
+        {
+          "ruleId": "source-region",
+          "level": "note",
+          "message": {
+            "text": "Region in the ISO-8859-1 comparison"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 4
+                },
+                "region": {
+                  "byteOffset": 4082,
+                  "byteLength": 21,
+                  "startLine": 32,
+                  "startColumn": 4,
+                  "endLine": 32,
+                  "endColumn": 25
+                }
+              }
+            }
+          ],
+          "properties": {
+            "spanSha256": "f6a170f163eb0d59d8e583c3e6079922af0b36f4236f5f0fa7a1aac4b4b3966e",
+            "bulletin": "6318634"
+          }
+        },
+        {
+          "ruleId": "source-region",
+          "level": "note",
+          "message": {
+            "text": "Region in the ISO-8859-1 comparison"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 4
+                },
+                "region": {
+                  "byteOffset": 5698,
+                  "byteLength": 46,
+                  "startLine": 70,
+                  "startColumn": 15,
+                  "endLine": 70,
+                  "endColumn": 61
+                }
+              }
+            }
+          ],
+          "properties": {
+            "spanSha256": "40a5356ae0d16d470628ed8cd75055398a2fc01426651ef6228f1f035f8dd447",
+            "bulletin": "6318634"
+          }
+        },
+        {
+          "ruleId": "source-region",
+          "level": "note",
+          "message": {
+            "text": "Region in the ISO-8859-1 comparison"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 4
+                },
+                "region": {
+                  "byteOffset": 5749,
+                  "byteLength": 16,
+                  "startLine": 70,
+                  "startColumn": 66,
+                  "endLine": 70,
+                  "endColumn": 82
+                }
+              }
+            }
+          ],
+          "properties": {
+            "spanSha256": "9c30653d37ce5d092d29b075c46c696d5a80ee09558ae9bcd7709b0bddf4904e",
+            "bulletin": "6318634"
+          }
+        },
+        {
+          "ruleId": "source-region",
+          "level": "note",
+          "message": {
+            "text": "Region in the ISO-8859-1 comparison"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 4
+                },
+                "region": {
+                  "byteOffset": 6600,
+                  "byteLength": 15,
+                  "startLine": 101,
+                  "startColumn": 5,
+                  "endLine": 101,
+                  "endColumn": 20
+                }
+              }
+            }
+          ],
+          "properties": {
+            "spanSha256": "cd8f80ea9414c97710b92abb32c74de438a19f50a8015b7e5b0fe93272cd68b7",
+            "bulletin": "6318634"
+          }
+        },
+        {
+          "ruleId": "source-region",
+          "level": "note",
+          "message": {
+            "text": "Region in the ISO-8859-1 comparison"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 4
+                },
+                "region": {
+                  "byteOffset": 6763,
+                  "byteLength": 15,
+                  "startLine": 107,
+                  "startColumn": 5,
+                  "endLine": 107,
+                  "endColumn": 20
+                }
+              }
+            }
+          ],
+          "properties": {
+            "spanSha256": "cd8f80ea9414c97710b92abb32c74de438a19f50a8015b7e5b0fe93272cd68b7",
+            "bulletin": "6318634"
+          }
+        },
+        {
+          "ruleId": "source-region",
+          "level": "note",
+          "message": {
+            "text": "Region in the ISO-8859-1 comparison"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 4
+                },
+                "region": {
+                  "byteOffset": 6909,
+                  "byteLength": 15,
+                  "startLine": 113,
+                  "startColumn": 6,
+                  "endLine": 113,
+                  "endColumn": 21
+                }
+              }
+            }
+          ],
+          "properties": {
+            "spanSha256": "cd8f80ea9414c97710b92abb32c74de438a19f50a8015b7e5b0fe93272cd68b7",
+            "bulletin": "6318634"
+          }
+        },
+        {
+          "ruleId": "source-region",
+          "level": "note",
+          "message": {
+            "text": "Region in the ISO-8859-1 comparison"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 4
+                },
+                "region": {
+                  "byteOffset": 8668,
+                  "byteLength": 15,
+                  "startLine": 154,
+                  "startColumn": 8,
+                  "endLine": 154,
+                  "endColumn": 23
+                }
+              }
+            }
+          ],
+          "properties": {
+            "spanSha256": "cd8f80ea9414c97710b92abb32c74de438a19f50a8015b7e5b0fe93272cd68b7",
+            "bulletin": "6318634"
+          }
+        },
+        {
+          "ruleId": "source-region",
+          "level": "note",
+          "message": {
+            "text": "Region in the ISO-8859-1 comparison"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 4
+                },
+                "region": {
+                  "byteOffset": 8795,
+                  "byteLength": 15,
+                  "startLine": 159,
+                  "startColumn": 8,
+                  "endLine": 159,
+                  "endColumn": 23
+                }
+              }
+            }
+          ],
+          "properties": {
+            "spanSha256": "cd8f80ea9414c97710b92abb32c74de438a19f50a8015b7e5b0fe93272cd68b7",
+            "bulletin": "6318634"
+          }
+        },
+        {
+          "ruleId": "source-region",
+          "level": "note",
+          "message": {
+            "text": "Region in the ISO-8859-1 comparison"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 4
+                },
+                "region": {
+                  "byteOffset": 8904,
+                  "byteLength": 15,
+                  "startLine": 164,
+                  "startColumn": 8,
+                  "endLine": 164,
+                  "endColumn": 23
+                }
+              }
+            }
+          ],
+          "properties": {
+            "spanSha256": "cd8f80ea9414c97710b92abb32c74de438a19f50a8015b7e5b0fe93272cd68b7",
+            "bulletin": "6318634"
+          }
+        },
+        {
+          "ruleId": "source-region",
+          "level": "note",
+          "message": {
+            "text": "Region in the ISO-8859-1 comparison"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 4
+                },
+                "region": {
+                  "byteOffset": 8998,
+                  "byteLength": 18,
+                  "startLine": 168,
+                  "startColumn": 8,
+                  "endLine": 168,
+                  "endColumn": 26
+                }
+              }
+            }
+          ],
+          "properties": {
+            "spanSha256": "66c2f0ae731c25444792197f7e2f06036067d3c74287c8b825d60110122d2187",
+            "bulletin": "6318634"
+          }
+        },
+        {
+          "ruleId": "source-region",
+          "level": "note",
+          "message": {
+            "text": "Region in the ISO-8859-1 comparison"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 4
+                },
+                "region": {
+                  "byteOffset": 9142,
+                  "byteLength": 15,
+                  "startLine": 173,
+                  "startColumn": 8,
+                  "endLine": 173,
+                  "endColumn": 23
+                }
+              }
+            }
+          ],
+          "properties": {
+            "spanSha256": "cd8f80ea9414c97710b92abb32c74de438a19f50a8015b7e5b0fe93272cd68b7",
+            "bulletin": "6318634"
+          }
+        },
+        {
+          "ruleId": "source-region",
+          "level": "note",
+          "message": {
+            "text": "Region in the ISO-8859-1 comparison"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 4
+                },
+                "region": {
+                  "byteOffset": 9310,
+                  "byteLength": 15,
+                  "startLine": 180,
+                  "startColumn": 8,
+                  "endLine": 180,
+                  "endColumn": 23
+                }
+              }
+            }
+          ],
+          "properties": {
+            "spanSha256": "cd8f80ea9414c97710b92abb32c74de438a19f50a8015b7e5b0fe93272cd68b7",
+            "bulletin": "6318634"
+          }
+        },
+        {
+          "ruleId": "source-region",
+          "level": "note",
+          "message": {
+            "text": "Region in the ISO-8859-1 comparison"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 4
+                },
+                "region": {
+                  "byteOffset": 9439,
+                  "byteLength": 15,
+                  "startLine": 185,
+                  "startColumn": 8,
+                  "endLine": 185,
+                  "endColumn": 23
+                }
+              }
+            }
+          ],
+          "properties": {
+            "spanSha256": "cd8f80ea9414c97710b92abb32c74de438a19f50a8015b7e5b0fe93272cd68b7",
+            "bulletin": "6318634"
+          }
+        },
+        {
+          "ruleId": "source-region",
+          "level": "note",
+          "message": {
+            "text": "Region in the ISO-8859-1 comparison"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 4
+                },
+                "region": {
+                  "byteOffset": 9793,
+                  "byteLength": 8,
+                  "startLine": 199,
+                  "startColumn": 5,
+                  "endLine": 199,
+                  "endColumn": 13
+                }
+              }
+            }
+          ],
+          "properties": {
+            "spanSha256": "c485965f29bb8f068521b4d200f3cde6b4a185d02b41da25a3719e0695d172ad",
+            "bulletin": "6318634"
+          }
+        },
+        {
+          "ruleId": "source-region",
+          "level": "note",
+          "message": {
+            "text": "Region in the ISO-8859-1 comparison"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 4
+                },
+                "region": {
+                  "byteOffset": 3800,
+                  "byteLength": 3,
+                  "startLine": 22,
+                  "startColumn": 1,
+                  "endLine": 22,
+                  "endColumn": 4
+                }
+              }
+            }
+          ],
+          "properties": {
+            "spanSha256": "ea53b1cb304d7da0226fc28849e38beec99a47e96fee2e19acc1ae17ceeae0f4",
+            "bulletin": "6318634"
+          }
+        }
+      ],
+      "properties": {
+        "comparisonOnly": true,
+        "encodingEvidence": "ISO-8859-1 is an alternative interpretation"
+      }
+    }
+  ]
+}

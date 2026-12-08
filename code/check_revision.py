@@ -55,7 +55,8 @@ def main():
         run("loop_observations.py", "--root", root, "--out", work/"loop")
         for filename in ("summary.json", "loop-flows.sarif"):
             same(work/"loop"/filename, root/"cut-audit/loop-observations"/filename)
-    print("Reproduced native comparisons, typed round trips, conditional exit proof, and both SARIF flow studies.")
+        run("newline_audit.py", "--root", root, "--verify-archive")
+    print("Reproduced native comparisons, typed round trips, conditional exit proof, and SARIF flow and newline checks.")
 
 if __name__=="__main__":
     main()
