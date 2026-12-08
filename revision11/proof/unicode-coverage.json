@@ -1,0 +1,10 @@
+{
+  "files_verified": 114,
+  "encoding_check": {
+    "utf-8 no BOM": 100,
+    "utf-16-le BOM": 8,
+    "utf-8 BOM": 5,
+    "not strict UTF-8 and no usable UTF BOM": 1
+  },
+  "positive_candidates": []
+}
