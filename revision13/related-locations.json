@@ -1,0 +1,44 @@
+{
+  "bulletin_ids": [
+    "6318634"
+  ],
+  "column_kind_declared": false,
+  "coordinate_edits": 0,
+  "counts": {
+    "anchors": 12,
+    "artifacts": 3,
+    "audit_projections": 6,
+    "distinct_slice_hashes": 2,
+    "files_with_related_locations": 3,
+    "related_locations": 6,
+    "repair": {
+      "locations": {
+        "byte_only": 9,
+        "changed": 0,
+        "matched": 9,
+        "paired": 0
+      },
+      "relatedLocations": {
+        "byte_only": 6,
+        "changed": 0,
+        "matched": 6,
+        "paired": 0
+      },
+      "threadFlows": {
+        "byte_only": 12,
+        "changed": 0,
+        "matched": 12,
+        "paired": 0
+      }
+    },
+    "unique_related_anchors": 6
+  },
+  "document_unchanged": true,
+  "evidence_sha256": {
+    "phase/audit.json": "713c3d7f304623e4f512eefe279ea86977e2b0df04fea67dbbc4ca59f6219536",
+    "phase/phase.sarif": "5564e409e85b0a66710916190998f777b90790e107f4e575b350a9a5b93c4705",
+    "phase/source-inventory.csv": "bba16fce5f5135ab8af3548a23ad8d401255923f9ef3b9f5738f0e0731231c7c",
+    "phase/source-spans.csv": "d07182ad1d60484203c7ff1737aa401cbb05f4e8ca657cee908445e92611717b"
+  },
+  "repeat_document_unchanged": true
+}
