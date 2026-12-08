@@ -1,0 +1,1769 @@
+{
+  "$schema": "https://docs.oasis-open.org/sarif/sarif/v2.1.0/os/schemas/sarif-schema-2.1.0.json",
+  "version": "2.1.0",
+  "runs": [
+    {
+      "tool": {
+        "driver": {
+          "name": "VBScript source-region audit",
+          "version": "2026.12.08.3",
+          "informationUri": "https://github.com/KosBeg/cert-ua-vbscript-evidence",
+          "rules": [
+            {
+              "id": "source-region",
+              "shortDescription": {
+                "text": "Verified source region"
+              }
+            }
+          ]
+        }
+      },
+      "columnKind": "utf16CodeUnits",
+      "newlineSequences": [
+        "\r\n",
+        "\r",
+        "\n"
+      ],
+      "artifacts": [
+        {
+          "location": {
+            "uri": "urn:sha256:70d8e503fd199de816815b88e82fe70802955437cdc3785cbd0d34e0343ce5f1"
+          },
+          "hashes": {
+            "sha-256": "70d8e503fd199de816815b88e82fe70802955437cdc3785cbd0d34e0343ce5f1"
+          },
+          "encoding": "US-ASCII"
+        },
+        {
+          "location": {
+            "uri": "urn:sha256:d1bb131bafdb49afe8ce12402abc5ae96f394dd3eb8a898853d1db8333df1240"
+          },
+          "hashes": {
+            "sha-256": "d1bb131bafdb49afe8ce12402abc5ae96f394dd3eb8a898853d1db8333df1240"
+          },
+          "encoding": "US-ASCII"
+        },
+        {
+          "location": {
+            "uri": "urn:sha256:25e725e4be880354c42c008e0960ee67481229b299ff61c29c48a23939d9a041"
+          },
+          "hashes": {
+            "sha-256": "25e725e4be880354c42c008e0960ee67481229b299ff61c29c48a23939d9a041"
+          },
+          "encoding": "US-ASCII"
+        },
+        {
+          "location": {
+            "uri": "urn:sha256:e7134dbe0ba70a949d3cb0a1fce617e83e55363f05a186dba09f5f8c91670825"
+          },
+          "hashes": {
+            "sha-256": "e7134dbe0ba70a949d3cb0a1fce617e83e55363f05a186dba09f5f8c91670825"
+          },
+          "encoding": "US-ASCII"
+        },
+        {
+          "location": {
+            "uri": "urn:sha256:4a42bfc95772e2f6ae58ccb37fe74b5e810f6c2973ec7a70e09884e1fe97e794"
+          },
+          "hashes": {
+            "sha-256": "4a42bfc95772e2f6ae58ccb37fe74b5e810f6c2973ec7a70e09884e1fe97e794"
+          },
+          "encoding": "US-ASCII"
+        },
+        {
+          "location": {
+            "uri": "urn:sha256:53f4e38d56946a385a681c66d891d3d70c2b2fee1691ff7e7af317955e0d8b88"
+          },
+          "hashes": {
+            "sha-256": "53f4e38d56946a385a681c66d891d3d70c2b2fee1691ff7e7af317955e0d8b88"
+          },
+          "encoding": "US-ASCII"
+        },
+        {
+          "location": {
+            "uri": "urn:sha256:322de3a4e1d356a7db22d6447807bd7576f91ed1910a57d9e8eb6f678ceb6ab4"
+          },
+          "hashes": {
+            "sha-256": "322de3a4e1d356a7db22d6447807bd7576f91ed1910a57d9e8eb6f678ceb6ab4"
+          },
+          "encoding": "US-ASCII"
+        },
+        {
+          "location": {
+            "uri": "urn:sha256:786f4b1a64160077d771702b5da2e559425591b2f9a3fcf9d6de76858151c773"
+          },
+          "hashes": {
+            "sha-256": "786f4b1a64160077d771702b5da2e559425591b2f9a3fcf9d6de76858151c773"
+          },
+          "encoding": "US-ASCII"
+        },
+        {
+          "location": {
+            "uri": "urn:sha256:00b7e464b190dc3ee8847e214857b83180f948b5c887466f09bb91a3352b889a"
+          },
+          "hashes": {
+            "sha-256": "00b7e464b190dc3ee8847e214857b83180f948b5c887466f09bb91a3352b889a"
+          },
+          "encoding": "US-ASCII"
+        },
+        {
+          "location": {
+            "uri": "urn:sha256:584d03057a739240eede6384dc3a1537dc1fc896cc9c506ab1a281c195393ae2"
+          },
+          "hashes": {
+            "sha-256": "584d03057a739240eede6384dc3a1537dc1fc896cc9c506ab1a281c195393ae2"
+          },
+          "encoding": "US-ASCII"
+        },
+        {
+          "location": {
+            "uri": "urn:sha256:55d8b1951e1ce8b3aea07ee3a3fb9f0e8f0cd345d08096806ddad9a6691510ec"
+          },
+          "hashes": {
+            "sha-256": "55d8b1951e1ce8b3aea07ee3a3fb9f0e8f0cd345d08096806ddad9a6691510ec"
+          },
+          "encoding": "US-ASCII"
+        },
+        {
+          "location": {
+            "uri": "urn:sha256:cb6c92921e3bc58250684d6bd5dda9b92d22917f2d5e7b137c9694907309e986"
+          },
+          "hashes": {
+            "sha-256": "cb6c92921e3bc58250684d6bd5dda9b92d22917f2d5e7b137c9694907309e986"
+          },
+          "encoding": "US-ASCII"
+        },
+        {
+          "location": {
+            "uri": "urn:sha256:5640cb7c1399cf63031ade147e623ad9f9d63fb350addc550eae4141c2fe4431"
+          },
+          "hashes": {
+            "sha-256": "5640cb7c1399cf63031ade147e623ad9f9d63fb350addc550eae4141c2fe4431"
+          },
+          "encoding": "US-ASCII"
+        },
+        {
+          "location": {
+            "uri": "urn:sha256:f3d1ba12a5642f65761296e6b5c32c5293864c8413c5fb31d2879b82ac11d298"
+          },
+          "hashes": {
+            "sha-256": "f3d1ba12a5642f65761296e6b5c32c5293864c8413c5fb31d2879b82ac11d298"
+          },
+          "encoding": "US-ASCII"
+        },
+        {
+          "location": {
+            "uri": "urn:sha256:ff1cfb2ff5cec597bd7163ab40e8e33b4729eddd1a76e13b8f759a9b0ff35afc"
+          },
+          "hashes": {
+            "sha-256": "ff1cfb2ff5cec597bd7163ab40e8e33b4729eddd1a76e13b8f759a9b0ff35afc"
+          },
+          "encoding": "US-ASCII"
+        },
+        {
+          "location": {
+            "uri": "urn:sha256:6b721ab9f73718c393aca2b9ad06f45b09dbfb23d105ca5872d8df7515ae14c4"
+          },
+          "hashes": {
+            "sha-256": "6b721ab9f73718c393aca2b9ad06f45b09dbfb23d105ca5872d8df7515ae14c4"
+          },
+          "encoding": "US-ASCII"
+        },
+        {
+          "location": {
+            "uri": "urn:sha256:5200a4e1bb5174a3203ce603c34625493a5a88f0dfb98ed5856b18655fb7ba60"
+          },
+          "hashes": {
+            "sha-256": "5200a4e1bb5174a3203ce603c34625493a5a88f0dfb98ed5856b18655fb7ba60"
+          },
+          "encoding": "US-ASCII"
+        },
+        {
+          "location": {
+            "uri": "urn:sha256:fa331a275d2f966f42a6168f1cb6fdb919d272b32175985c8bf383f2d800ced2"
+          },
+          "hashes": {
+            "sha-256": "fa331a275d2f966f42a6168f1cb6fdb919d272b32175985c8bf383f2d800ced2"
+          }
+        },
+        {
+          "location": {
+            "uri": "urn:sha256:88b64a3eb0dc38e3f8288b977b1cd67af7d4ba959297ac48ef5f06bec3e77560"
+          },
+          "hashes": {
+            "sha-256": "88b64a3eb0dc38e3f8288b977b1cd67af7d4ba959297ac48ef5f06bec3e77560"
+          }
+        },
+        {
+          "location": {
+            "uri": "urn:sha256:d4eafc11cd0e4fe417c59db804ca6e8bd8bf9c0d0886627f15165937fcb68395"
+          },
+          "hashes": {
+            "sha-256": "d4eafc11cd0e4fe417c59db804ca6e8bd8bf9c0d0886627f15165937fcb68395"
+          }
+        },
+        {
+          "location": {
+            "uri": "urn:sha256:f8403e30dd495561dc0674a3b1aedaea5d6839808428069d98e30e19bd6dc045"
+          },
+          "hashes": {
+            "sha-256": "f8403e30dd495561dc0674a3b1aedaea5d6839808428069d98e30e19bd6dc045"
+          },
+          "encoding": "UTF-16"
+        },
+        {
+          "location": {
+            "uri": "urn:sha256:334c553d3d823fe078ce11ee924aeecddae0d3ccbc9ecc453b5c60cf7bca4fa1"
+          },
+          "hashes": {
+            "sha-256": "334c553d3d823fe078ce11ee924aeecddae0d3ccbc9ecc453b5c60cf7bca4fa1"
+          },
+          "encoding": "UTF-8"
+        },
+        {
+          "location": {
+            "uri": "urn:sha256:fbffe681c61f9bba4c7abcb6e8fe09ef4d28166a10bfeb73281f874d84f69b3d"
+          },
+          "hashes": {
+            "sha-256": "fbffe681c61f9bba4c7abcb6e8fe09ef4d28166a10bfeb73281f874d84f69b3d"
+          },
+          "encoding": "UTF-16"
+        },
+        {
+          "location": {
+            "uri": "urn:sha256:39c68962a6b0963b56085a0f1a2af25c7974a167b650cf99eb1acd433ecb772b"
+          },
+          "hashes": {
+            "sha-256": "39c68962a6b0963b56085a0f1a2af25c7974a167b650cf99eb1acd433ecb772b"
+          },
+          "encoding": "UTF-16"
+        },
+        {
+          "location": {
+            "uri": "urn:sha256:58e0d261636196bcf967925bb194876458710faf3436968e0e830fc6ebc7cdc3"
+          },
+          "hashes": {
+            "sha-256": "58e0d261636196bcf967925bb194876458710faf3436968e0e830fc6ebc7cdc3"
+          },
+          "encoding": "UTF-8"
+        },
+        {
+          "location": {
+            "uri": "urn:sha256:9d1f587b1bd2cce1a14a1423a77eb746d126e1982a0a794f6b870a2d7178bd2c"
+          },
+          "hashes": {
+            "sha-256": "9d1f587b1bd2cce1a14a1423a77eb746d126e1982a0a794f6b870a2d7178bd2c"
+          },
+          "encoding": "UTF-16"
+        },
+        {
+          "location": {
+            "uri": "urn:sha256:7b2b757e09fa36f817568787f9eae8ca732dd372853bf13ea50649dbb62f0c5b"
+          },
+          "hashes": {
+            "sha-256": "7b2b757e09fa36f817568787f9eae8ca732dd372853bf13ea50649dbb62f0c5b"
+          },
+          "encoding": "UTF-16"
+        },
+        {
+          "location": {
+            "uri": "urn:sha256:a45d786edb37cf0e24ef3623b830cd636504c9d0235335cbf168fad579c01290"
+          },
+          "hashes": {
+            "sha-256": "a45d786edb37cf0e24ef3623b830cd636504c9d0235335cbf168fad579c01290"
+          },
+          "encoding": "UTF-8"
+        },
+        {
+          "location": {
+            "uri": "urn:sha256:3a1437355c222bf4262dfcf76718cf35789fdab7ef424ade0651046435b5ddc5"
+          },
+          "hashes": {
+            "sha-256": "3a1437355c222bf4262dfcf76718cf35789fdab7ef424ade0651046435b5ddc5"
+          },
+          "encoding": "UTF-16"
+        },
+        {
+          "location": {
+            "uri": "urn:sha256:4453bf8cd981b35f8defe5c8392d6b23cea730877c047d99e11535b20da0caca"
+          },
+          "hashes": {
+            "sha-256": "4453bf8cd981b35f8defe5c8392d6b23cea730877c047d99e11535b20da0caca"
+          }
+        }
+      ],
+      "results": [
+        {
+          "ruleId": "source-region",
+          "level": "note",
+          "message": {
+            "text": "control-flow keyword"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 0
+                },
+                "region": {
+                  "byteOffset": 558,
+                  "byteLength": 2,
+                  "startLine": 25,
+                  "startColumn": 1,
+                  "endLine": 25,
+                  "endColumn": 3,
+                  "charOffset": 558,
+                  "charLength": 2
+                }
+              }
+            }
+          ],
+          "properties": {
+            "spanSha256": "1e3abf61a37e3cad36b11b459b1cc39e76feb6a0c369fe5270957468288dcc5c",
+            "bulletin": "4697016"
+          }
+        },
+        {
+          "ruleId": "source-region",
+          "level": "note",
+          "message": {
+            "text": "control-flow keyword"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 1
+                },
+                "region": {
+                  "byteOffset": 547,
+                  "byteLength": 2,
+                  "startLine": 23,
+                  "startColumn": 1,
+                  "endLine": 23,
+                  "endColumn": 3,
+                  "charOffset": 547,
+                  "charLength": 2
+                }
+              }
+            }
+          ],
+          "properties": {
+            "spanSha256": "1e3abf61a37e3cad36b11b459b1cc39e76feb6a0c369fe5270957468288dcc5c",
+            "bulletin": "5077168"
+          }
+        },
+        {
+          "ruleId": "source-region",
+          "level": "note",
+          "message": {
+            "text": "control-flow keyword"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 1
+                },
+                "region": {
+                  "byteOffset": 1736,
+                  "byteLength": 2,
+                  "startLine": 58,
+                  "startColumn": 9,
+                  "endLine": 58,
+                  "endColumn": 11,
+                  "charOffset": 1736,
+                  "charLength": 2
+                }
+              }
+            }
+          ],
+          "properties": {
+            "spanSha256": "1e3abf61a37e3cad36b11b459b1cc39e76feb6a0c369fe5270957468288dcc5c",
+            "bulletin": "5077168"
+          }
+        },
+        {
+          "ruleId": "source-region",
+          "level": "note",
+          "message": {
+            "text": "control-flow keyword"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 2
+                },
+                "region": {
+                  "byteOffset": 0,
+                  "byteLength": 3,
+                  "startLine": 1,
+                  "startColumn": 1,
+                  "endLine": 1,
+                  "endColumn": 4,
+                  "charOffset": 0,
+                  "charLength": 3
+                }
+              }
+            }
+          ],
+          "properties": {
+            "spanSha256": "c5d4b45934fe1d9c636d8b0b8f49b5a26c5fc7064fb2bda916fe2743b77fcdc1",
+            "bulletin": "6281681"
+          }
+        },
+        {
+          "ruleId": "source-region",
+          "level": "note",
+          "message": {
+            "text": "control-flow keyword"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 2
+                },
+                "region": {
+                  "byteOffset": 257,
+                  "byteLength": 3,
+                  "startLine": 6,
+                  "startColumn": 1,
+                  "endLine": 6,
+                  "endColumn": 4,
+                  "charOffset": 257,
+                  "charLength": 3
+                }
+              }
+            }
+          ],
+          "properties": {
+            "spanSha256": "c5d4b45934fe1d9c636d8b0b8f49b5a26c5fc7064fb2bda916fe2743b77fcdc1",
+            "bulletin": "6281681"
+          }
+        },
+        {
+          "ruleId": "source-region",
+          "level": "note",
+          "message": {
+            "text": "control-flow keyword"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 3
+                },
+                "region": {
+                  "byteOffset": 546,
+                  "byteLength": 2,
+                  "startLine": 23,
+                  "startColumn": 1,
+                  "endLine": 23,
+                  "endColumn": 3,
+                  "charOffset": 546,
+                  "charLength": 2
+                }
+              }
+            }
+          ],
+          "properties": {
+            "spanSha256": "1e3abf61a37e3cad36b11b459b1cc39e76feb6a0c369fe5270957468288dcc5c",
+            "bulletin": "5077168"
+          }
+        },
+        {
+          "ruleId": "source-region",
+          "level": "note",
+          "message": {
+            "text": "control-flow keyword"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 3
+                },
+                "region": {
+                  "byteOffset": 1715,
+                  "byteLength": 2,
+                  "startLine": 58,
+                  "startColumn": 9,
+                  "endLine": 58,
+                  "endColumn": 11,
+                  "charOffset": 1715,
+                  "charLength": 2
+                }
+              }
+            }
+          ],
+          "properties": {
+            "spanSha256": "1e3abf61a37e3cad36b11b459b1cc39e76feb6a0c369fe5270957468288dcc5c",
+            "bulletin": "5077168"
+          }
+        },
+        {
+          "ruleId": "source-region",
+          "level": "note",
+          "message": {
+            "text": "control-flow keyword"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 4
+                },
+                "region": {
+                  "byteOffset": 0,
+                  "byteLength": 3,
+                  "startLine": 1,
+                  "startColumn": 1,
+                  "endLine": 1,
+                  "endColumn": 4,
+                  "charOffset": 0,
+                  "charLength": 3
+                }
+              }
+            }
+          ],
+          "properties": {
+            "spanSha256": "c5d4b45934fe1d9c636d8b0b8f49b5a26c5fc7064fb2bda916fe2743b77fcdc1",
+            "bulletin": "6281681"
+          }
+        },
+        {
+          "ruleId": "source-region",
+          "level": "note",
+          "message": {
+            "text": "control-flow keyword"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 4
+                },
+                "region": {
+                  "byteOffset": 257,
+                  "byteLength": 3,
+                  "startLine": 6,
+                  "startColumn": 1,
+                  "endLine": 6,
+                  "endColumn": 4,
+                  "charOffset": 257,
+                  "charLength": 3
+                }
+              }
+            }
+          ],
+          "properties": {
+            "spanSha256": "c5d4b45934fe1d9c636d8b0b8f49b5a26c5fc7064fb2bda916fe2743b77fcdc1",
+            "bulletin": "6281681"
+          }
+        },
+        {
+          "ruleId": "source-region",
+          "level": "note",
+          "message": {
+            "text": "control-flow keyword"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 5
+                },
+                "region": {
+                  "byteOffset": 0,
+                  "byteLength": 3,
+                  "startLine": 1,
+                  "startColumn": 1,
+                  "endLine": 1,
+                  "endColumn": 4,
+                  "charOffset": 0,
+                  "charLength": 3
+                }
+              }
+            }
+          ],
+          "properties": {
+            "spanSha256": "c5d4b45934fe1d9c636d8b0b8f49b5a26c5fc7064fb2bda916fe2743b77fcdc1",
+            "bulletin": "6281681"
+          }
+        },
+        {
+          "ruleId": "source-region",
+          "level": "note",
+          "message": {
+            "text": "control-flow keyword"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 5
+                },
+                "region": {
+                  "byteOffset": 257,
+                  "byteLength": 3,
+                  "startLine": 6,
+                  "startColumn": 1,
+                  "endLine": 6,
+                  "endColumn": 4,
+                  "charOffset": 257,
+                  "charLength": 3
+                }
+              }
+            }
+          ],
+          "properties": {
+            "spanSha256": "c5d4b45934fe1d9c636d8b0b8f49b5a26c5fc7064fb2bda916fe2743b77fcdc1",
+            "bulletin": "6281681"
+          }
+        },
+        {
+          "ruleId": "source-region",
+          "level": "note",
+          "message": {
+            "text": "control-flow keyword"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 6
+                },
+                "region": {
+                  "byteOffset": 0,
+                  "byteLength": 3,
+                  "startLine": 1,
+                  "startColumn": 1,
+                  "endLine": 1,
+                  "endColumn": 4,
+                  "charOffset": 0,
+                  "charLength": 3
+                }
+              }
+            }
+          ],
+          "properties": {
+            "spanSha256": "c5d4b45934fe1d9c636d8b0b8f49b5a26c5fc7064fb2bda916fe2743b77fcdc1",
+            "bulletin": "6281681"
+          }
+        },
+        {
+          "ruleId": "source-region",
+          "level": "note",
+          "message": {
+            "text": "control-flow keyword"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 6
+                },
+                "region": {
+                  "byteOffset": 257,
+                  "byteLength": 3,
+                  "startLine": 6,
+                  "startColumn": 1,
+                  "endLine": 6,
+                  "endColumn": 4,
+                  "charOffset": 257,
+                  "charLength": 3
+                }
+              }
+            }
+          ],
+          "properties": {
+            "spanSha256": "c5d4b45934fe1d9c636d8b0b8f49b5a26c5fc7064fb2bda916fe2743b77fcdc1",
+            "bulletin": "6281681"
+          }
+        },
+        {
+          "ruleId": "source-region",
+          "level": "note",
+          "message": {
+            "text": "control-flow keyword"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 7
+                },
+                "region": {
+                  "byteOffset": 0,
+                  "byteLength": 3,
+                  "startLine": 1,
+                  "startColumn": 1,
+                  "endLine": 1,
+                  "endColumn": 4,
+                  "charOffset": 0,
+                  "charLength": 3
+                }
+              }
+            }
+          ],
+          "properties": {
+            "spanSha256": "c5d4b45934fe1d9c636d8b0b8f49b5a26c5fc7064fb2bda916fe2743b77fcdc1",
+            "bulletin": "4818341"
+          }
+        },
+        {
+          "ruleId": "source-region",
+          "level": "note",
+          "message": {
+            "text": "control-flow keyword"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 8
+                },
+                "region": {
+                  "byteOffset": 0,
+                  "byteLength": 3,
+                  "startLine": 1,
+                  "startColumn": 1,
+                  "endLine": 1,
+                  "endColumn": 4,
+                  "charOffset": 0,
+                  "charLength": 3
+                }
+              }
+            }
+          ],
+          "properties": {
+            "spanSha256": "c5d4b45934fe1d9c636d8b0b8f49b5a26c5fc7064fb2bda916fe2743b77fcdc1",
+            "bulletin": "4818341"
+          }
+        },
+        {
+          "ruleId": "source-region",
+          "level": "note",
+          "message": {
+            "text": "control-flow keyword"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 9
+                },
+                "region": {
+                  "byteOffset": 0,
+                  "byteLength": 3,
+                  "startLine": 1,
+                  "startColumn": 1,
+                  "endLine": 1,
+                  "endColumn": 4,
+                  "charOffset": 0,
+                  "charLength": 3
+                }
+              }
+            }
+          ],
+          "properties": {
+            "spanSha256": "c5d4b45934fe1d9c636d8b0b8f49b5a26c5fc7064fb2bda916fe2743b77fcdc1",
+            "bulletin": "4818341"
+          }
+        },
+        {
+          "ruleId": "source-region",
+          "level": "note",
+          "message": {
+            "text": "control-flow keyword"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 10
+                },
+                "region": {
+                  "byteOffset": 0,
+                  "byteLength": 3,
+                  "startLine": 1,
+                  "startColumn": 1,
+                  "endLine": 1,
+                  "endColumn": 4,
+                  "charOffset": 0,
+                  "charLength": 3
+                }
+              }
+            }
+          ],
+          "properties": {
+            "spanSha256": "c5d4b45934fe1d9c636d8b0b8f49b5a26c5fc7064fb2bda916fe2743b77fcdc1",
+            "bulletin": "4818341"
+          }
+        },
+        {
+          "ruleId": "source-region",
+          "level": "note",
+          "message": {
+            "text": "control-flow keyword"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 11
+                },
+                "region": {
+                  "byteOffset": 13568,
+                  "byteLength": 8,
+                  "startLine": 278,
+                  "startColumn": 1,
+                  "endLine": 278,
+                  "endColumn": 9,
+                  "charOffset": 13568,
+                  "charLength": 8
+                }
+              }
+            }
+          ],
+          "properties": {
+            "spanSha256": "c803710302d5769d8fcd51958c516ff27f2a3c5ad9373c348d1d180c04a74624",
+            "bulletin": "6281009"
+          }
+        },
+        {
+          "ruleId": "source-region",
+          "level": "note",
+          "message": {
+            "text": "control-flow keyword"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 11
+                },
+                "region": {
+                  "byteOffset": 14516,
+                  "byteLength": 8,
+                  "startLine": 304,
+                  "startColumn": 1,
+                  "endLine": 304,
+                  "endColumn": 9,
+                  "charOffset": 14516,
+                  "charLength": 8
+                }
+              }
+            }
+          ],
+          "properties": {
+            "spanSha256": "c803710302d5769d8fcd51958c516ff27f2a3c5ad9373c348d1d180c04a74624",
+            "bulletin": "6281009"
+          }
+        },
+        {
+          "ruleId": "source-region",
+          "level": "note",
+          "message": {
+            "text": "control-flow keyword"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 12
+                },
+                "region": {
+                  "byteOffset": 13499,
+                  "byteLength": 8,
+                  "startLine": 277,
+                  "startColumn": 1,
+                  "endLine": 277,
+                  "endColumn": 9,
+                  "charOffset": 13499,
+                  "charLength": 8
+                }
+              }
+            }
+          ],
+          "properties": {
+            "spanSha256": "c803710302d5769d8fcd51958c516ff27f2a3c5ad9373c348d1d180c04a74624",
+            "bulletin": "6281009"
+          }
+        },
+        {
+          "ruleId": "source-region",
+          "level": "note",
+          "message": {
+            "text": "control-flow keyword"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 12
+                },
+                "region": {
+                  "byteOffset": 14447,
+                  "byteLength": 8,
+                  "startLine": 303,
+                  "startColumn": 1,
+                  "endLine": 303,
+                  "endColumn": 9,
+                  "charOffset": 14447,
+                  "charLength": 8
+                }
+              }
+            }
+          ],
+          "properties": {
+            "spanSha256": "c803710302d5769d8fcd51958c516ff27f2a3c5ad9373c348d1d180c04a74624",
+            "bulletin": "6281009"
+          }
+        },
+        {
+          "ruleId": "source-region",
+          "level": "note",
+          "message": {
+            "text": "control-flow keyword"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 13
+                },
+                "region": {
+                  "byteOffset": 14539,
+                  "byteLength": 8,
+                  "startLine": 316,
+                  "startColumn": 1,
+                  "endLine": 316,
+                  "endColumn": 9,
+                  "charOffset": 14539,
+                  "charLength": 8
+                }
+              }
+            }
+          ],
+          "properties": {
+            "spanSha256": "c803710302d5769d8fcd51958c516ff27f2a3c5ad9373c348d1d180c04a74624",
+            "bulletin": "6281009"
+          }
+        },
+        {
+          "ruleId": "source-region",
+          "level": "note",
+          "message": {
+            "text": "control-flow keyword"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 13
+                },
+                "region": {
+                  "byteOffset": 15487,
+                  "byteLength": 8,
+                  "startLine": 342,
+                  "startColumn": 1,
+                  "endLine": 342,
+                  "endColumn": 9,
+                  "charOffset": 15487,
+                  "charLength": 8
+                }
+              }
+            }
+          ],
+          "properties": {
+            "spanSha256": "c803710302d5769d8fcd51958c516ff27f2a3c5ad9373c348d1d180c04a74624",
+            "bulletin": "6281009"
+          }
+        },
+        {
+          "ruleId": "source-region",
+          "level": "note",
+          "message": {
+            "text": "control-flow keyword"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 14
+                },
+                "region": {
+                  "byteOffset": 14565,
+                  "byteLength": 8,
+                  "startLine": 316,
+                  "startColumn": 1,
+                  "endLine": 316,
+                  "endColumn": 9,
+                  "charOffset": 14565,
+                  "charLength": 8
+                }
+              }
+            }
+          ],
+          "properties": {
+            "spanSha256": "c803710302d5769d8fcd51958c516ff27f2a3c5ad9373c348d1d180c04a74624",
+            "bulletin": "6281009"
+          }
+        },
+        {
+          "ruleId": "source-region",
+          "level": "note",
+          "message": {
+            "text": "control-flow keyword"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 14
+                },
+                "region": {
+                  "byteOffset": 15513,
+                  "byteLength": 8,
+                  "startLine": 342,
+                  "startColumn": 1,
+                  "endLine": 342,
+                  "endColumn": 9,
+                  "charOffset": 15513,
+                  "charLength": 8
+                }
+              }
+            }
+          ],
+          "properties": {
+            "spanSha256": "c803710302d5769d8fcd51958c516ff27f2a3c5ad9373c348d1d180c04a74624",
+            "bulletin": "6281009"
+          }
+        },
+        {
+          "ruleId": "source-region",
+          "level": "note",
+          "message": {
+            "text": "control-flow keyword"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 15
+                },
+                "region": {
+                  "byteOffset": 452,
+                  "byteLength": 8,
+                  "startLine": 17,
+                  "startColumn": 6,
+                  "endLine": 17,
+                  "endColumn": 14,
+                  "charOffset": 452,
+                  "charLength": 8
+                }
+              }
+            }
+          ],
+          "properties": {
+            "spanSha256": "c803710302d5769d8fcd51958c516ff27f2a3c5ad9373c348d1d180c04a74624",
+            "bulletin": "37829"
+          }
+        },
+        {
+          "ruleId": "source-region",
+          "level": "note",
+          "message": {
+            "text": "control-flow keyword"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 15
+                },
+                "region": {
+                  "byteOffset": 2050,
+                  "byteLength": 3,
+                  "startLine": 87,
+                  "startColumn": 6,
+                  "endLine": 87,
+                  "endColumn": 9,
+                  "charOffset": 2050,
+                  "charLength": 3
+                }
+              }
+            }
+          ],
+          "properties": {
+            "spanSha256": "21c1eb891c686f67d9f2fca7127c1f37a2980c5f57bc419e886f6caf22bce12c",
+            "bulletin": "37829"
+          }
+        },
+        {
+          "ruleId": "source-region",
+          "level": "note",
+          "message": {
+            "text": "control-flow keyword"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 16
+                },
+                "region": {
+                  "byteOffset": 1239,
+                  "byteLength": 3,
+                  "startLine": 51,
+                  "startColumn": 5,
+                  "endLine": 51,
+                  "endColumn": 8,
+                  "charOffset": 1239,
+                  "charLength": 3
+                }
+              }
+            }
+          ],
+          "properties": {
+            "spanSha256": "21c1eb891c686f67d9f2fca7127c1f37a2980c5f57bc419e886f6caf22bce12c",
+            "bulletin": "6281123"
+          }
+        },
+        {
+          "ruleId": "source-region",
+          "level": "note",
+          "message": {
+            "text": "control-flow keyword"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 16
+                },
+                "region": {
+                  "byteOffset": 1791,
+                  "byteLength": 3,
+                  "startLine": 71,
+                  "startColumn": 9,
+                  "endLine": 71,
+                  "endColumn": 12,
+                  "charOffset": 1791,
+                  "charLength": 3
+                }
+              }
+            }
+          ],
+          "properties": {
+            "spanSha256": "ea53b1cb304d7da0226fc28849e38beec99a47e96fee2e19acc1ae17ceeae0f4",
+            "bulletin": "6281123"
+          }
+        },
+        {
+          "ruleId": "source-region",
+          "level": "note",
+          "message": {
+            "text": "control-flow keyword"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 17
+                },
+                "region": {
+                  "byteOffset": 3862,
+                  "byteLength": 3
+                }
+              }
+            }
+          ],
+          "properties": {
+            "spanSha256": "c5d4b45934fe1d9c636d8b0b8f49b5a26c5fc7064fb2bda916fe2743b77fcdc1",
+            "bulletin": "6281681"
+          }
+        },
+        {
+          "ruleId": "source-region",
+          "level": "note",
+          "message": {
+            "text": "control-flow keyword"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 18
+                },
+                "region": {
+                  "byteOffset": 3845,
+                  "byteLength": 3
+                }
+              }
+            }
+          ],
+          "properties": {
+            "spanSha256": "c5d4b45934fe1d9c636d8b0b8f49b5a26c5fc7064fb2bda916fe2743b77fcdc1",
+            "bulletin": "6281681"
+          }
+        },
+        {
+          "ruleId": "source-region",
+          "level": "note",
+          "message": {
+            "text": "control-flow keyword"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 19
+                },
+                "region": {
+                  "byteOffset": 22570,
+                  "byteLength": 3
+                }
+              }
+            }
+          ],
+          "properties": {
+            "spanSha256": "c5d4b45934fe1d9c636d8b0b8f49b5a26c5fc7064fb2bda916fe2743b77fcdc1",
+            "bulletin": "6281681"
+          }
+        },
+        {
+          "ruleId": "source-region",
+          "level": "note",
+          "message": {
+            "text": "control-flow keyword"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 20
+                },
+                "region": {
+                  "byteOffset": 242,
+                  "byteLength": 6,
+                  "startLine": 7,
+                  "startColumn": 1,
+                  "endLine": 7,
+                  "endColumn": 4,
+                  "charOffset": 120,
+                  "charLength": 3
+                }
+              }
+            }
+          ],
+          "properties": {
+            "spanSha256": "89ee18954c603c68ac4400de9e00e6a8b43022781811b562dc622299e6fa5564",
+            "bulletin": "6284949"
+          }
+        },
+        {
+          "ruleId": "source-region",
+          "level": "note",
+          "message": {
+            "text": "control-flow keyword"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 20
+                },
+                "region": {
+                  "byteOffset": 66088,
+                  "byteLength": 6,
+                  "startLine": 14,
+                  "startColumn": 1,
+                  "endLine": 14,
+                  "endColumn": 4,
+                  "charOffset": 33043,
+                  "charLength": 3
+                }
+              }
+            }
+          ],
+          "properties": {
+            "spanSha256": "89ee18954c603c68ac4400de9e00e6a8b43022781811b562dc622299e6fa5564",
+            "bulletin": "6284949"
+          }
+        },
+        {
+          "ruleId": "source-region",
+          "level": "note",
+          "message": {
+            "text": "control-flow keyword"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 21
+                },
+                "region": {
+                  "byteOffset": 24582,
+                  "byteLength": 3,
+                  "startLine": 759,
+                  "startColumn": 11,
+                  "endLine": 759,
+                  "endColumn": 14,
+                  "charOffset": 21964,
+                  "charLength": 3
+                }
+              }
+            }
+          ],
+          "properties": {
+            "spanSha256": "10c22bcf4c768b515be4e94bcafc71bf3e8fb5f70b2584bcc8c7533217f2e7f9",
+            "bulletin": "6284949"
+          }
+        },
+        {
+          "ruleId": "source-region",
+          "level": "note",
+          "message": {
+            "text": "control-flow keyword"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 22
+                },
+                "region": {
+                  "byteOffset": 242,
+                  "byteLength": 6,
+                  "startLine": 7,
+                  "startColumn": 1,
+                  "endLine": 7,
+                  "endColumn": 4,
+                  "charOffset": 120,
+                  "charLength": 3
+                }
+              }
+            }
+          ],
+          "properties": {
+            "spanSha256": "89ee18954c603c68ac4400de9e00e6a8b43022781811b562dc622299e6fa5564",
+            "bulletin": "6284949"
+          }
+        },
+        {
+          "ruleId": "source-region",
+          "level": "note",
+          "message": {
+            "text": "control-flow keyword"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 22
+                },
+                "region": {
+                  "byteOffset": 66084,
+                  "byteLength": 6,
+                  "startLine": 14,
+                  "startColumn": 1,
+                  "endLine": 14,
+                  "endColumn": 4,
+                  "charOffset": 33041,
+                  "charLength": 3
+                }
+              }
+            }
+          ],
+          "properties": {
+            "spanSha256": "89ee18954c603c68ac4400de9e00e6a8b43022781811b562dc622299e6fa5564",
+            "bulletin": "6284949"
+          }
+        },
+        {
+          "ruleId": "source-region",
+          "level": "note",
+          "message": {
+            "text": "control-flow keyword"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 23
+                },
+                "region": {
+                  "byteOffset": 242,
+                  "byteLength": 6,
+                  "startLine": 7,
+                  "startColumn": 1,
+                  "endLine": 7,
+                  "endColumn": 4,
+                  "charOffset": 120,
+                  "charLength": 3
+                }
+              }
+            }
+          ],
+          "properties": {
+            "spanSha256": "89ee18954c603c68ac4400de9e00e6a8b43022781811b562dc622299e6fa5564",
+            "bulletin": "6284949"
+          }
+        },
+        {
+          "ruleId": "source-region",
+          "level": "note",
+          "message": {
+            "text": "control-flow keyword"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 23
+                },
+                "region": {
+                  "byteOffset": 66080,
+                  "byteLength": 6,
+                  "startLine": 14,
+                  "startColumn": 1,
+                  "endLine": 14,
+                  "endColumn": 4,
+                  "charOffset": 33039,
+                  "charLength": 3
+                }
+              }
+            }
+          ],
+          "properties": {
+            "spanSha256": "89ee18954c603c68ac4400de9e00e6a8b43022781811b562dc622299e6fa5564",
+            "bulletin": "6284949"
+          }
+        },
+        {
+          "ruleId": "source-region",
+          "level": "note",
+          "message": {
+            "text": "control-flow keyword"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 24
+                },
+                "region": {
+                  "byteOffset": 24391,
+                  "byteLength": 3,
+                  "startLine": 777,
+                  "startColumn": 1,
+                  "endLine": 777,
+                  "endColumn": 4,
+                  "charOffset": 22147,
+                  "charLength": 3
+                }
+              }
+            }
+          ],
+          "properties": {
+            "spanSha256": "c5d4b45934fe1d9c636d8b0b8f49b5a26c5fc7064fb2bda916fe2743b77fcdc1",
+            "bulletin": "6284949"
+          }
+        },
+        {
+          "ruleId": "source-region",
+          "level": "note",
+          "message": {
+            "text": "control-flow keyword"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 24
+                },
+                "region": {
+                  "byteOffset": 41302,
+                  "byteLength": 3,
+                  "startLine": 808,
+                  "startColumn": 1,
+                  "endLine": 808,
+                  "endColumn": 4,
+                  "charOffset": 39058,
+                  "charLength": 3
+                }
+              }
+            }
+          ],
+          "properties": {
+            "spanSha256": "c5d4b45934fe1d9c636d8b0b8f49b5a26c5fc7064fb2bda916fe2743b77fcdc1",
+            "bulletin": "6284949"
+          }
+        },
+        {
+          "ruleId": "source-region",
+          "level": "note",
+          "message": {
+            "text": "control-flow keyword"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 25
+                },
+                "region": {
+                  "byteOffset": 242,
+                  "byteLength": 6,
+                  "startLine": 7,
+                  "startColumn": 1,
+                  "endLine": 7,
+                  "endColumn": 4,
+                  "charOffset": 120,
+                  "charLength": 3
+                }
+              }
+            }
+          ],
+          "properties": {
+            "spanSha256": "89ee18954c603c68ac4400de9e00e6a8b43022781811b562dc622299e6fa5564",
+            "bulletin": "6284949"
+          }
+        },
+        {
+          "ruleId": "source-region",
+          "level": "note",
+          "message": {
+            "text": "control-flow keyword"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 25
+                },
+                "region": {
+                  "byteOffset": 66068,
+                  "byteLength": 6,
+                  "startLine": 14,
+                  "startColumn": 1,
+                  "endLine": 14,
+                  "endColumn": 4,
+                  "charOffset": 33033,
+                  "charLength": 3
+                }
+              }
+            }
+          ],
+          "properties": {
+            "spanSha256": "89ee18954c603c68ac4400de9e00e6a8b43022781811b562dc622299e6fa5564",
+            "bulletin": "6284949"
+          }
+        },
+        {
+          "ruleId": "source-region",
+          "level": "note",
+          "message": {
+            "text": "control-flow keyword"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 26
+                },
+                "region": {
+                  "byteOffset": 242,
+                  "byteLength": 6,
+                  "startLine": 7,
+                  "startColumn": 1,
+                  "endLine": 7,
+                  "endColumn": 4,
+                  "charOffset": 120,
+                  "charLength": 3
+                }
+              }
+            }
+          ],
+          "properties": {
+            "spanSha256": "89ee18954c603c68ac4400de9e00e6a8b43022781811b562dc622299e6fa5564",
+            "bulletin": "6284949"
+          }
+        },
+        {
+          "ruleId": "source-region",
+          "level": "note",
+          "message": {
+            "text": "control-flow keyword"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 26
+                },
+                "region": {
+                  "byteOffset": 66096,
+                  "byteLength": 6,
+                  "startLine": 14,
+                  "startColumn": 1,
+                  "endLine": 14,
+                  "endColumn": 4,
+                  "charOffset": 33047,
+                  "charLength": 3
+                }
+              }
+            }
+          ],
+          "properties": {
+            "spanSha256": "89ee18954c603c68ac4400de9e00e6a8b43022781811b562dc622299e6fa5564",
+            "bulletin": "6284949"
+          }
+        },
+        {
+          "ruleId": "source-region",
+          "level": "note",
+          "message": {
+            "text": "control-flow keyword"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 27
+                },
+                "region": {
+                  "byteOffset": 21819,
+                  "byteLength": 3,
+                  "startLine": 738,
+                  "startColumn": 11,
+                  "endLine": 738,
+                  "endColumn": 14,
+                  "charOffset": 19971,
+                  "charLength": 3
+                }
+              }
+            }
+          ],
+          "properties": {
+            "spanSha256": "10c22bcf4c768b515be4e94bcafc71bf3e8fb5f70b2584bcc8c7533217f2e7f9",
+            "bulletin": "6284949"
+          }
+        },
+        {
+          "ruleId": "source-region",
+          "level": "note",
+          "message": {
+            "text": "control-flow keyword"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 28
+                },
+                "region": {
+                  "byteOffset": 26790,
+                  "byteLength": 6,
+                  "startLine": 362,
+                  "startColumn": 1,
+                  "endLine": 362,
+                  "endColumn": 4,
+                  "charOffset": 13394,
+                  "charLength": 3
+                }
+              }
+            }
+          ],
+          "properties": {
+            "spanSha256": "89ee18954c603c68ac4400de9e00e6a8b43022781811b562dc622299e6fa5564",
+            "bulletin": "4818341"
+          }
+        },
+        {
+          "ruleId": "source-region",
+          "level": "note",
+          "message": {
+            "text": "control-flow keyword"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 28
+                },
+                "region": {
+                  "byteOffset": 82268,
+                  "byteLength": 6,
+                  "startLine": 370,
+                  "startColumn": 1,
+                  "endLine": 370,
+                  "endColumn": 4,
+                  "charOffset": 41133,
+                  "charLength": 3
+                }
+              }
+            }
+          ],
+          "properties": {
+            "spanSha256": "89ee18954c603c68ac4400de9e00e6a8b43022781811b562dc622299e6fa5564",
+            "bulletin": "4818341"
+          }
+        },
+        {
+          "ruleId": "source-region",
+          "level": "note",
+          "message": {
+            "text": "control-flow keyword"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 29
+                },
+                "region": {
+                  "byteOffset": 11864,
+                  "byteLength": 3
+                }
+              }
+            }
+          ],
+          "properties": {
+            "spanSha256": "c5d4b45934fe1d9c636d8b0b8f49b5a26c5fc7064fb2bda916fe2743b77fcdc1",
+            "bulletin": "4818341"
+          }
+        },
+        {
+          "ruleId": "source-region",
+          "level": "note",
+          "message": {
+            "text": "control-flow keyword"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 29
+                },
+                "region": {
+                  "byteOffset": 16247,
+                  "byteLength": 3
+                }
+              }
+            }
+          ],
+          "properties": {
+            "spanSha256": "c5d4b45934fe1d9c636d8b0b8f49b5a26c5fc7064fb2bda916fe2743b77fcdc1",
+            "bulletin": "4818341"
+          }
+        }
+      ]
+    }
+  ]
+}

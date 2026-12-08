@@ -1,0 +1,32 @@
+{
+  "new_hex_files": 29,
+  "hex_static_positions": 95099,
+  "hex_distinct_observed_spelling_count": 44346,
+  "static_strata": [
+    {
+      "hex_width": 2,
+      "numeric_value_band": "1-31",
+      "count": 295
+    },
+    {
+      "hex_width": 2,
+      "numeric_value_band": "32-126",
+      "count": 16074
+    },
+    {
+      "hex_width": 3,
+      "numeric_value_band": "1-31",
+      "count": 1387
+    },
+    {
+      "hex_width": 3,
+      "numeric_value_band": "32-126",
+      "count": 77343
+    }
+  ],
+  "file_width_result_strata": 116,
+  "other_control_positions": 50,
+  "grouped_exact_spellings_in_replay": 123,
+  "runtime_positions": 166,
+  "chr_pairs": 154
+}

@@ -1,0 +1,57 @@
+{
+  "by_version_profile_and_mode": {
+    "1.0.0": {
+      "hex-discovery/assignment": {
+        "matches-oracle": 116
+      },
+      "hex-discovery/visitor": {
+        "matches-oracle": 116
+      },
+      "baseline/assignment": {
+        "matches-oracle": 44
+      },
+      "baseline/visitor": {
+        "matches-oracle": 44
+      },
+      "additional/assignment": {
+        "matches-oracle": 6
+      },
+      "additional/visitor": {
+        "matches-oracle": 6
+      }
+    },
+    "1.2.1.1": {
+      "hex-discovery/assignment": {
+        "matches-oracle": 116
+      },
+      "hex-discovery/visitor": {
+        "matches-oracle": 116
+      },
+      "baseline/assignment": {
+        "matches-oracle": 44
+      },
+      "baseline/visitor": {
+        "matches-oracle": 44
+      },
+      "additional/assignment": {
+        "matches-oracle": 6
+      },
+      "additional/visitor": {
+        "matches-oracle": 6
+      }
+    }
+  },
+  "libraries": {
+    "1.0.0": {
+      "adapter_sha256": "0b6de358315bbdc4e4eebdc1ba45c296edb9877abc375f5931669049fe78143b",
+      "vbSparkle_sha256": "c81c3ef2e019027ce7f8f4e1c16e4b2cea68a315a61b515e45d82b85391e8da0",
+      "MathNetSymbolics_sha256": "a994c5fdab0b987b783ecc51f533fe9c7ff72e447bbd3afc3d11f7b6a972fdf1"
+    },
+    "1.2.1.1": {
+      "adapter_sha256": "8b2b81779174f4ec91edcac3fce1a606991a360556cf840ce0098259d5c93474",
+      "vbSparkle_sha256": "9a31446670cb62649e9bc46c19a0d900a543edc74de6182cc9a6bbfe70ae602b",
+      "MathNetSymbolics_sha256": "52b02c4eb34d54638746f7089b26374cd17c7b9740b8482f5743b8b2a778dc95"
+    }
+  },
+  "dotnet_sha256": "c74333747814ad5fdf5fe643393922001ff2e9019b53e8c075115ee26c9afef2"
+}

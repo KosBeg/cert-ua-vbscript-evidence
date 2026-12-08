@@ -1,0 +1,10 @@
+{
+  "native-Windows-PE": {
+    "count": 2,
+    "sha256": "a4e537fbc4d3370ccb87bed571691a89122d39e7787cbe765b61e64aeee07bec"
+  },
+  "Wine-11.22": {
+    "count": 2,
+    "sha256": "7395e8df09d6865d0fc7ca336c5a5fe80728104c1af5d5dfea94d4cdd073e0c5"
+  }
+}

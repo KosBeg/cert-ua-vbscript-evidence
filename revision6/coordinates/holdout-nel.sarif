@@ -1,0 +1,206 @@
+{
+  "$schema": "https://docs.oasis-open.org/sarif/sarif/v2.1.0/os/schemas/sarif-schema-2.1.0.json",
+  "version": "2.1.0",
+  "runs": [
+    {
+      "tool": {
+        "driver": {
+          "name": "VBScript source-region audit",
+          "version": "2026.12.08.3",
+          "informationUri": "https://github.com/KosBeg/cert-ua-vbscript-evidence",
+          "rules": [
+            {
+              "id": "source-region",
+              "shortDescription": {
+                "text": "Verified source region"
+              }
+            }
+          ]
+        }
+      },
+      "columnKind": "utf16CodeUnits",
+      "newlineSequences": [
+        "\r\n",
+        "\n",
+        "\u0085"
+      ],
+      "artifacts": [
+        {
+          "location": {
+            "uri": "urn:sha256:fa331a275d2f966f42a6168f1cb6fdb919d272b32175985c8bf383f2d800ced2"
+          },
+          "hashes": {
+            "sha-256": "fa331a275d2f966f42a6168f1cb6fdb919d272b32175985c8bf383f2d800ced2"
+          }
+        },
+        {
+          "location": {
+            "uri": "urn:sha256:88b64a3eb0dc38e3f8288b977b1cd67af7d4ba959297ac48ef5f06bec3e77560"
+          },
+          "hashes": {
+            "sha-256": "88b64a3eb0dc38e3f8288b977b1cd67af7d4ba959297ac48ef5f06bec3e77560"
+          }
+        },
+        {
+          "location": {
+            "uri": "urn:sha256:d4eafc11cd0e4fe417c59db804ca6e8bd8bf9c0d0886627f15165937fcb68395"
+          },
+          "hashes": {
+            "sha-256": "d4eafc11cd0e4fe417c59db804ca6e8bd8bf9c0d0886627f15165937fcb68395"
+          }
+        },
+        {
+          "location": {
+            "uri": "urn:sha256:4453bf8cd981b35f8defe5c8392d6b23cea730877c047d99e11535b20da0caca"
+          },
+          "hashes": {
+            "sha-256": "4453bf8cd981b35f8defe5c8392d6b23cea730877c047d99e11535b20da0caca"
+          }
+        }
+      ],
+      "results": [
+        {
+          "ruleId": "source-region",
+          "level": "note",
+          "message": {
+            "text": "control-flow keyword"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 0
+                },
+                "region": {
+                  "startLine": 152,
+                  "startColumn": 1,
+                  "endLine": 152,
+                  "endColumn": 4,
+                  "byteOffset": 3862,
+                  "byteLength": 3
+                }
+              }
+            }
+          ],
+          "properties": {
+            "spanSha256": "c5d4b45934fe1d9c636d8b0b8f49b5a26c5fc7064fb2bda916fe2743b77fcdc1",
+            "bulletin": "6281681"
+          }
+        },
+        {
+          "ruleId": "source-region",
+          "level": "note",
+          "message": {
+            "text": "control-flow keyword"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 1
+                },
+                "region": {
+                  "startLine": 152,
+                  "startColumn": 1,
+                  "endLine": 152,
+                  "endColumn": 4,
+                  "byteOffset": 3845,
+                  "byteLength": 3
+                }
+              }
+            }
+          ],
+          "properties": {
+            "spanSha256": "c5d4b45934fe1d9c636d8b0b8f49b5a26c5fc7064fb2bda916fe2743b77fcdc1",
+            "bulletin": "6281681"
+          }
+        },
+        {
+          "ruleId": "source-region",
+          "level": "note",
+          "message": {
+            "text": "control-flow keyword"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 2
+                },
+                "region": {
+                  "startLine": 540,
+                  "startColumn": 1,
+                  "endLine": 540,
+                  "endColumn": 4,
+                  "byteOffset": 22570,
+                  "byteLength": 3
+                }
+              }
+            }
+          ],
+          "properties": {
+            "spanSha256": "c5d4b45934fe1d9c636d8b0b8f49b5a26c5fc7064fb2bda916fe2743b77fcdc1",
+            "bulletin": "6281681"
+          }
+        },
+        {
+          "ruleId": "source-region",
+          "level": "note",
+          "message": {
+            "text": "control-flow keyword"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 3
+                },
+                "region": {
+                  "startLine": 349,
+                  "startColumn": 1,
+                  "endLine": 349,
+                  "endColumn": 4,
+                  "byteOffset": 11864,
+                  "byteLength": 3
+                }
+              }
+            }
+          ],
+          "properties": {
+            "spanSha256": "c5d4b45934fe1d9c636d8b0b8f49b5a26c5fc7064fb2bda916fe2743b77fcdc1",
+            "bulletin": "4818341"
+          }
+        },
+        {
+          "ruleId": "source-region",
+          "level": "note",
+          "message": {
+            "text": "control-flow keyword"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "index": 3
+                },
+                "region": {
+                  "startLine": 425,
+                  "startColumn": 1,
+                  "endLine": 425,
+                  "endColumn": 4,
+                  "byteOffset": 16247,
+                  "byteLength": 3
+                }
+              }
+            }
+          ],
+          "properties": {
+            "spanSha256": "c5d4b45934fe1d9c636d8b0b8f49b5a26c5fc7064fb2bda916fe2743b77fcdc1",
+            "bulletin": "4818341"
+          }
+        }
+      ],
+      "defaultEncoding": "ISO-8859-1"
+    }
+  ]
+}

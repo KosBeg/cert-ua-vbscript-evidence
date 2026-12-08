@@ -1,0 +1,152 @@
+{
+  "vscode": "1.138.0",
+  "locale": "en",
+  "documents": 27,
+  "normalized_newline_documents": 5,
+  "cases": 181,
+  "summary": {
+    "historic/locations/as-emitted/microsoft": {
+      "other-bytes": 1
+    },
+    "historic/locations/text-fields/microsoft": {
+      "other-bytes": 1
+    },
+    "historic/locations/as-emitted/independent": {
+      "other-bytes": 1
+    },
+    "historic/locations/text-fields/independent": {
+      "other-bytes": 1
+    },
+    "historic/codeFlows/as-emitted/microsoft": {
+      "other-bytes": 1
+    },
+    "historic/codeFlows/text-fields/microsoft": {
+      "other-bytes": 1
+    },
+    "historic/codeFlows/as-emitted/independent": {
+      "other-bytes": 1
+    },
+    "historic/codeFlows/text-fields/independent": {
+      "other-bytes": 1
+    },
+    "primary-only/locations/as-emitted/microsoft": {
+      "other-bytes": 1
+    },
+    "primary-only/locations/text-fields/microsoft": {
+      "exact": 1
+    },
+    "primary-only/locations/as-emitted/independent": {
+      "exact": 1
+    },
+    "primary-only/locations/text-fields/independent": {
+      "exact": 1
+    },
+    "primary-only/codeFlows/as-emitted/microsoft": {
+      "other-bytes": 1
+    },
+    "primary-only/codeFlows/text-fields/microsoft": {
+      "other-bytes": 1
+    },
+    "primary-only/codeFlows/as-emitted/independent": {
+      "other-bytes": 1
+    },
+    "primary-only/codeFlows/text-fields/independent": {
+      "other-bytes": 1
+    },
+    "complete/locations/as-emitted/microsoft": {
+      "other-bytes": 1
+    },
+    "complete/locations/text-fields/microsoft": {
+      "exact": 1
+    },
+    "complete/locations/as-emitted/independent": {
+      "exact": 1
+    },
+    "complete/locations/text-fields/independent": {
+      "exact": 1
+    },
+    "complete/codeFlows/as-emitted/microsoft": {
+      "other-bytes": 1
+    },
+    "complete/codeFlows/text-fields/microsoft": {
+      "exact": 1
+    },
+    "complete/codeFlows/as-emitted/independent": {
+      "exact": 1
+    },
+    "complete/codeFlows/text-fields/independent": {
+      "exact": 1
+    },
+    "default-68/locations/as-emitted/microsoft": {
+      "range-outside-text": 64,
+      "other-bytes": 4
+    },
+    "default-68/locations/text-fields/microsoft": {
+      "exact": 68
+    },
+    "default-68/locations/as-emitted/independent": {
+      "exact": 68
+    },
+    "default-68/locations/text-fields/independent": {
+      "exact": 68
+    },
+    "nel-68/locations/as-emitted/microsoft": {
+      "range-outside-text": 64,
+      "other-bytes": 4
+    },
+    "nel-68/locations/text-fields/microsoft": {
+      "exact": 54,
+      "other-bytes": 12,
+      "line-outside-text": 2
+    },
+    "nel-68/locations/as-emitted/independent": {
+      "exact": 54,
+      "other-bytes": 14
+    },
+    "nel-68/locations/text-fields/independent": {
+      "exact": 54,
+      "other-bytes": 14
+    },
+    "holdout-regions/locations/as-emitted/microsoft": {
+      "other-bytes": 13,
+      "range-outside-text": 16
+    },
+    "holdout-regions/locations/text-fields/microsoft": {
+      "exact": 29
+    },
+    "holdout-regions/locations/as-emitted/independent": {
+      "exact": 29
+    },
+    "holdout-regions/locations/text-fields/independent": {
+      "exact": 29
+    },
+    "holdout-default/locations/as-emitted/microsoft": {
+      "range-outside-text": 5
+    },
+    "holdout-default/locations/text-fields/microsoft": {
+      "exact": 5
+    },
+    "holdout-default/locations/as-emitted/independent": {
+      "exact": 5
+    },
+    "holdout-default/locations/text-fields/independent": {
+      "exact": 5
+    },
+    "holdout-nel/locations/as-emitted/microsoft": {
+      "range-outside-text": 5
+    },
+    "holdout-nel/locations/text-fields/microsoft": {
+      "exact": 2,
+      "other-bytes": 2,
+      "line-outside-text": 1
+    },
+    "holdout-nel/locations/as-emitted/independent": {
+      "exact": 2,
+      "other-bytes": 3
+    },
+    "holdout-nel/locations/text-fields/independent": {
+      "exact": 2,
+      "other-bytes": 3
+    }
+  }
+}

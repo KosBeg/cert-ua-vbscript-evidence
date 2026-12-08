@@ -1,0 +1,172 @@
+{
+  "node": "v26.13.1",
+  "cases": 181,
+  "excluded": {
+    "historic/locations": 11,
+    "historic/codeFlows": 11,
+    "primary-only/locations": 11,
+    "primary-only/codeFlows": 11,
+    "complete/locations": 11,
+    "complete/codeFlows": 11,
+    "holdout-regions/locations": 21
+  },
+  "implementations": [
+    {
+      "path": "src/extension/regionToSelection.ts",
+      "source_sha256": "f95ea7e287c62b32bdd25c40a8df8d6e5dd28e3cf21353bf681c112649d4d65a",
+      "commit": "f3a0dc07fabe7d259742cc9d9745e41cbad64119",
+      "release": "3.4.5"
+    },
+    {
+      "path": "src/region.ts",
+      "source_sha256": "db9a85ba296f29c0ab43a268e30309555451a01fc82859b4f66f12d914a58934",
+      "commit": "0597716da93e37e04ee1dfa85db4138de81646e9",
+      "release": "0.2.0"
+    }
+  ],
+  "summary": {
+    "historic/locations/as-emitted/microsoft": {
+      "other-bytes": 1
+    },
+    "historic/locations/text-fields/microsoft": {
+      "other-bytes": 1
+    },
+    "historic/locations/as-emitted/independent": {
+      "other-bytes": 1
+    },
+    "historic/locations/text-fields/independent": {
+      "other-bytes": 1
+    },
+    "historic/codeFlows/as-emitted/microsoft": {
+      "other-bytes": 1
+    },
+    "historic/codeFlows/text-fields/microsoft": {
+      "other-bytes": 1
+    },
+    "historic/codeFlows/as-emitted/independent": {
+      "other-bytes": 1
+    },
+    "historic/codeFlows/text-fields/independent": {
+      "other-bytes": 1
+    },
+    "primary-only/locations/as-emitted/microsoft": {
+      "other-bytes": 1
+    },
+    "primary-only/locations/text-fields/microsoft": {
+      "exact": 1
+    },
+    "primary-only/locations/as-emitted/independent": {
+      "exact": 1
+    },
+    "primary-only/locations/text-fields/independent": {
+      "exact": 1
+    },
+    "primary-only/codeFlows/as-emitted/microsoft": {
+      "other-bytes": 1
+    },
+    "primary-only/codeFlows/text-fields/microsoft": {
+      "other-bytes": 1
+    },
+    "primary-only/codeFlows/as-emitted/independent": {
+      "other-bytes": 1
+    },
+    "primary-only/codeFlows/text-fields/independent": {
+      "other-bytes": 1
+    },
+    "complete/locations/as-emitted/microsoft": {
+      "other-bytes": 1
+    },
+    "complete/locations/text-fields/microsoft": {
+      "exact": 1
+    },
+    "complete/locations/as-emitted/independent": {
+      "exact": 1
+    },
+    "complete/locations/text-fields/independent": {
+      "exact": 1
+    },
+    "complete/codeFlows/as-emitted/microsoft": {
+      "other-bytes": 1
+    },
+    "complete/codeFlows/text-fields/microsoft": {
+      "exact": 1
+    },
+    "complete/codeFlows/as-emitted/independent": {
+      "exact": 1
+    },
+    "complete/codeFlows/text-fields/independent": {
+      "exact": 1
+    },
+    "default-68/locations/as-emitted/microsoft": {
+      "range-outside-text": 64,
+      "other-bytes": 4
+    },
+    "default-68/locations/text-fields/microsoft": {
+      "exact": 68
+    },
+    "default-68/locations/as-emitted/independent": {
+      "exact": 68
+    },
+    "default-68/locations/text-fields/independent": {
+      "exact": 68
+    },
+    "nel-68/locations/as-emitted/microsoft": {
+      "range-outside-text": 64,
+      "other-bytes": 4
+    },
+    "nel-68/locations/text-fields/microsoft": {
+      "exact": 54,
+      "other-bytes": 12,
+      "line-outside-text": 2
+    },
+    "nel-68/locations/as-emitted/independent": {
+      "exact": 54,
+      "other-bytes": 14
+    },
+    "nel-68/locations/text-fields/independent": {
+      "exact": 54,
+      "other-bytes": 14
+    },
+    "holdout-regions/locations/as-emitted/microsoft": {
+      "other-bytes": 13,
+      "range-outside-text": 16
+    },
+    "holdout-regions/locations/text-fields/microsoft": {
+      "exact": 29
+    },
+    "holdout-regions/locations/as-emitted/independent": {
+      "exact": 29
+    },
+    "holdout-regions/locations/text-fields/independent": {
+      "exact": 29
+    },
+    "holdout-default/locations/as-emitted/microsoft": {
+      "range-outside-text": 5
+    },
+    "holdout-default/locations/text-fields/microsoft": {
+      "exact": 5
+    },
+    "holdout-default/locations/as-emitted/independent": {
+      "exact": 5
+    },
+    "holdout-default/locations/text-fields/independent": {
+      "exact": 5
+    },
+    "holdout-nel/locations/as-emitted/microsoft": {
+      "range-outside-text": 5
+    },
+    "holdout-nel/locations/text-fields/microsoft": {
+      "exact": 2,
+      "other-bytes": 2,
+      "line-outside-text": 1
+    },
+    "holdout-nel/locations/as-emitted/independent": {
+      "exact": 2,
+      "other-bytes": 3
+    },
+    "holdout-nel/locations/text-fields/independent": {
+      "exact": 2,
+      "other-bytes": 3
+    }
+  }
+}

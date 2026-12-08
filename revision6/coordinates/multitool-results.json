@@ -1,0 +1,51 @@
+{
+  "version": "5.8.0+33e5e287d4136acf2b1358c6cee0671126d61e6c",
+  "results": {
+    "historic": {
+      "exit": 0,
+      "diagnostics": [
+        {
+          "rule": "SARIF2005",
+          "level": "warning",
+          "count": 2
+        }
+      ]
+    },
+    "partial": {
+      "exit": 0,
+      "diagnostics": [
+        {
+          "rule": "SARIF2005",
+          "level": "warning",
+          "count": 2
+        }
+      ]
+    },
+    "complete": {
+      "exit": 0,
+      "diagnostics": [
+        {
+          "rule": "SARIF2005",
+          "level": "warning",
+          "count": 2
+        }
+      ]
+    },
+    "holdout": {
+      "exit": 0,
+      "diagnostics": []
+    },
+    "holdout-default": {
+      "exit": 0,
+      "diagnostics": []
+    },
+    "holdout-nel": {
+      "exit": 0,
+      "diagnostics": []
+    }
+  },
+  "historical_unchanged_warning_messages": [
+    "Warning_ProvideToolnformationUri",
+    "Warning_ProvideToolVersion"
+  ]
+}

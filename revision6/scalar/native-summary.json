@@ -1,0 +1,62 @@
+[
+  {
+    "engine": {
+      "engine": "VBScript 5.8.16384",
+      "host": "X:\\windows\\system32\\cscript.exe 5.812"
+    },
+    "by_series": {
+      "additional": {
+        "sites": 6,
+        "equal_number": 6,
+        "equal_subtype": 6,
+        "matches_ast_ir": 6
+      },
+      "baseline": {
+        "sites": 44,
+        "equal_number": 44,
+        "equal_subtype": 44,
+        "matches_ast_ir": 44,
+        "chr_pairs": 38,
+        "chr_equal": 38
+      },
+      "hex-discovery": {
+        "sites": 116,
+        "equal_number": 116,
+        "equal_subtype": 116,
+        "matches_ast_ir": 116,
+        "chr_pairs": 116,
+        "chr_equal": 116
+      }
+    }
+  },
+  {
+    "engine": {
+      "engine": "VBScript 5.8.16384",
+      "host": "X:\\windows\\system32\\cscript.exe 5.812"
+    },
+    "by_series": {
+      "additional": {
+        "sites": 6,
+        "equal_number": 6,
+        "equal_subtype": 6,
+        "matches_ast_ir": 6
+      },
+      "baseline": {
+        "sites": 44,
+        "equal_number": 44,
+        "equal_subtype": 44,
+        "matches_ast_ir": 44,
+        "chr_pairs": 38,
+        "chr_equal": 38
+      },
+      "hex-discovery": {
+        "sites": 116,
+        "equal_number": 116,
+        "equal_subtype": 116,
+        "matches_ast_ir": 116,
+        "chr_pairs": 116,
+        "chr_equal": 116
+      }
+    }
+  }
+]

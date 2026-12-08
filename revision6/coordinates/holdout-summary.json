@@ -1,0 +1,132 @@
+{
+  "files": 97,
+  "parsed_vbscript": 65,
+  "anchor_files": 30,
+  "anchors": 50,
+  "nel_control_files": 4,
+  "nel_affected_files": 2,
+  "nel_test_positions": 5,
+  "nel_affected_positions": 3,
+  "parsed_bulletins": 12,
+  "anchor_bulletins": 8,
+  "nel_affected_bulletins": 2,
+  "by_bulletin": {
+    "37829": {
+      "files": 1,
+      "parsed_vbscript": 1,
+      "anchor_files": 1,
+      "anchors": 2
+    },
+    "39138": {
+      "files": 1
+    },
+    "4697016": {
+      "files": 1,
+      "parsed_vbscript": 1,
+      "anchor_files": 1,
+      "anchors": 1
+    },
+    "4818341": {
+      "files": 7,
+      "parsed_vbscript": 6,
+      "anchor_files": 6,
+      "anchors": 8,
+      "nel_control_files": 1,
+      "nel_affected_files": 1,
+      "nel_test_positions": 2,
+      "nel_affected_positions": 2
+    },
+    "5077168": {
+      "files": 6,
+      "parsed_vbscript": 2,
+      "anchor_files": 2,
+      "anchors": 4
+    },
+    "5158006": {
+      "files": 1
+    },
+    "5661411": {
+      "files": 1
+    },
+    "5702579": {
+      "files": 1,
+      "parsed_vbscript": 1
+    },
+    "6276988": {
+      "files": 30,
+      "parsed_vbscript": 30
+    },
+    "6278521": {
+      "files": 3,
+      "parsed_vbscript": 3
+    },
+    "6279419": {
+      "files": 1,
+      "parsed_vbscript": 1
+    },
+    "6280129": {
+      "files": 2
+    },
+    "6281009": {
+      "files": 4,
+      "parsed_vbscript": 4,
+      "anchor_files": 4,
+      "anchors": 8
+    },
+    "6281123": {
+      "files": 1,
+      "parsed_vbscript": 1,
+      "anchor_files": 1,
+      "anchors": 2
+    },
+    "6281632": {
+      "files": 2
+    },
+    "6281681": {
+      "files": 7,
+      "parsed_vbscript": 7,
+      "anchor_files": 7,
+      "anchors": 11,
+      "nel_control_files": 3,
+      "nel_affected_files": 1,
+      "nel_test_positions": 3,
+      "nel_affected_positions": 1
+    },
+    "6284949": {
+      "files": 9,
+      "parsed_vbscript": 8,
+      "anchor_files": 8,
+      "anchors": 14
+    },
+    "6286219": {
+      "files": 1
+    },
+    "6288271": {
+      "files": 10
+    },
+    "971405": {
+      "files": 8
+    }
+  },
+  "validations": {
+    "holdout-regions": {
+      "schema_errors": 0,
+      "findings": {
+        "bounds-match": 45,
+        "byte-only": 5
+      }
+    },
+    "holdout-default": {
+      "schema_errors": 0,
+      "findings": {
+        "bounds-match": 5
+      }
+    },
+    "holdout-nel": {
+      "schema_errors": 0,
+      "findings": {
+        "bounds-match": 5
+      }
+    }
+  }
+}
