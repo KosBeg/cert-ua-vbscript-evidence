@@ -1,0 +1,64 @@
+{
+  "historic": {
+    "one_run_without_required_columnKind": true,
+    "locations_with_missing_unit_note": 24,
+    "fully_paired": 2,
+    "byte_only": 22,
+    "edits": 16,
+    "fallback_when_unit_missing": 24,
+    "by_container": {
+      "locations": {
+        "matched": 12,
+        "changed": 0,
+        "paired": 1,
+        "byte_only": 11
+      },
+      "relatedLocations": {
+        "matched": 0,
+        "changed": 0,
+        "paired": 0,
+        "byte_only": 0
+      },
+      "threadFlows": {
+        "matched": 12,
+        "changed": 12,
+        "paired": 1,
+        "byte_only": 11
+      }
+    }
+  },
+  "newlines": {
+    "runs": 4,
+    "unique_anchors": 73,
+    "representations": 146,
+    "original_consistency": {
+      "bounds-match": 146
+    },
+    "after_revision6_propagation": {
+      "bounds-match": 129,
+      "bounds-mismatch": 15,
+      "invalid-text-location": 2
+    },
+    "changed_by_nel_per_series": [
+      14,
+      3
+    ],
+    "after_contextual_repair": {
+      "bounds-match": 146
+    },
+    "fields_changed": 326,
+    "matched": 146
+  },
+  "artifact_encodings_and_column_units": {
+    "independent_reference_regions": 12,
+    "unique_anchors": 5,
+    "anchors_whose_columns_differ_by_encoding": 5,
+    "utf16_and_code_point_regions_identical_on_control": 12,
+    "utf16_round_trips": {
+      "bounds-match": 12
+    },
+    "code_point_round_trips": {
+      "bounds-match": 12
+    }
+  }
+}

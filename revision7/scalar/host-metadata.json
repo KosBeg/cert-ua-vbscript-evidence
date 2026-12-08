@@ -1,0 +1,114 @@
+{
+  "source_subtypes": {
+    "WSH/1": {
+      "Integer": 165,
+      "Long": 1
+    },
+    "WSH/2": {
+      "Integer": 165,
+      "Long": 1
+    },
+    "Wine/1": {
+      "Integer": 165,
+      "Long": 1
+    },
+    "Wine/2": {
+      "Integer": 165,
+      "Long": 1
+    }
+  },
+  "vbSparkle_subtypes_after_reparse": {
+    "WSH/1": {
+      "1.0.0/assignment": {
+        "Integer": 165,
+        "Long": 1
+      },
+      "1.0.0/visitor": {
+        "Integer": 165,
+        "Long": 1
+      },
+      "1.2.1.1/assignment": {
+        "Double": 166
+      },
+      "1.2.1.1/visitor": {
+        "Double": 166
+      }
+    },
+    "WSH/2": {
+      "1.0.0/assignment": {
+        "Integer": 165,
+        "Long": 1
+      },
+      "1.0.0/visitor": {
+        "Integer": 165,
+        "Long": 1
+      },
+      "1.2.1.1/assignment": {
+        "Double": 166
+      },
+      "1.2.1.1/visitor": {
+        "Double": 166
+      }
+    },
+    "Wine/1": {
+      "1.0.0/assignment": {
+        "Integer": 165,
+        "Long": 1
+      },
+      "1.0.0/visitor": {
+        "Integer": 165,
+        "Long": 1
+      },
+      "1.2.1.1/assignment": {
+        "Double": 166
+      },
+      "1.2.1.1/visitor": {
+        "Double": 166
+      }
+    },
+    "Wine/2": {
+      "1.0.0/assignment": {
+        "Integer": 165,
+        "Long": 1
+      },
+      "1.0.0/visitor": {
+        "Integer": 165,
+        "Long": 1
+      },
+      "1.2.1.1/assignment": {
+        "Double": 166
+      },
+      "1.2.1.1/visitor": {
+        "Double": 166
+      }
+    }
+  },
+  "vbSparkle_printed_forms": {
+    "1.0.0/assignment/whole-number-literal": 166,
+    "1.0.0/visitor/whole-number-literal": 166,
+    "1.2.1.1/assignment/decimal-with-point": 166,
+    "1.2.1.1/visitor/decimal-with-point": 166
+  },
+  "raw_log_digests": {
+    "WSH/1": {
+      "engine": "VBScript 5.8.16384",
+      "typed_sha256": "a4e537fbc4d3370ccb87bed571691a89122d39e7787cbe765b61e64aeee07bec",
+      "external_sha256": "14f765050e0361b38e1011df30aa610ac541af683ef335254ca7f2f7eb4d1098"
+    },
+    "WSH/2": {
+      "engine": "VBScript 5.8.16384",
+      "typed_sha256": "a4e537fbc4d3370ccb87bed571691a89122d39e7787cbe765b61e64aeee07bec",
+      "external_sha256": "14f765050e0361b38e1011df30aa610ac541af683ef335254ca7f2f7eb4d1098"
+    },
+    "Wine/1": {
+      "engine": "VBScript 5.8.16978",
+      "typed_sha256": "7395e8df09d6865d0fc7ca336c5a5fe80728104c1af5d5dfea94d4cdd073e0c5",
+      "external_sha256": "131323a6d5c6855f764f6395b5d390affef10fc49da7de4bb359bef5639662af"
+    },
+    "Wine/2": {
+      "engine": "VBScript 5.8.16978",
+      "typed_sha256": "7395e8df09d6865d0fc7ca336c5a5fe80728104c1af5d5dfea94d4cdd073e0c5",
+      "external_sha256": "131323a6d5c6855f764f6395b5d390affef10fc49da7de4bb359bef5639662af"
+    }
+  }
+}
